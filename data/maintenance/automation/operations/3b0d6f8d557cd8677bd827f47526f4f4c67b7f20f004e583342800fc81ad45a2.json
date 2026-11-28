@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "3b0d6f8d557cd8677bd827f47526f4f4c67b7f20f004e583342800fc81ad45a2",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1190560481:ackness-covel",
+      "inputDigest": "a3acdf22cb8d7b0a357fb4389393ca9ddaecd5c1d6b661fa2090f3f5ab17532f",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-05T15:43:02.313Z",
+    "nextEligibleAt": null,
+    "expectedSha": "ab865342d08eb2f201146f046f70f7431744d90f",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-11-28T16:10:53.133Z",
+  "completedAt": null
+}
