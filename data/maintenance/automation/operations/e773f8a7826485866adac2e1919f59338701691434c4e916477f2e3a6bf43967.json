@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "e773f8a7826485866adac2e1919f59338701691434c4e916477f2e3a6bf43967",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1190054879:mekineer-com-openalma",
+      "inputDigest": "d23498e7e2576ca77fb5b5de36e761b59df095b80ccc731eded6bb212827961c",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-05T15:42:34.707Z",
+    "nextEligibleAt": null,
+    "expectedSha": "ab865342d08eb2f201146f046f70f7431744d90f",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-11-28T16:10:53.133Z",
+  "completedAt": null
+}
