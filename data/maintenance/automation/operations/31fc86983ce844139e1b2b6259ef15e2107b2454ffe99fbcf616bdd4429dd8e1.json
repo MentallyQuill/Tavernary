@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "31fc86983ce844139e1b2b6259ef15e2107b2454ffe99fbcf616bdd4429dd8e1",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1373485282:djonasus-sillytavern-compressor",
+      "inputDigest": "f509289455c8ce6da10b6cd56a6c3d352d8ead6d19c4f337c2d95d3e32c49ad1",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-05T15:42:43.226Z",
+    "nextEligibleAt": null,
+    "expectedSha": "ab865342d08eb2f201146f046f70f7431744d90f",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-11-28T16:10:53.133Z",
+  "completedAt": null
+}
