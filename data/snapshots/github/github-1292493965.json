@@ -9,13 +9,13 @@
     "url": "https://github.com/ExtensionMuncher/TheLibrarian",
     "description": "Completed | Inspired by TunnelVision. Lightweight SillyTavern extension that allows the main LLM to access connected lorebooks via function calling ONLY to obtain information not injected. This is a read-only extension.",
     "default_branch": "main",
-    "head_sha": "c012a0f370569e5694436d52276d70ff6cb91427",
-    "head_committed_at": "2026-07-07T15:14:39.000Z",
+    "head_sha": "fae26d76df00fa630911caa3e0b923760582fe19",
+    "head_committed_at": "2026-11-27T05:15:24.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-07-07T15:13:24.000Z",
-    "size_kb": 36
+    "size_kb": 51
   },
   "source_health": "healthy",
   "activity": {
@@ -30,9 +30,9 @@
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-08-06T03:12:02.607Z",
+    "baseline_completed_at": "2026-11-28T16:23:56.039Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "c012a0f370569e5694436d52276d70ff6cb91427"
+    "evidence_head_sha": "fae26d76df00fa630911caa3e0b923760582fe19"
   },
   "community": {
     "stars_count": 1,
@@ -40,8 +40,12 @@
     "watchers_count": 0,
     "aggregate": 1
   },
-  "license": { "status": "missing", "spdx_id": null, "source_path": null },
-  "refreshed_at": "2026-11-06T03:18:53.184Z",
+  "license": {
+    "status": "osi-approved",
+    "spdx_id": "AGPL-3.0",
+    "source_path": "LICENSE"
+  },
+  "refreshed_at": "2026-11-28T16:26:18.396Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -51,7 +55,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-06T03:16:37.980Z",
+    "refreshed_at": "2026-11-28T16:23:56.039Z",
     "stale_since": null
   }
 }
