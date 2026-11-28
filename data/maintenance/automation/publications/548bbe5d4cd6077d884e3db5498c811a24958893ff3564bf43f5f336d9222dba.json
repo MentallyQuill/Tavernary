@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "548bbe5d4cd6077d884e3db5498c811a24958893ff3564bf43f5f336d9222dba",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1246232030:mentallyquill-st-wandlight",
+      "inputDigest": "ea071b8989527c894f67d2b9a1bafdf5fc4b766964f94133832c65d171193862",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-05T15:45:10.753Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1246232030",
+    "identity": "github:1246232030"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46162268511,
+    "sourceSha": "cc55d222b27634141bcefb7d3267434b88bbbecf"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/mentallyquill-st-wandlight.json",
+      "sha256": "59fad0995a90f9463f2fd3271d54eb002909f2f44a32edb6d0f6065184c5c5b5",
+      "gitBlobSha": "9e02e2764e9228f6ef8c472a5c3155cfd646fdf3"
+    }
+  ]
+}

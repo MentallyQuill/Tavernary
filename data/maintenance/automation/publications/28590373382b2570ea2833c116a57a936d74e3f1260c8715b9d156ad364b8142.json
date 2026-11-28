@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "28590373382b2570ea2833c116a57a936d74e3f1260c8715b9d156ad364b8142",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-686411772:frostbd-st-custom-fonts",
+      "inputDigest": "f09baa102e600c31523a08d7aec9e8663fbddce46666356180dc1b09d67e2794",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-05T15:42:24.906Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-686411772",
+    "identity": "github:686411772"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46158930760,
+    "sourceSha": "2448a1ba62c4aff3e6d08a600222eb9649aeaee4"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/frostbd-st-custom-fonts.json",
+      "sha256": "6915842ffa20a21e22bd9bcab8bcc4a317e9d25cfacfbb0f9caa8bc3c09e5f09",
+      "gitBlobSha": "a0d0df8f6bab874153798535b29cb895c2a44df0"
+    }
+  ]
+}

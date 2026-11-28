@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "3b0d6f8d557cd8677bd827f47526f4f4c67b7f20f004e583342800fc81ad45a2",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1190560481:ackness-covel",
+      "inputDigest": "a3acdf22cb8d7b0a357fb4389393ca9ddaecd5c1d6b661fa2090f3f5ab17532f",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-05T15:43:02.313Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1190560481",
+    "identity": "github:1190560481"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46161602735,
+    "sourceSha": "24381c62460e7af115a15b4cd14d417b568b37d0"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/ackness-covel.json",
+      "sha256": "2669f77ae0d3b1e31bbff75c70a76681ce980e77d8ea9ee50261ddf8281aa085",
+      "gitBlobSha": "3bfdcfe76502356fab0331ad5cb6064fd81a7c95"
+    }
+  ]
+}

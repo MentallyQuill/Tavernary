@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "e773f8a7826485866adac2e1919f59338701691434c4e916477f2e3a6bf43967",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1190054879:mekineer-com-openalma",
+      "inputDigest": "d23498e7e2576ca77fb5b5de36e761b59df095b80ccc731eded6bb212827961c",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-05T15:42:34.707Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1190054879",
+    "identity": "github:1190054879"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46160195691,
+    "sourceSha": "f5dcca88f5d7978422630a4737fdb1986fbd5e68"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/mekineer-com-openalma.json",
+      "sha256": "8f4a98762df15362f70f2528f569c66a6f9c7bfe360fa632d94aa34f005af8f6",
+      "gitBlobSha": "1efd14e00f27193d04a9cbe78495aa26275cb4e5"
+    }
+  ]
+}

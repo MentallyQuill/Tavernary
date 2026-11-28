@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "dd3831fba558e9589a6f91f5019c39975f43c6ece75203c12a0608a746ce2f2c",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-901076086:qvink-sillytavern-messagesummarize",
+      "inputDigest": "fca4a0b0384fb5101b714adb73edc5192fee275679b83c5535e84aacb7a80e43",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-05T15:46:03.446Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-901076086",
+    "identity": "github:901076086"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46162914881,
+    "sourceSha": "860c9baeb37c74f39764b4914d9def426ebe755e"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/qvink-sillytavern-messagesummarize.json",
+      "sha256": "9e31479ba8d7ac4e99bb14f17ff706e417a22801bbfefb3131a1b281a4d84507",
+      "gitBlobSha": "8495029badcd2d5452b9e87c92d733d2375e3e42"
+    }
+  ]
+}

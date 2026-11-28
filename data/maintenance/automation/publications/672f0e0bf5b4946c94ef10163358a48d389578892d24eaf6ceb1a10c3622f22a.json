@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "672f0e0bf5b4946c94ef10163358a48d389578892d24eaf6ceb1a10c3622f22a",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1136090339:chaaruze-sillytavern-too-many-chats",
+      "inputDigest": "56372ab87777650ddfe73e7142d4fdd0c159b86db5a6a7281f6b09bd76c0681c",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-05T15:42:25.262Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1136090339",
+    "identity": "github:1136090339"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46159586607,
+    "sourceSha": "120f1b042cfc54c0a3cd4bf77eb96376321d6888"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/chaaruze-sillytavern-too-many-chats.json",
+      "sha256": "c8fc6ef7644bee2a8602d7fdac163cbec2d733dbdef75db9b174f4016e2497c6",
+      "gitBlobSha": "3b0af70eaf2d188f5af7c0cace95d9e990070cd9"
+    }
+  ]
+}

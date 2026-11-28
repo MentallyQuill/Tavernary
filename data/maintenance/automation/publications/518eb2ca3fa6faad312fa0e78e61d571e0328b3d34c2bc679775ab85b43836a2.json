@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "518eb2ca3fa6faad312fa0e78e61d571e0328b3d34c2bc679775ab85b43836a2",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1264165303:hec-ovi-gamentic",
+      "inputDigest": "ed92ce785e43e2f3d13ed6cd4e749efa7e563d769fe5780fc040ae3800ec55c1",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-05T15:42:15.535Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1264165303",
+    "identity": "github:1264165303"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46158255893,
+    "sourceSha": "eaf1a5638ae6889a4c32f3bae3c5b407ca1e15f3"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/hec-ovi-gamentic.json",
+      "sha256": "24ee5fbfb16ff680f0ef4f150d88b7aac6d7df12b349e83391298662eca7cbe2",
+      "gitBlobSha": "6f27ea7302ee81eea0e740b302778a679bca46b0"
+    }
+  ]
+}

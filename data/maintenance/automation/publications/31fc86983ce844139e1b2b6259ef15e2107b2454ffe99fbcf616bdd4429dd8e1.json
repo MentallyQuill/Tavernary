@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "31fc86983ce844139e1b2b6259ef15e2107b2454ffe99fbcf616bdd4429dd8e1",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1373485282:djonasus-sillytavern-compressor",
+      "inputDigest": "f509289455c8ce6da10b6cd56a6c3d352d8ead6d19c4f337c2d95d3e32c49ad1",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-05T15:42:43.226Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1373485282",
+    "identity": "github:1373485282"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46160866639,
+    "sourceSha": "6f2156c6b1b4dd4e88e512211f405eec88530bd5"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/djonasus-sillytavern-compressor.json",
+      "sha256": "04f542d8ee3d535d21a401497175a638de29371b2aafe94bc17945413ba546c7",
+      "gitBlobSha": "226d50c09b02ba7ff05f7a36d87e9a1150d25b46"
+    }
+  ]
+}
