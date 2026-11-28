@@ -9,21 +9,31 @@
     "url": "https://github.com/mekineer-com/OpenAlma",
     "description": "An open, local runtime for an AI companion that remembers their life with you across chats, messaging, voice, and vision—and lets you inspect and correct their memory.",
     "default_branch": "main",
-    "head_sha": "a37e89307659981107ab051c07b789cb4e5d20d3",
-    "head_committed_at": "2026-10-30T11:43:39.000Z",
+    "head_sha": "61e6e81f5346d725ebcf6fd615abfe5854cc1b1c",
+    "head_committed_at": "2026-11-12T03:18:37.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-03-23T23:32:48.000Z",
-    "size_kb": 3528
+    "size_kb": 3868
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-30T11:43:39.000Z",
+    "latest_source_activity_at": "2026-11-12T03:18:37.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-11-09",
+        "latest_at": "2026-11-12T03:18:37.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-02",
+        "latest_at": "2026-11-05T21:14:15.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-10-26",
-        "latest_at": "2026-10-30T11:43:39.000Z",
+        "latest_at": "2026-11-01T23:54:46.000Z",
         "precision": "exact"
       },
       {
@@ -60,28 +70,18 @@
         "week_start": "2026-09-07",
         "latest_at": "2026-09-13T18:58:45.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-06T20:05:43.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-24",
-        "latest_at": "2026-08-28T06:51:44.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-10-30T23:22:07.000Z",
+    "latest_release_at": "2026-11-12T03:53:34.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-05T15:39:45.788Z",
+    "baseline_completed_at": "2026-11-28T16:21:51.518Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "a37e89307659981107ab051c07b789cb4e5d20d3"
+    "evidence_head_sha": "61e6e81f5346d725ebcf6fd615abfe5854cc1b1c"
   },
   "community": {
-    "stars_count": 15,
-    "forks_count": 1,
+    "stars_count": 16,
+    "forks_count": 0,
     "watchers_count": 1,
     "aggregate": 17
   },
@@ -90,7 +90,7 @@
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-05T15:42:34.707Z",
+  "refreshed_at": "2026-11-28T16:24:14.921Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -101,7 +101,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-05T15:39:45.788Z",
+    "refreshed_at": "2026-11-28T16:21:51.518Z",
     "stale_since": null
   }
 }
