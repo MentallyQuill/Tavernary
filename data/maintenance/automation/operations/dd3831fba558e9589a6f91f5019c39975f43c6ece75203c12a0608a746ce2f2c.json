@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "dd3831fba558e9589a6f91f5019c39975f43c6ece75203c12a0608a746ce2f2c",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-901076086:qvink-sillytavern-messagesummarize",
+      "inputDigest": "fca4a0b0384fb5101b714adb73edc5192fee275679b83c5535e84aacb7a80e43",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-05T15:46:03.446Z",
+    "nextEligibleAt": null,
+    "expectedSha": "ab865342d08eb2f201146f046f70f7431744d90f",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-11-28T16:10:53.133Z",
+  "completedAt": null
+}
