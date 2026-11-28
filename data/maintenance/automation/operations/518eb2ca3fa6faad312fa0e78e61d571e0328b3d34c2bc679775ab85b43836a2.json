@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "518eb2ca3fa6faad312fa0e78e61d571e0328b3d34c2bc679775ab85b43836a2",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1264165303:hec-ovi-gamentic",
+      "inputDigest": "ed92ce785e43e2f3d13ed6cd4e749efa7e563d769fe5780fc040ae3800ec55c1",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-05T15:42:15.535Z",
+    "nextEligibleAt": null,
+    "expectedSha": "ab865342d08eb2f201146f046f70f7431744d90f",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-11-28T16:10:53.133Z",
+  "completedAt": null
+}
