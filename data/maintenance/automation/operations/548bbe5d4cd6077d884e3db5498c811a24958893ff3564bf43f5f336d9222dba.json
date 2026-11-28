@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "548bbe5d4cd6077d884e3db5498c811a24958893ff3564bf43f5f336d9222dba",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1246232030:mentallyquill-st-wandlight",
+      "inputDigest": "ea071b8989527c894f67d2b9a1bafdf5fc4b766964f94133832c65d171193862",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-05T15:45:10.753Z",
+    "nextEligibleAt": null,
+    "expectedSha": "ab865342d08eb2f201146f046f70f7431744d90f",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-11-28T16:10:53.133Z",
+  "completedAt": null
+}
