@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "60b5dca1c7cdd0bb7db661ad9920a4a226ff37ef3ba320db1bda7d840bee2c67",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1245539495:casus-b-casus-custom-chatfill-ii",
+      "inputDigest": "0a4fbe6d4c4c93ccdc1c2219bb8898fdeb142a031ef33ceec62be3993a95e501",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-07T02:37:13.222Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1245539495",
+    "identity": "github:1245539495"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46283135571,
+    "sourceSha": "117c40a565fac08e6e095265e22fd9fdc79f59fa"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/casus-b-casus-custom-chatfill-ii.json",
+      "sha256": "4fa62b60c3ad1398cb25e51630670b0aef8dab52902b4411ae4d74acec8cc845",
+      "gitBlobSha": "0f65e6a532d089c24ae5741fc1cd5de4fd11014a"
+    }
+  ]
+}

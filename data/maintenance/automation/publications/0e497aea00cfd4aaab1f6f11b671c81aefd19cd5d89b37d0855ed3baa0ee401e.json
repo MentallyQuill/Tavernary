@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "0e497aea00cfd4aaab1f6f11b671c81aefd19cd5d89b37d0855ed3baa0ee401e",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1088452012:cha1latte-sillytavern-real-world-weather",
+      "inputDigest": "c014c1f8924a1ed0815cdaa735a5f31afe8eb492b373d2f3a719b9931f4b3db1",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-07T02:38:15.371Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1088452012",
+    "identity": "github:1088452012"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46283934441,
+    "sourceSha": "43c6d36e36a025458020b11cc67468cef5f5dd69"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/cha1latte-sillytavern-real-world-weather.json",
+      "sha256": "a756bf732362bc8c8b9b8dbdf1d34db013672e09d29e56d3094bda7b8d08af6f",
+      "gitBlobSha": "ebf7267ab789838770ecf1e7708b188e3e63132b"
+    }
+  ]
+}
