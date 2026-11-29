@@ -9,8 +9,8 @@
     "url": "https://github.com/WanderingMonk8/lummate",
     "description": "A Lumiverse extension that allows it to interact with XToys ",
     "default_branch": "main",
-    "head_sha": "9ef44bdcfb24182124b39f4517777f417b662c11",
-    "head_committed_at": "2026-10-27T20:10:43.000Z",
+    "head_sha": "e8527ca01a1581c10ba46244f7d8eaadc5ea29f2",
+    "head_committed_at": "2026-11-10T10:31:50.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
@@ -19,8 +19,13 @@
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-27T20:10:43.000Z",
+    "latest_source_activity_at": "2026-11-10T10:31:50.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-11-09",
+        "latest_at": "2026-11-10T10:31:50.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-10-26",
         "latest_at": "2026-10-27T20:10:43.000Z",
@@ -35,9 +40,9 @@
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-06T15:14:09.994Z",
+    "baseline_completed_at": "2026-11-29T11:52:02.518Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "9ef44bdcfb24182124b39f4517777f417b662c11"
+    "evidence_head_sha": "e8527ca01a1581c10ba46244f7d8eaadc5ea29f2"
   },
   "community": {
     "stars_count": 3,
@@ -46,7 +51,7 @@
     "aggregate": 3
   },
   "license": { "status": "missing", "spdx_id": null, "source_path": null },
-  "refreshed_at": "2026-11-06T15:16:42.807Z",
+  "refreshed_at": "2026-11-29T11:53:58.365Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -56,7 +61,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-06T15:14:09.994Z",
+    "refreshed_at": "2026-11-29T11:52:02.518Z",
     "stale_since": null
   }
 }
