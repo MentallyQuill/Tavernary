@@ -10,11 +10,18 @@
     },
     "stage": "deployment-confirmed",
     "createdAt": "2026-11-03T06:44:59.470Z",
-    "nextEligibleAt": "2026-11-28T14:37:04.059Z",
+    "nextEligibleAt": "2026-11-29T20:24:39.488Z",
     "expectedSha": "c8ad2a63673d6d0a9df937017b0a76d2b7991def",
     "workerRunId": null,
-    "retry": null
+    "retry": {
+      "failure": {
+        "kind": "transient",
+        "reasonCode": "workflow-result-unavailable"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
   },
-  "updatedAt": "2026-11-28T14:22:04.059Z",
+  "updatedAt": "2026-11-29T20:09:39.488Z",
   "completedAt": null
 }
