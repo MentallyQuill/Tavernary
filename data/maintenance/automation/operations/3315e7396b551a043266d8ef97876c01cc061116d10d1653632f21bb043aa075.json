@@ -8,13 +8,13 @@
       "inputDigest": "9eb8b6b1fce572370c6f63ff34918cb5a39a87519a7e4a5acca2da7e74dd3079",
       "policyVersion": "2026-07-29"
     },
-    "stage": "admitted",
+    "stage": "published",
     "createdAt": "2026-11-06T07:28:29.959Z",
-    "nextEligibleAt": "2026-11-29T00:44:25.817Z",
-    "expectedSha": null,
+    "nextEligibleAt": null,
+    "expectedSha": "34c6eac3d5a2487cc18a12d17eccd4592ea29dfe",
     "workerRunId": null,
     "retry": null
   },
-  "updatedAt": "2026-11-29T00:29:25.817Z",
+  "updatedAt": "2026-11-29T01:07:33.167Z",
   "completedAt": null
 }
