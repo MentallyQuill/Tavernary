@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "60b5dca1c7cdd0bb7db661ad9920a4a226ff37ef3ba320db1bda7d840bee2c67",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1245539495:casus-b-casus-custom-chatfill-ii",
+      "inputDigest": "0a4fbe6d4c4c93ccdc1c2219bb8898fdeb142a031ef33ceec62be3993a95e501",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-07T02:37:13.222Z",
+    "nextEligibleAt": null,
+    "expectedSha": "626e2355fee1420302e03243a0ddcb169b82609d",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-11-29T17:31:16.955Z",
+  "completedAt": null
+}
