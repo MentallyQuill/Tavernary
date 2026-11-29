@@ -8,20 +8,13 @@
       "inputDigest": "0343065bf6ef615a64a67ed0224a87e595f0562bdd8ab1bf855880304c8acbdb",
       "policyVersion": "2026-07-29"
     },
-    "stage": "deployment-confirmed",
+    "stage": "finalized",
     "createdAt": "2026-11-03T06:44:59.470Z",
-    "nextEligibleAt": "2026-11-29T20:24:39.488Z",
+    "nextEligibleAt": null,
     "expectedSha": "c8ad2a63673d6d0a9df937017b0a76d2b7991def",
     "workerRunId": null,
-    "retry": {
-      "failure": {
-        "kind": "transient",
-        "reasonCode": "workflow-result-unavailable"
-      },
-      "transientAttempts": 0,
-      "immediateAttempts": 0
-    }
+    "retry": null
   },
-  "updatedAt": "2026-11-29T20:09:39.488Z",
-  "completedAt": null
+  "updatedAt": "2026-11-29T21:10:18.081Z",
+  "completedAt": "2026-11-29T21:10:18.081Z"
 }
