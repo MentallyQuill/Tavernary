@@ -9,35 +9,30 @@
     "url": "https://github.com/DataDeletionAZA/SillyTavern-SmartBackgrounds",
     "description": "Local AI upscaling and performance optimization for SillyTavern backgrounds.",
     "default_branch": "main",
-    "head_sha": "706d74defa9e4dcbf26bec38753f132be2815181",
-    "head_committed_at": "2026-08-08T04:28:02.000Z",
+    "head_sha": "b4264d041393d2eb49be8fa7aa9065f7daaaea34",
+    "head_committed_at": "2026-11-23T15:09:25.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-07-25T14:16:48.000Z",
-    "size_kb": 25065
+    "size_kb": 73371
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-08-08T04:28:02.000Z",
+    "latest_source_activity_at": "2026-11-23T15:09:25.000Z",
     "source_weeks": [
       {
-        "week_start": "2026-08-03",
-        "latest_at": "2026-08-08T04:28:02.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-07-20",
-        "latest_at": "2026-07-26T02:39:14.000Z",
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-23T15:09:25.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-08-08T02:24:01.737Z",
+    "baseline_completed_at": "2026-11-29T02:53:13.110Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "706d74defa9e4dcbf26bec38753f132be2815181"
+    "evidence_head_sha": "b4264d041393d2eb49be8fa7aa9065f7daaaea34"
   },
   "community": {
     "stars_count": 1,
@@ -50,7 +45,7 @@
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-06T15:16:00.150Z",
+  "refreshed_at": "2026-11-29T02:55:20.691Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -60,7 +55,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-06T15:14:00.887Z",
+    "refreshed_at": "2026-11-29T02:53:13.110Z",
     "stale_since": null
   }
 }
