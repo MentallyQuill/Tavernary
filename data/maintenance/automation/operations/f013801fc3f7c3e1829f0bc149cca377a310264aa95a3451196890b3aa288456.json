@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f013801fc3f7c3e1829f0bc149cca377a310264aa95a3451196890b3aa288456",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1311125047:hwakatherine-sillytavern-theme-genesis-ui",
+      "inputDigest": "99210c1dd8feef5921c176166268468a62179638107a0a53d0c45b271c92dd71",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-07T14:16:07.772Z",
+    "nextEligibleAt": "2026-12-01T18:13:23.916Z",
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "unknown",
+        "reasonCode": "unclassified-failure"
+      },
+      "transientAttempts": 4,
+      "immediateAttempts": 1
+    }
+  },
+  "updatedAt": "2026-11-30T18:13:23.916Z",
+  "completedAt": null
+}
