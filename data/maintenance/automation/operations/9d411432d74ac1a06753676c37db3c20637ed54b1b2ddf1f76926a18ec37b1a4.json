@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "9d411432d74ac1a06753676c37db3c20637ed54b1b2ddf1f76926a18ec37b1a4",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1247779874:enerccio-sillytavern-languagelearninghelper",
+      "inputDigest": "9dba29a01e92d320a59dc228c371ec1c7842abd3e85a1290be4d6c44f7ec7617",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-07T07:21:07.775Z",
+    "nextEligibleAt": null,
+    "expectedSha": "6534f1aa8e371f93d465337e2346ac609d58092c",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-11-30T18:53:39.030Z",
+  "completedAt": null
+}
