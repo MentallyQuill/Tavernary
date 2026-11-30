@@ -71362,8 +71362,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "228af6169d8606f8ed7390fea84f5a4bf14e724a",
+        "freshness": "stale",
+        "currentSha": "6a6347eb928f421627d7299765e35b3105dbda22",
         "report": {
           "reportId": "6e36db812273d6e94a1100ef620af4aa2f0335a59d4191c11cca8643a8b91d63",
           "riskLevel": "low",
@@ -71510,8 +71510,8 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-10-02T22:48:55.000Z",
-        "activeWeeks12": 2,
+        "latestSourceActivityAt": "2026-11-23T13:36:40.000Z",
+        "activeWeeks12": 4,
         "weeklyActivity": [
           false,
           false,
@@ -71522,9 +71522,9 @@
           false,
           false,
           false,
+          true,
           false,
-          false,
-          false
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
@@ -71536,14 +71536,14 @@
         "watchers": 0,
         "aggregate": 9
       },
-      "repositorySizeKb": 5761,
+      "repositorySizeKb": 5802,
       "license": {
         "status": "missing",
         "label": "Missing",
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-07T07:21:13.441Z",
+      "refreshedAt": "2026-11-30T12:06:42.380Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
