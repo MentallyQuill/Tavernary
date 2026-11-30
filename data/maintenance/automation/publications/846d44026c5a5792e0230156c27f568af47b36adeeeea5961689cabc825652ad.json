@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "846d44026c5a5792e0230156c27f568af47b36adeeeea5961689cabc825652ad",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1135979547:phampyk-sillytavern-avatarbanner",
+      "inputDigest": "83613133b10eed290f8cdfb82590b6336d5e521639cd13d1044fc7fcd56e9797",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-07T14:15:36.884Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1135979547",
+    "identity": "github:1135979547"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46476542782,
+    "sourceSha": "9100a791625d8e69e5e47926290ce3adc5c56fbb"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/phampyk-sillytavern-avatarbanner.json",
+      "sha256": "278a01832f2fb287a999b73613ede13e8976cf5c28acd800345e505286881b49",
+      "gitBlobSha": "8d668bad6da2209142736cb3c80c7ee7ed306745"
+    }
+  ]
+}
