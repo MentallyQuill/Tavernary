@@ -9,58 +9,48 @@
     "url": "https://github.com/platberlitz/sillytavern-image-gen",
     "description": "SillyTavern extension for AI image generation with multiple backend support",
     "default_branch": "main",
-    "head_sha": "62a0e6368bfbd70087aebb45b282111f82aeb4dd",
-    "head_committed_at": "2026-10-31T14:08:19.000Z",
+    "head_sha": "7c594505a1573c1e294b3037ef91ec39d382f1f6",
+    "head_committed_at": "2026-11-10T05:47:22.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-01-12T06:21:59.000Z",
-    "size_kb": 1319
+    "size_kb": 1308
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-31T14:06:10.000Z",
+    "latest_source_activity_at": "2026-11-09T21:49:26.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-11-09",
+        "latest_at": "2026-11-09T21:49:26.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-10-26",
         "latest_at": "2026-10-31T14:06:10.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-06T01:23:19.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-24",
-        "latest_at": "2026-08-28T07:41:36.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-17",
-        "latest_at": "2026-08-23T06:26:43.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-07T07:18:41.739Z",
+    "baseline_completed_at": "2026-11-30T11:17:43.276Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "62a0e6368bfbd70087aebb45b282111f82aeb4dd"
+    "evidence_head_sha": "7c594505a1573c1e294b3037ef91ec39d382f1f6"
   },
   "community": {
     "stars_count": 41,
-    "forks_count": 6,
+    "forks_count": 9,
     "watchers_count": 1,
-    "aggregate": 48
+    "aggregate": 51
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-07T07:20:59.936Z",
+  "refreshed_at": "2026-11-30T11:20:01.850Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -69,12 +59,13 @@
       { "login": "platberlitz", "type": "User", "provider": "github" },
       { "login": "TheLonelyDevil9", "type": "User", "provider": "github" },
       { "login": "chungchandev", "type": "User", "provider": "github" },
+      { "login": "RaxCore", "type": "User", "provider": "github" },
       { "login": "Yam0214", "type": "User", "provider": "github" }
     ],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-07T07:18:41.739Z",
+    "refreshed_at": "2026-11-30T11:17:43.276Z",
     "stale_since": null
   }
 }
