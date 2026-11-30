@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "9d411432d74ac1a06753676c37db3c20637ed54b1b2ddf1f76926a18ec37b1a4",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1247779874:enerccio-sillytavern-languagelearninghelper",
+      "inputDigest": "9dba29a01e92d320a59dc228c371ec1c7842abd3e85a1290be4d6c44f7ec7617",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-07T07:21:07.775Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1247779874",
+    "identity": "github:1247779874"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46474784030,
+    "sourceSha": "31f3b19c542afb5782d91bdf4323927f6b3e8115"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/enerccio-sillytavern-languagelearninghelper.json",
+      "sha256": "75b77bfce4050e76371e40948b9c8fa0dc944a1b13c461622f295f0cd4af5232",
+      "gitBlobSha": "345a11700ad8a552cd1c06789f79a858ae8428ef"
+    }
+  ]
+}
