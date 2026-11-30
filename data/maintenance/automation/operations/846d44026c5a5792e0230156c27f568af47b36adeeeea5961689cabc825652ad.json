@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "846d44026c5a5792e0230156c27f568af47b36adeeeea5961689cabc825652ad",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1135979547:phampyk-sillytavern-avatarbanner",
+      "inputDigest": "83613133b10eed290f8cdfb82590b6336d5e521639cd13d1044fc7fcd56e9797",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-07T14:15:36.884Z",
+    "nextEligibleAt": null,
+    "expectedSha": "2e7b56ae0604a34347b55b9d15b6ab01ec21eca7",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-11-30T19:23:53.828Z",
+  "completedAt": null
+}
