@@ -9,18 +9,38 @@
     "url": "https://github.com/Archkr/Lumiverse-LumiWeather",
     "description": "Narrative weather, date, and time HUD with layered ambient effects for chat scenes.",
     "default_branch": "main",
-    "head_sha": "a2e5e671e6cc091e826a705418750b50cfc40430",
-    "head_committed_at": "2026-10-08T23:26:53.000Z",
+    "head_sha": "f11e67ffeead537056fb81376148a207aad7762c",
+    "head_committed_at": "2026-11-30T00:53:12.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-03-24T17:28:17.000Z",
-    "size_kb": 4324
+    "size_kb": 8727
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-08T23:26:53.000Z",
+    "latest_source_activity_at": "2026-11-30T00:53:12.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-11-30T00:53:12.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-26T07:12:53.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-17T21:12:23.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-09",
+        "latest_at": "2026-11-10T07:52:57.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-10-05",
         "latest_at": "2026-10-08T23:26:53.000Z",
@@ -33,24 +53,24 @@
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-09-14T22:41:51.000Z",
+    "latest_release_at": "2026-11-29T23:59:34.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-10-23T12:44:34.011Z",
+    "baseline_completed_at": "2026-12-02T04:46:20.444Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "a2e5e671e6cc091e826a705418750b50cfc40430"
+    "evidence_head_sha": "f11e67ffeead537056fb81376148a207aad7762c"
   },
   "community": {
-    "stars_count": 2,
+    "stars_count": 4,
     "forks_count": 1,
     "watchers_count": 0,
-    "aggregate": 3
+    "aggregate": 5
   },
   "license": {
     "status": "proprietary",
     "spdx_id": null,
     "source_path": "LICENSE.md"
   },
-  "refreshed_at": "2026-11-08T08:12:53.715Z",
+  "refreshed_at": "2026-12-02T04:48:52.478Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -58,7 +78,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-08T08:10:37.812Z",
+    "refreshed_at": "2026-12-02T04:46:20.444Z",
     "stale_since": null
   }
 }

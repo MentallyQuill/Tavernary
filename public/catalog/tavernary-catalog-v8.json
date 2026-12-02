@@ -9521,8 +9521,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "a2e5e671e6cc091e826a705418750b50cfc40430",
+        "freshness": "stale",
+        "currentSha": "f11e67ffeead537056fb81376148a207aad7762c",
         "report": {
           "reportId": "2e0e3c1ef66a892f416ad0ac9799f3693383f922ac58f88b80998b5cd373d46f",
           "riskLevel": "low",
@@ -9701,8 +9701,8 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-10-08T23:26:53.000Z",
-        "activeWeeks12": 2,
+        "latestSourceActivityAt": "2026-11-30T00:53:12.000Z",
+        "activeWeeks12": 5,
         "weeklyActivity": [
           false,
           true,
@@ -9713,28 +9713,28 @@
           false,
           false,
           false,
-          false,
-          false,
-          false
+          true,
+          true,
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
-      "latestReleaseAt": "2026-09-14T22:41:51.000Z",
+      "latestReleaseAt": "2026-11-29T23:59:34.000Z",
       "community": {
-        "stars": 2,
+        "stars": 4,
         "forks": 1,
         "watchers": 0,
-        "aggregate": 3
+        "aggregate": 5
       },
-      "repositorySizeKb": 4324,
+      "repositorySizeKb": 8727,
       "license": {
         "status": "proprietary",
         "label": "Proprietary",
         "tooltip": "The published root license is not OSI-approved."
       },
       "preset": null,
-      "refreshedAt": "2026-11-08T08:12:53.715Z",
+      "refreshedAt": "2026-12-02T04:48:52.478Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -134030,9 +134030,9 @@
       "latestReleaseAt": "2026-05-26T08:36:29.000Z",
       "community": {
         "stars": 16,
-        "forks": 0,
+        "forks": 1,
         "watchers": 0,
-        "aggregate": 16
+        "aggregate": 17
       },
       "repositorySizeKb": 235,
       "license": {
@@ -134041,7 +134041,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-08T08:20:10.508Z",
+      "refreshedAt": "2026-12-02T04:47:49.546Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
