@@ -16694,8 +16694,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "c15d6d7b2989d163128f7c93e5003899b5ad6995",
+        "freshness": "stale",
+        "currentSha": "4f369257faaf5483a542a10c083afb5cc88e7d3e",
         "report": {
           "reportId": "d8af64400b7df60c13f6a79c1e54efd1e922a41c09c753e991935bbcaf212011",
           "riskLevel": "low",
@@ -16781,19 +16781,19 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 30,
-        "forks": 11,
+        "stars": 31,
+        "forks": 12,
         "watchers": 0,
-        "aggregate": 41
+        "aggregate": 43
       },
-      "repositorySizeKb": 1426,
+      "repositorySizeKb": 1193,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-07T16:16:59.340Z",
+      "refreshedAt": "2026-12-02T04:48:40.596Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -86559,8 +86559,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "986dd7f5395a81cef2b90c4de6d2c8bb13130edf",
+        "freshness": "stale",
+        "currentSha": "dd03697ab8757db054d875deca6a90f8bfdce958",
         "report": {
           "reportId": "9f25ba46567153873e1173cecee8a0b8fca9db73d2461de222b88007cb996e68",
           "riskLevel": "low",
@@ -86747,8 +86747,8 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-10-22T08:09:33.000Z",
-        "activeWeeks12": 4,
+        "latestSourceActivityAt": "2026-11-28T03:36:40.000Z",
+        "activeWeeks12": 6,
         "weeklyActivity": [
           false,
           true,
@@ -86759,21 +86759,21 @@
           true,
           false,
           false,
+          true,
           false,
-          false,
-          false
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 194,
-        "forks": 13,
-        "watchers": 8,
-        "aggregate": 215
+        "stars": 208,
+        "forks": 12,
+        "watchers": 7,
+        "aggregate": 227
       },
-      "repositorySizeKb": 565080,
+      "repositorySizeKb": 555925,
       "license": {
         "status": "missing",
         "label": "Missing",
@@ -86798,7 +86798,7 @@
           }
         ]
       },
-      "refreshedAt": "2026-11-07T16:16:57.032Z",
+      "refreshedAt": "2026-12-02T04:48:37.656Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -126522,8 +126522,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "fe5d0282a4b71ace0792712849f87c2277afbe19",
+        "freshness": "stale",
+        "currentSha": "d26633887ad2a446d22e16c130d79a73e1537428",
         "report": {
           "reportId": "f573b5ad68e1033215b008a9e5037b88d635cc658b01da8ca5b1c2a19dfb51e8",
           "riskLevel": "low",
@@ -126659,8 +126659,8 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-04T04:14:51.000Z",
-        "activeWeeks12": 2,
+        "latestSourceActivityAt": "2026-11-29T08:11:25.000Z",
+        "activeWeeks12": 4,
         "weeklyActivity": [
           false,
           false,
@@ -126672,27 +126672,27 @@
           true,
           true,
           false,
-          false,
-          false
+          true,
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 4,
+        "stars": 6,
         "forks": 0,
         "watchers": 0,
-        "aggregate": 4
+        "aggregate": 6
       },
-      "repositorySizeKb": 102,
+      "repositorySizeKb": 382,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-07T16:19:22.577Z",
+      "refreshedAt": "2026-12-02T04:48:41.090Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -188860,8 +188860,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "986dd7f5395a81cef2b90c4de6d2c8bb13130edf",
+              "freshness": "stale",
+              "currentSha": "dd03697ab8757db054d875deca6a90f8bfdce958",
               "report": {
                 "reportId": "9f25ba46567153873e1173cecee8a0b8fca9db73d2461de222b88007cb996e68",
                 "riskLevel": "low",
@@ -189048,8 +189048,8 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-22T08:09:33.000Z",
-              "activeWeeks12": 4,
+              "latestSourceActivityAt": "2026-11-28T03:36:40.000Z",
+              "activeWeeks12": 6,
               "weeklyActivity": [
                 false,
                 true,
@@ -189060,21 +189060,21 @@
                 true,
                 false,
                 false,
+                true,
                 false,
-                false,
-                false
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 194,
-              "forks": 13,
-              "watchers": 8,
-              "aggregate": 215
+              "stars": 208,
+              "forks": 12,
+              "watchers": 7,
+              "aggregate": 227
             },
-            "repositorySizeKb": 565080,
+            "repositorySizeKb": 555925,
             "license": {
               "status": "missing",
               "label": "Missing",
@@ -189099,7 +189099,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-07T16:16:57.032Z",
+            "refreshedAt": "2026-12-02T04:48:37.656Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -194537,8 +194537,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "986dd7f5395a81cef2b90c4de6d2c8bb13130edf",
+              "freshness": "stale",
+              "currentSha": "dd03697ab8757db054d875deca6a90f8bfdce958",
               "report": {
                 "reportId": "9f25ba46567153873e1173cecee8a0b8fca9db73d2461de222b88007cb996e68",
                 "riskLevel": "low",
@@ -194725,8 +194725,8 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-22T08:09:33.000Z",
-              "activeWeeks12": 4,
+              "latestSourceActivityAt": "2026-11-28T03:36:40.000Z",
+              "activeWeeks12": 6,
               "weeklyActivity": [
                 false,
                 true,
@@ -194737,21 +194737,21 @@
                 true,
                 false,
                 false,
+                true,
                 false,
-                false,
-                false
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 194,
-              "forks": 13,
-              "watchers": 8,
-              "aggregate": 215
+              "stars": 208,
+              "forks": 12,
+              "watchers": 7,
+              "aggregate": 227
             },
-            "repositorySizeKb": 565080,
+            "repositorySizeKb": 555925,
             "license": {
               "status": "missing",
               "label": "Missing",
@@ -194776,7 +194776,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-07T16:16:57.032Z",
+            "refreshedAt": "2026-12-02T04:48:37.656Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -207516,8 +207516,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "986dd7f5395a81cef2b90c4de6d2c8bb13130edf",
+              "freshness": "stale",
+              "currentSha": "dd03697ab8757db054d875deca6a90f8bfdce958",
               "report": {
                 "reportId": "9f25ba46567153873e1173cecee8a0b8fca9db73d2461de222b88007cb996e68",
                 "riskLevel": "low",
@@ -207704,8 +207704,8 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-22T08:09:33.000Z",
-              "activeWeeks12": 4,
+              "latestSourceActivityAt": "2026-11-28T03:36:40.000Z",
+              "activeWeeks12": 6,
               "weeklyActivity": [
                 false,
                 true,
@@ -207716,21 +207716,21 @@
                 true,
                 false,
                 false,
+                true,
                 false,
-                false,
-                false
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 194,
-              "forks": 13,
-              "watchers": 8,
-              "aggregate": 215
+              "stars": 208,
+              "forks": 12,
+              "watchers": 7,
+              "aggregate": 227
             },
-            "repositorySizeKb": 565080,
+            "repositorySizeKb": 555925,
             "license": {
               "status": "missing",
               "label": "Missing",
@@ -207755,7 +207755,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-07T16:16:57.032Z",
+            "refreshedAt": "2026-12-02T04:48:37.656Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -221402,8 +221402,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "986dd7f5395a81cef2b90c4de6d2c8bb13130edf",
+              "freshness": "stale",
+              "currentSha": "dd03697ab8757db054d875deca6a90f8bfdce958",
               "report": {
                 "reportId": "9f25ba46567153873e1173cecee8a0b8fca9db73d2461de222b88007cb996e68",
                 "riskLevel": "low",
@@ -221590,8 +221590,8 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-22T08:09:33.000Z",
-              "activeWeeks12": 4,
+              "latestSourceActivityAt": "2026-11-28T03:36:40.000Z",
+              "activeWeeks12": 6,
               "weeklyActivity": [
                 false,
                 true,
@@ -221602,21 +221602,21 @@
                 true,
                 false,
                 false,
+                true,
                 false,
-                false,
-                false
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 194,
-              "forks": 13,
-              "watchers": 8,
-              "aggregate": 215
+              "stars": 208,
+              "forks": 12,
+              "watchers": 7,
+              "aggregate": 227
             },
-            "repositorySizeKb": 565080,
+            "repositorySizeKb": 555925,
             "license": {
               "status": "missing",
               "label": "Missing",
@@ -221641,7 +221641,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-07T16:16:57.032Z",
+            "refreshedAt": "2026-12-02T04:48:37.656Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -250020,8 +250020,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "986dd7f5395a81cef2b90c4de6d2c8bb13130edf",
+              "freshness": "stale",
+              "currentSha": "dd03697ab8757db054d875deca6a90f8bfdce958",
               "report": {
                 "reportId": "9f25ba46567153873e1173cecee8a0b8fca9db73d2461de222b88007cb996e68",
                 "riskLevel": "low",
@@ -250208,8 +250208,8 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-22T08:09:33.000Z",
-              "activeWeeks12": 4,
+              "latestSourceActivityAt": "2026-11-28T03:36:40.000Z",
+              "activeWeeks12": 6,
               "weeklyActivity": [
                 false,
                 true,
@@ -250220,21 +250220,21 @@
                 true,
                 false,
                 false,
+                true,
                 false,
-                false,
-                false
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 194,
-              "forks": 13,
-              "watchers": 8,
-              "aggregate": 215
+              "stars": 208,
+              "forks": 12,
+              "watchers": 7,
+              "aggregate": 227
             },
-            "repositorySizeKb": 565080,
+            "repositorySizeKb": 555925,
             "license": {
               "status": "missing",
               "label": "Missing",
@@ -250259,7 +250259,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-07T16:16:57.032Z",
+            "refreshedAt": "2026-12-02T04:48:37.656Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -261885,8 +261885,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "c15d6d7b2989d163128f7c93e5003899b5ad6995",
+              "freshness": "stale",
+              "currentSha": "4f369257faaf5483a542a10c083afb5cc88e7d3e",
               "report": {
                 "reportId": "d8af64400b7df60c13f6a79c1e54efd1e922a41c09c753e991935bbcaf212011",
                 "riskLevel": "low",
@@ -261972,19 +261972,19 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 30,
-              "forks": 11,
+              "stars": 31,
+              "forks": 12,
               "watchers": 0,
-              "aggregate": 41
+              "aggregate": 43
             },
-            "repositorySizeKb": 1426,
+            "repositorySizeKb": 1193,
             "license": {
               "status": "osi-approved",
               "label": "AGPL-3.0",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-07T16:16:59.340Z",
+            "refreshedAt": "2026-12-02T04:48:40.596Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -267031,8 +267031,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "986dd7f5395a81cef2b90c4de6d2c8bb13130edf",
+              "freshness": "stale",
+              "currentSha": "dd03697ab8757db054d875deca6a90f8bfdce958",
               "report": {
                 "reportId": "9f25ba46567153873e1173cecee8a0b8fca9db73d2461de222b88007cb996e68",
                 "riskLevel": "low",
@@ -267219,8 +267219,8 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-22T08:09:33.000Z",
-              "activeWeeks12": 4,
+              "latestSourceActivityAt": "2026-11-28T03:36:40.000Z",
+              "activeWeeks12": 6,
               "weeklyActivity": [
                 false,
                 true,
@@ -267231,21 +267231,21 @@
                 true,
                 false,
                 false,
+                true,
                 false,
-                false,
-                false
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 194,
-              "forks": 13,
-              "watchers": 8,
-              "aggregate": 215
+              "stars": 208,
+              "forks": 12,
+              "watchers": 7,
+              "aggregate": 227
             },
-            "repositorySizeKb": 565080,
+            "repositorySizeKb": 555925,
             "license": {
               "status": "missing",
               "label": "Missing",
@@ -267270,7 +267270,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-07T16:16:57.032Z",
+            "refreshedAt": "2026-12-02T04:48:37.656Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -339471,8 +339471,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "c15d6d7b2989d163128f7c93e5003899b5ad6995",
+              "freshness": "stale",
+              "currentSha": "4f369257faaf5483a542a10c083afb5cc88e7d3e",
               "report": {
                 "reportId": "d8af64400b7df60c13f6a79c1e54efd1e922a41c09c753e991935bbcaf212011",
                 "riskLevel": "low",
@@ -339558,19 +339558,19 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 30,
-              "forks": 11,
+              "stars": 31,
+              "forks": 12,
               "watchers": 0,
-              "aggregate": 41
+              "aggregate": 43
             },
-            "repositorySizeKb": 1426,
+            "repositorySizeKb": 1193,
             "license": {
               "status": "osi-approved",
               "label": "AGPL-3.0",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-07T16:16:59.340Z",
+            "refreshedAt": "2026-12-02T04:48:40.596Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",

@@ -9,18 +9,28 @@
     "url": "https://github.com/NemoVonNirgend/NemoEngine",
     "description": "A achieve of my SillyTavern Preset.",
     "default_branch": "main",
-    "head_sha": "986dd7f5395a81cef2b90c4de6d2c8bb13130edf",
-    "head_committed_at": "2026-10-22T08:09:33.000Z",
+    "head_sha": "dd03697ab8757db054d875deca6a90f8bfdce958",
+    "head_committed_at": "2026-11-28T03:36:40.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2025-05-22T03:32:50.000Z",
-    "size_kb": 565080
+    "size_kb": 555925
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-22T08:09:33.000Z",
+    "latest_source_activity_at": "2026-11-28T03:36:40.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-28T03:36:40.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-09",
+        "latest_at": "2026-11-14T19:47:45.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-10-19",
         "latest_at": "2026-10-22T08:09:33.000Z",
@@ -40,38 +50,23 @@
         "week_start": "2026-09-14",
         "latest_at": "2026-09-19T04:47:30.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-01T17:27:00.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-17",
-        "latest_at": "2026-08-19T06:31:02.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-10",
-        "latest_at": "2026-08-16T04:46:28.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-10-22T13:08:30.617Z",
+    "baseline_completed_at": "2026-12-02T04:46:03.872Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "986dd7f5395a81cef2b90c4de6d2c8bb13130edf"
+    "evidence_head_sha": "dd03697ab8757db054d875deca6a90f8bfdce958"
   },
   "community": {
-    "stars_count": 194,
-    "forks_count": 13,
-    "watchers_count": 8,
-    "aggregate": 215
+    "stars_count": 208,
+    "forks_count": 12,
+    "watchers_count": 7,
+    "aggregate": 227
   },
   "license": { "status": "missing", "spdx_id": null, "source_path": null },
-  "refreshed_at": "2026-11-07T16:16:57.032Z",
+  "refreshed_at": "2026-12-02T04:48:37.656Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -83,7 +78,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-07T16:14:36.133Z",
+    "refreshed_at": "2026-12-02T04:46:03.872Z",
     "stale_since": null
   }
 }

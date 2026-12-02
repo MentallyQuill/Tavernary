@@ -9,13 +9,13 @@
     "url": "https://github.com/BlueprintCoding/SillyTavern-Character-Tag-Manager",
     "description": null,
     "default_branch": "main",
-    "head_sha": "c15d6d7b2989d163128f7c93e5003899b5ad6995",
-    "head_committed_at": "2025-09-14T22:07:44.000Z",
+    "head_sha": "4f369257faaf5483a542a10c083afb5cc88e7d3e",
+    "head_committed_at": "2026-11-23T03:45:41.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2025-05-28T02:33:11.000Z",
-    "size_kb": 1426
+    "size_kb": 1193
   },
   "source_health": "healthy",
   "activity": {
@@ -24,22 +24,22 @@
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-09-29T23:35:00.322Z",
+    "baseline_completed_at": "2026-12-02T04:46:04.581Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "c15d6d7b2989d163128f7c93e5003899b5ad6995"
+    "evidence_head_sha": "4f369257faaf5483a542a10c083afb5cc88e7d3e"
   },
   "community": {
-    "stars_count": 30,
-    "forks_count": 11,
+    "stars_count": 31,
+    "forks_count": 12,
     "watchers_count": 0,
-    "aggregate": 41
+    "aggregate": 43
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-07T16:16:59.340Z",
+  "refreshed_at": "2026-12-02T04:48:40.596Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -49,7 +49,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-07T16:15:07.733Z",
+    "refreshed_at": "2026-12-02T04:46:04.581Z",
     "stale_since": null
   }
 }
