@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "e6fe6be1dc9dea8ecdb53b058d63e05e51823161485ca33fe8e5e3f7214ee9a0",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-739396018:lenanderson-sillytavern-csssnippets",
+      "inputDigest": "6cf14016ecd303cd14ab274425e87426ecaae7121175f6d99c4149e5b5543943",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-07T23:15:36.083Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-739396018",
+    "identity": "github:739396018"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46788378757,
+    "sourceSha": "278c79091a7b79cb25432125cca9597aa058d408"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/lenanderson-sillytavern-csssnippets.json",
+      "sha256": "1745af7d590ccf21df1fc4c91df691e767f11383d9ae117fdb679789c4aaeec4",
+      "gitBlobSha": "d5a9122826a5e917cbe5d39e071c8fd62783c747"
+    }
+  ]
+}
