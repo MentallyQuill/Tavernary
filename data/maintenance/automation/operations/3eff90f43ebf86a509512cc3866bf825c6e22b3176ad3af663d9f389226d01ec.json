@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "3eff90f43ebf86a509512cc3866bf825c6e22b3176ad3af663d9f389226d01ec",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-988091598:nemovonnirgend-nemoengine",
+      "inputDigest": "f2888a745eddb643de36212905fa384792c0fa0ca9c8f322e21a4e8db524887c",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-07T16:16:57.032Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "superseded",
+        "reasonCode": "input-superseded"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-02T02:39:18.931Z",
+  "completedAt": null
+}
