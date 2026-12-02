@@ -9165,7 +9165,7 @@
       "name": "Lumiverse LumiState",
       "kind": "extension",
       "metadataStatus": "curated",
-      "sourceStatus": "healthy",
+      "sourceStatus": "stale",
       "primaryFunction": "interface-workflow",
       "summary": "LumiState coordinates shared scene state across Lumiverse extensions like LumiWeather, LumiWorld, and LumiMind. It validates snapshots and republishes one stable endpoint while preserving source ownership.",
       "canonicalUrl": "https://github.com/Archkr/Lumiverse-LumiState",
@@ -9201,8 +9201,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "3dc4ebf21053fa24917117f84a8344ac6f6c83da",
+        "freshness": "unavailable",
+        "currentSha": null,
         "report": {
           "reportId": "aec55d11da7c5b28ac688a7b191ed0cfd9a947e6004b8719dc01850de902fe3f",
           "riskLevel": "low",
@@ -9320,7 +9320,7 @@
       },
       "preset": null,
       "refreshedAt": "2026-11-07T23:15:30.039Z",
-      "staleSince": null,
+      "staleSince": "2026-12-02T04:45:55.033Z",
       "install": null,
       "fork": null,
       "search": {
@@ -55010,7 +55010,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-07T23:14:48.904Z",
+      "refreshedAt": "2026-12-02T04:47:51.061Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
