@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b6167351f1ebf2c6365e437ea009d703aee9872c45e2e672da36cebc26d7597b",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1303397173:archkr-lumiverse-lumistate",
+      "inputDigest": "4b62b8f29c58417399997472455193c4d8459d010bd477519d49381ee0108f2b",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-07T23:15:30.039Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "permanent",
+        "reasonCode": "authorization-lost"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-02T05:41:19.156Z",
+  "completedAt": null
+}
