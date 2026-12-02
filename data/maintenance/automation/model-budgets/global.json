@@ -35353,7 +35353,10 @@
       "reservedMicrousd": 0,
       "createdAt": "2026-12-02T00:41:43.290Z",
       "expiresAt": "2026-12-02T01:26:43.290Z",
-      "producer": null,
+      "producer": {
+        "runId": 46781748432,
+        "workflow": ".github/workflows/review-catalog-policy.yml"
+      },
       "settled": false,
       "usage": null
     },
@@ -35369,7 +35372,10 @@
       "reservedMicrousd": 0,
       "createdAt": "2026-12-02T00:41:43.290Z",
       "expiresAt": "2026-12-02T01:26:43.290Z",
-      "producer": null,
+      "producer": {
+        "runId": 46781748432,
+        "workflow": ".github/workflows/review-catalog-policy.yml"
+      },
       "settled": false,
       "usage": null
     }
