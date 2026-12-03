@@ -9,18 +9,23 @@
     "url": "https://github.com/st1ksi/Extension-Blackboard",
     "description": "Prepare objective roleplay worlds before interaction in SillyTavern: fixed facts, independent timelines, game profiles and optional private checks to reduce quantum-ogre retcons and sycophancy.",
     "default_branch": "main",
-    "head_sha": "ee64233aaf480e1a07b8811fc7dc153053c67e98",
-    "head_committed_at": "2026-11-06T21:26:14.000Z",
+    "head_sha": "62483d7bf62ed181ec4c12a96cad67a13b038b35",
+    "head_committed_at": "2026-11-16T09:10:23.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-10-13T13:31:26.000Z",
-    "size_kb": 1630
+    "size_kb": 1815
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-06T21:26:14.000Z",
+    "latest_source_activity_at": "2026-11-16T09:10:23.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-16T09:10:23.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-02",
         "latest_at": "2026-11-06T21:26:14.000Z",
@@ -38,32 +43,32 @@
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-11-06T21:26:37.000Z",
+    "latest_release_at": "2026-11-16T09:10:32.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-08T10:40:02.109Z",
+    "baseline_completed_at": "2026-12-03T09:16:30.490Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "ee64233aaf480e1a07b8811fc7dc153053c67e98"
+    "evidence_head_sha": "62483d7bf62ed181ec4c12a96cad67a13b038b35"
   },
   "community": {
-    "stars_count": 6,
+    "stars_count": 7,
     "forks_count": 0,
-    "watchers_count": 0,
-    "aggregate": 6
+    "watchers_count": 1,
+    "aggregate": 8
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-08T10:40:02.109Z",
+  "refreshed_at": "2026-12-03T09:18:48.695Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [{ "login": "st1ksi", "type": "User", "provider": "github" }],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-08T10:40:02.109Z",
+    "refreshed_at": "2026-12-03T09:16:30.490Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
