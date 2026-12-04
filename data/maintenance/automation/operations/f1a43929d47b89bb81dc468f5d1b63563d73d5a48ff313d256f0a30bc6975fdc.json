@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f1a43929d47b89bb81dc468f5d1b63563d73d5a48ff313d256f0a30bc6975fdc",
+    "identity": {
+      "kind": "refresh",
+      "subject": "source:github-1276977142",
+      "inputDigest": "70008a681abf448e956bad91ef97e1951ff95a2098367dac9f05d9953bf37ecc",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-08T14:29:01.265Z",
+    "nextEligibleAt": "2026-12-04T08:39:12.347Z",
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "transient",
+        "reasonCode": "github-inventory-unavailable"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-04T08:33:54.286Z",
+  "completedAt": null
+}
