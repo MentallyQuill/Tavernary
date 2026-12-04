@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "d0559826bf2529b4f7928dd681951f0cfa388eb5182839238d91d16409ec3e0a",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1195300925:hydall-glaze",
+      "inputDigest": "12f662fb3e089e52688a65c0595684cd6a63a18d70a704ce2ca4001a38574a27",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-08T14:25:22.520Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1195300925",
+    "identity": "github:1195300925"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47281537471,
+    "sourceSha": "4ab778b495ee43934bf430f13ad2b288744cc2bb"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/hydall-glaze.json",
+      "sha256": "ed3c77ad04a95f7e0fdb1f44a67d3e77260394a93cc960869d953ed929495516",
+      "gitBlobSha": "f9494dd3356b8ed50588ba9095250f2d4f370fc5"
+    }
+  ]
+}

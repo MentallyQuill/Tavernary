@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "7ca120fb4149b1076e974f4c3e778854a504c76f5e4b5467ce1e9ee97dc64499",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1289855929:sca255-lumiverse-autoimg",
+      "inputDigest": "27421d425631cf3c9a29ea746e0ad9b45aed08697571cf2ea4baa1e3f11fcda3",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-08T14:28:51.964Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1289855929",
+    "identity": "github:1289855929"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47282635226,
+    "sourceSha": "6f04664e60adc49e38b3d97e0623535117d6420a"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/sca255-lumiverse-autoimg.json",
+      "sha256": "b419ebfb0be578ef40442e0cd3f164b1c3f1832e1967465684754db7261db84d",
+      "gitBlobSha": "6171efc178575b43f4888856eec71f496d385a1e"
+    }
+  ]
+}

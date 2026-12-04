@@ -9,58 +9,43 @@
     "url": "https://github.com/Lodactio/Extension-Summaryception",
     "description": "Sillytavern memory plug-in",
     "default_branch": "main",
-    "head_sha": "6a0afdc84fbd8f410db53738fa0f91d6a009eeb6",
-    "head_committed_at": "2026-09-06T21:47:02.000Z",
+    "head_sha": "8b9d2e6c9c9be897687fc73632574a428cb7f998",
+    "head_committed_at": "2026-11-23T00:04:17.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-04-08T08:14:54.000Z",
-    "size_kb": 117
+    "size_kb": 122
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-09-06T21:18:14.000Z",
+    "latest_source_activity_at": "2026-11-23T00:01:03.000Z",
     "source_weeks": [
       {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-06T21:18:14.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-17",
-        "latest_at": "2026-08-23T19:14:22.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-07-27",
-        "latest_at": "2026-08-01T05:22:38.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-07-13",
-        "latest_at": "2026-07-16T20:20:06.000Z",
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-23T00:01:03.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-09-07T13:32:56.615Z",
+    "baseline_completed_at": "2026-12-03T09:16:13.520Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "6a0afdc84fbd8f410db53738fa0f91d6a009eeb6"
+    "evidence_head_sha": "8b9d2e6c9c9be897687fc73632574a428cb7f998"
   },
   "community": {
-    "stars_count": 188,
+    "stars_count": 193,
     "forks_count": 38,
     "watchers_count": 2,
-    "aggregate": 228
+    "aggregate": 233
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-08T14:28:01.513Z",
+  "refreshed_at": "2026-12-03T09:18:09.777Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -73,7 +58,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-08T14:26:18.411Z",
+    "refreshed_at": "2026-12-03T09:16:13.520Z",
     "stale_since": null
   }
 }
