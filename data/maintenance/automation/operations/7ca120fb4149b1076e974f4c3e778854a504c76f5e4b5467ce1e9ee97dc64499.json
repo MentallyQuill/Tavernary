@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "7ca120fb4149b1076e974f4c3e778854a504c76f5e4b5467ce1e9ee97dc64499",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1289855929:sca255-lumiverse-autoimg",
+      "inputDigest": "27421d425631cf3c9a29ea746e0ad9b45aed08697571cf2ea4baa1e3f11fcda3",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-08T14:28:51.964Z",
+    "nextEligibleAt": null,
+    "expectedSha": "df5d4dc61d0a42ed230cb3c1eeeeeec79c87be13",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-04T08:14:43.847Z",
+  "completedAt": null
+}
