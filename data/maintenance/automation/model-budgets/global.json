@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updatedAt": "2026-12-04T07:19:08.727Z",
+  "updatedAt": "2026-12-04T07:26:54.631Z",
   "days": [
     {
       "day": "2026-10-10",
@@ -269,8 +269,8 @@
     },
     {
       "day": "2026-12-04",
-      "requests": 32,
-      "tokens": 1560000
+      "requests": 36,
+      "tokens": 1755000
     }
   ],
   "months": [
@@ -287,7 +287,7 @@
     {
       "month": "2026-12",
       "reservedMicrousd": 0,
-      "unpricedTokens": 5460000
+      "unpricedTokens": 5655000
     }
   ],
   "tickets": [
@@ -36342,6 +36342,38 @@
         "runId": 47288753892,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
+      "settled": false,
+      "usage": null
+    },
+    {
+      "id": "0276577eb28a4be70b96d75c94603f02efe0c96f8d3daf703ea2d81b31c6fc1b",
+      "operationKey": "b5dc68bb8d7d771d4e6aba80edef61bb9665d50a73e717bdd258f19751ccbc44",
+      "requestId": "writer-47280977571:0",
+      "day": "2026-12-04",
+      "model": "z-ai/glm-5.3",
+      "requestCount": 3,
+      "requestedTokens": 180000,
+      "price": null,
+      "reservedMicrousd": 0,
+      "createdAt": "2026-12-04T07:26:54.631Z",
+      "expiresAt": "2026-12-04T08:11:54.631Z",
+      "producer": null,
+      "settled": false,
+      "usage": null
+    },
+    {
+      "id": "7ac1572d1f4cb50d471fe4899964ff718baecdba1ae8df7f665a81e808b06414",
+      "operationKey": "b5dc68bb8d7d771d4e6aba80edef61bb9665d50a73e717bdd258f19751ccbc44",
+      "requestId": "writer-47280977571:1",
+      "day": "2026-12-04",
+      "model": "z-ai/glm-5.3",
+      "requestCount": 1,
+      "requestedTokens": 15000,
+      "price": null,
+      "reservedMicrousd": 0,
+      "createdAt": "2026-12-04T07:26:54.631Z",
+      "expiresAt": "2026-12-04T08:11:54.631Z",
+      "producer": null,
       "settled": false,
       "usage": null
     }
