@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "d0559826bf2529b4f7928dd681951f0cfa388eb5182839238d91d16409ec3e0a",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1195300925:hydall-glaze",
+      "inputDigest": "12f662fb3e089e52688a65c0595684cd6a63a18d70a704ce2ca4001a38574a27",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-08T14:25:22.520Z",
+    "nextEligibleAt": null,
+    "expectedSha": "df5d4dc61d0a42ed230cb3c1eeeeeec79c87be13",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-04T08:14:43.847Z",
+  "completedAt": null
+}
