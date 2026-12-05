@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b1b0a82f6c285568a46cfb6d867ca341962d6e694d6da93b30cb6b426fa964a1",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-945720767:bmen25124-sillytavern-mcp-client",
+      "inputDigest": "933cad71737ccfcf019de04e610e99d49b48e8dcca11f3e5f301f94652c25b7d",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-09T06:58:43.191Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d9ef4db9de975baa771b019206ef28cae7151ebe",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T16:06:18.943Z",
+  "completedAt": null
+}
