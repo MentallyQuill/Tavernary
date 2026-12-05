@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "6b0f940b79c6d6a095d35484b12889b173fa8af745193c6f80f5201938577d21",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1237502934:alatheus1-marinara-engine-game-sessions",
+      "inputDigest": "64f07907c887e8fa98bfd5293cffca9806e019749bc30936469a3b1d75f4d02b",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T16:29:33.672Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1237502934",
+    "identity": "github:1237502934"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46278242527,
+    "sourceSha": "c438a92c5fe268e5634344f8cffc9bd8c71635b4"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/alatheus1-marinara-engine-game-sessions.json",
+      "sha256": "6f870359fa8593a6b7625f6a41c9ab77ab5beebfc4ebf48789337e34ac543417",
+      "gitBlobSha": "ce7236c4dd9080f2249684af0ca5bb33ce3efc9b"
+    }
+  ]
+}

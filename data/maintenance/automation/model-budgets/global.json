@@ -34589,8 +34589,11 @@
         "runId": 46278242527,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 1,
+        "tokens": 8992
+      }
     },
     {
       "id": "c4373e0536169844e71b0c5820cdde3523b5e40a558534597c8014cb8c141b25",
@@ -34608,8 +34611,11 @@
         "runId": 46278242527,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 0,
+        "tokens": 0
+      }
     },
     {
       "id": "263fb9abdd481e3807a50e5de16934b40c98774dade37444f233545c8c74ddb9",
@@ -34753,8 +34759,11 @@
         "runId": 46281367399,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 1,
+        "tokens": 7687
+      }
     },
     {
       "id": "bfb3073608ebd4f64b8a647afc44986d56b8dae35b841f5059d7665d7d8febe7",
@@ -34772,8 +34781,11 @@
         "runId": 46281367399,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 0,
+        "tokens": 0
+      }
     },
     {
       "id": "c4df962ddc405492f4f384254dbfab4a5e080e4ad6c78d629412e1a839aff251",

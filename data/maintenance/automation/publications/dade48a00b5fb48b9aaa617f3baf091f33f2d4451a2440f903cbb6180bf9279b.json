@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "dade48a00b5fb48b9aaa617f3baf091f33f2d4451a2440f903cbb6180bf9279b",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1088497436:kangjoseph90-risu-inlaymanager",
+      "inputDigest": "ef2b6534cbdc4cb8de0d4f07c50957193ddd5ae53f72713d9d04f6ce2267b171",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T16:30:12.647Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1088497436",
+    "identity": "github:1088497436"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46281367399,
+    "sourceSha": "d3174d4726a5210e545ce9ba58b6516c85b33e06"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/kangjoseph90-risu-inlaymanager.json",
+      "sha256": "66500b2f1464a67409502fe3bfb506351a9358628be2ac4048283fd48b89e729",
+      "gitBlobSha": "0c07f941c27e0789940c4c7e885ce2bc46450cb8"
+    }
+  ]
+}
