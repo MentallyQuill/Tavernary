@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "17cc8688dfebd6f3983fafeb6627ef2636c027c58c754ddcd96f61c4369f20ca",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-747254693:lenanderson-sillytavern-lalib",
+      "inputDigest": "385a229c439d1e6ace5e83a3f21beaac890e074148e187d16bd959d27eb62c39",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T16:29:16.799Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-747254693",
+    "identity": "github:747254693"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46279854433,
+    "sourceSha": "a9bafbfffbda94045be7578d84e2c1d04b975ad9"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/lenanderson-sillytavern-lalib.json",
+      "sha256": "07d965d05e8b4175bffcffc346d172e72814c277ff0fa487f57835567138c386",
+      "gitBlobSha": "43d37e1bc71232dec3ad36f08216e3bd1eaa979a"
+    }
+  ]
+}
