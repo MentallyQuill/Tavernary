@@ -9,50 +9,35 @@
     "url": "https://github.com/mokimoko/SillyTavern-StoryManager",
     "description": "a SillyTavern extension that helps with the management of multiple chat files in the same storyline or universe",
     "default_branch": "main",
-    "head_sha": "435c6f1f275efa1c6f4b8a8c645e9c6431f850ca",
-    "head_committed_at": "2026-09-26T17:37:55.000Z",
+    "head_sha": "fbf0944b02263b24284d35c12a3612912a1889df",
+    "head_committed_at": "2026-12-01T15:13:06.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-06-20T17:14:40.000Z",
-    "size_kb": 159
+    "size_kb": 179
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-09-26T17:37:55.000Z",
+    "latest_source_activity_at": "2026-12-01T15:01:03.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-01T15:01:03.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-09-21",
         "latest_at": "2026-09-26T17:37:55.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-06T20:21:45.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-17",
-        "latest_at": "2026-08-19T19:17:31.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-10",
-        "latest_at": "2026-08-13T15:26:06.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-07-06",
-        "latest_at": "2026-07-08T17:37:19.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-09-27T13:07:04.032Z",
+    "baseline_completed_at": "2026-12-04T16:09:16.669Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "435c6f1f275efa1c6f4b8a8c645e9c6431f850ca"
+    "evidence_head_sha": "fbf0944b02263b24284d35c12a3612912a1889df"
   },
   "community": {
     "stars_count": 6,
@@ -65,7 +50,7 @@
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-09T00:01:49.637Z",
+  "refreshed_at": "2026-12-04T16:11:47.529Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -73,7 +58,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-08T23:59:23.892Z",
+    "refreshed_at": "2026-12-04T16:09:16.669Z",
     "stale_since": null
   }
 }
