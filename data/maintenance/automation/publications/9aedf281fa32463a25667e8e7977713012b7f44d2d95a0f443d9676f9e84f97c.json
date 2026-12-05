@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "9aedf281fa32463a25667e8e7977713012b7f44d2d95a0f443d9676f9e84f97c",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1254744625:cspiritsong-stlorebookmanipulator",
+      "inputDigest": "497007d08a5071e2e373cd1086bc4d4dd2136aecf6ff88510d198f26d8437a34",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T16:29:33.490Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1254744625",
+    "identity": "github:1254744625"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46280568952,
+    "sourceSha": "dfa369d2d8ec25468501e2d91184a371666c4100"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/cspiritsong-stlorebookmanipulator.json",
+      "sha256": "e2ce2db553e4dad4df7493130da7b30065f58a2badcc357a23d6185e538ee2d7",
+      "gitBlobSha": "ffef4fd9dd55e09ddc36b3417023b1c13a476628"
+    }
+  ]
+}
