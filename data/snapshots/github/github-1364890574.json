@@ -17,7 +17,7 @@
     "created_at": "2026-09-10T20:33:36.000Z",
     "size_kb": 40
   },
-  "source_health": "healthy",
+  "source_health": "unavailable",
   "activity": {
     "latest_source_activity_at": "2026-09-11T05:10:29.000Z",
     "source_weeks": [
@@ -42,7 +42,7 @@
   },
   "license": { "status": "missing", "spdx_id": null, "source_path": null },
   "refreshed_at": "2026-11-09T06:24:04.902Z",
-  "stale_since": null,
+  "stale_since": "2026-12-05T16:32:07.973Z",
   "contributors": {
     "accounts": [{ "login": "Hooch88", "type": "User", "provider": "github" }],
     "method": "repository-contributors",
