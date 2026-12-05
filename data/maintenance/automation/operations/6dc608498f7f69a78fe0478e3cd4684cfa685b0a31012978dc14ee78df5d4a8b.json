@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "6dc608498f7f69a78fe0478e3cd4684cfa685b0a31012978dc14ee78df5d4a8b",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1113293446:kristyku-inlinesummary",
+      "inputDigest": "41c1953e1cd506f70e1e3c638569a1e61112cab3c82201347c68d2b5cf0080df",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-09T09:00:22.711Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d9ef4db9de975baa771b019206ef28cae7151ebe",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T16:06:18.943Z",
+  "completedAt": null
+}
