@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "2806f56f902b6c52ee93c8d7d99b9e2a75e2b34026ae1a2235c7998f7e42efc7",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1409624682:mentallyquill-lattice",
+      "inputDigest": "40f02f86a1ddbcb8816f1d6d982781f89177532a66ac52870844585354c89d04",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-28T14:38:16.690Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d309448fa9c60e8c56468a635d7ea48f2361bae6",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T05:36:47.919Z",
+  "completedAt": null
+}
