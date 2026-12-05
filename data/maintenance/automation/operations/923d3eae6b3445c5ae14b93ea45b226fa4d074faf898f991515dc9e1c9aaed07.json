@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "923d3eae6b3445c5ae14b93ea45b226fa4d074faf898f991515dc9e1c9aaed07",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1120101080:mechamarmot-sillytavern-mazemaster",
+      "inputDigest": "69de48c839ef920da28551c634f32460063b3a0cea31656114b76b60a9e75432",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-09T02:33:05.700Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d9ef4db9de975baa771b019206ef28cae7151ebe",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T16:06:18.943Z",
+  "completedAt": null
+}
