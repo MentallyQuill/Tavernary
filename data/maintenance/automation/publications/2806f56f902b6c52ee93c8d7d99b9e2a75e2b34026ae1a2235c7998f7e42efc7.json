@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "2806f56f902b6c52ee93c8d7d99b9e2a75e2b34026ae1a2235c7998f7e42efc7",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1409624682:mentallyquill-lattice",
+      "inputDigest": "40f02f86a1ddbcb8816f1d6d982781f89177532a66ac52870844585354c89d04",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-28T14:38:16.690Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1409624682",
+    "identity": "github:1409624682"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 46157222215,
+    "sourceSha": "975e460a6070984e1fdb03e90f16d4bf86b8e66d"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/mentallyquill-lattice.json",
+      "sha256": "16f968180e25770141365efbf6d078aa7bdb65c637cfd428c2897d7a801877ca",
+      "gitBlobSha": "6fb57027a44a04e6d7c5486a1e5368ed97e8a995"
+    }
+  ]
+}
