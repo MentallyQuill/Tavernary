@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "9aedf281fa32463a25667e8e7977713012b7f44d2d95a0f443d9676f9e84f97c",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1254744625:cspiritsong-stlorebookmanipulator",
+      "inputDigest": "497007d08a5071e2e373cd1086bc4d4dd2136aecf6ff88510d198f26d8437a34",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-29T16:29:33.490Z",
+    "nextEligibleAt": null,
+    "expectedSha": "6ea3f7f72628a3e1c8d23b5300732555373a5114",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T08:49:07.864Z",
+  "completedAt": null
+}
