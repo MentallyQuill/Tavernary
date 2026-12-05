@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "7eaed75784406543c6046805797fb75b88c2e01175409c7d8a91ab2b2fb66442",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1379666281:kohz87-world-state-alpha",
+      "inputDigest": "5113571ed3e6fe94d0bef6c44432bd288e7a2cf1e42324ea333e3c140b425349",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-09T06:58:24.834Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d9ef4db9de975baa771b019206ef28cae7151ebe",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T16:06:18.943Z",
+  "completedAt": null
+}
