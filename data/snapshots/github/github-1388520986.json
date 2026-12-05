@@ -9,21 +9,41 @@
     "url": "https://github.com/platberlitz/Neconyan",
     "description": "Nyanyan! The cutest AIRP frontend, Neconyan!",
     "default_branch": "main",
-    "head_sha": "469f0b758d13eedfb3c5ecf8ef8d58aa0b228e95",
-    "head_committed_at": "2026-11-08T11:17:09.000Z",
+    "head_sha": "83e3c71a41d2a08be81ffbcbec5ec14ce72cdb69",
+    "head_committed_at": "2026-12-05T09:03:07.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-09-26T04:40:44.000Z",
-    "size_kb": 290853
+    "size_kb": 466996
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-08T10:18:10.000Z",
+    "latest_source_activity_at": "2026-12-05T09:03:07.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-05T09:03:07.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T21:40:38.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-22T23:35:05.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-09",
+        "latest_at": "2026-11-15T23:59:13.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-02",
-        "latest_at": "2026-11-08T10:18:10.000Z",
+        "latest_at": "2026-11-08T16:59:03.000Z",
         "precision": "exact"
       },
       {
@@ -62,37 +82,64 @@
         "precision": "exact"
       }
     ],
-    "provisional_weeks": null,
-    "latest_release_at": "2026-11-08T11:16:22.000Z",
-    "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-09T02:30:04.431Z",
+    "provisional_weeks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "latest_release_at": "2026-12-04T10:01:50.000Z",
+    "evidence_status": "provisional",
+    "baseline_completed_at": null,
     "baseline_attempts": 0,
     "evidence_head_sha": "469f0b758d13eedfb3c5ecf8ef8d58aa0b228e95"
   },
   "community": {
-    "stars_count": 24,
-    "forks_count": 1,
+    "stars_count": 31,
+    "forks_count": 2,
     "watchers_count": 2,
-    "aggregate": 27
+    "aggregate": 35
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-09T02:32:24.293Z",
+  "refreshed_at": "2026-12-05T10:47:00.210Z",
   "stale_since": null,
-  "activity_scan": null,
+  "activity_scan": {
+    "head_sha": "83e3c71a41d2a08be81ffbcbec5ec14ce72cdb69",
+    "cutoff_at": "2026-08-27T10:44:54.785Z",
+    "next_page": 26,
+    "next_index": 0,
+    "resolved_weeks": [
+      "2026-11-02",
+      "2026-11-09",
+      "2026-11-16",
+      "2026-11-23",
+      "2026-11-30"
+    ],
+    "pending_commit": null
+  },
   "contributors": {
     "accounts": [
       { "login": "platberlitz", "type": "User", "provider": "github" },
       { "login": "github-actions[bot]", "type": "Bot", "provider": "github" },
-      { "login": "toposem", "type": "User", "provider": "github" }
+      { "login": "toposem", "type": "User", "provider": "github" },
+      { "login": "YusufErenGoc", "type": "User", "provider": "github" }
     ],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-09T02:30:04.431Z",
+    "refreshed_at": "2026-12-05T10:44:54.785Z",
     "stale_since": null
   }
 }
