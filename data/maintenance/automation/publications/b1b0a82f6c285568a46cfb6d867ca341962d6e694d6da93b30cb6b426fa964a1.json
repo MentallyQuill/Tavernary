@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b1b0a82f6c285568a46cfb6d867ca341962d6e694d6da93b30cb6b426fa964a1",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-945720767:bmen25124-sillytavern-mcp-client",
+      "inputDigest": "933cad71737ccfcf019de04e610e99d49b48e8dcca11f3e5f301f94652c25b7d",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-09T06:58:43.191Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-945720767",
+    "identity": "github:945720767"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47534852317,
+    "sourceSha": "dc894bc2d0f2422b216efea53712f8eb15ad8132"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/bmen25124-sillytavern-mcp-client.json",
+      "sha256": "190a64facc32fe628feceb8263b763c1b79bc2585c5f6dd2ec05a9450d5418bc",
+      "gitBlobSha": "8d98fc9310e1d5ef9fbe68b80a3fb91d85d555cf"
+    }
+  ]
+}

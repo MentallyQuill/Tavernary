@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "9f5efb63eadf7593a6c241fdd333b511c2869d2c7eb69faad6842ec2ccf5776f",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1359516136:doomedskull1011-sillytavernandroid",
+      "inputDigest": "7986de4e7e84ab67542113b54f49f3e6ace1be80eb0e0712a6915e13beeabdc3",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-09T09:02:20.077Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1359516136",
+    "identity": "github:1359516136"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47537874113,
+    "sourceSha": "cb040b5f50d4172ac1479120f7f7619aae7e1c95"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/doomedskull1011-sillytavernandroid.json",
+      "sha256": "938664f6fa72203793aa4b4f59c08dd7b1bcaa22a5fb846a561d790ff8d761ee",
+      "gitBlobSha": "74a89505f2bc3c4f2c8db3734323f355a1787d51"
+    }
+  ]
+}

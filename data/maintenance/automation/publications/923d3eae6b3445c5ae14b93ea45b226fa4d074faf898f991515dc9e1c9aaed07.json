@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "923d3eae6b3445c5ae14b93ea45b226fa4d074faf898f991515dc9e1c9aaed07",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1120101080:mechamarmot-sillytavern-mazemaster",
+      "inputDigest": "69de48c839ef920da28551c634f32460063b3a0cea31656114b76b60a9e75432",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-09T02:33:05.700Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1120101080",
+    "identity": "github:1120101080"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47532760081,
+    "sourceSha": "0ce5007c426a0b89d96b0db3977fab30b10550f5"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/mechamarmot-sillytavern-mazemaster.json",
+      "sha256": "5b3cc7cda9f74d9704f2fb085c310729a9ff6b57578e5dc6a96390f27be7c4e9",
+      "gitBlobSha": "a666cf9a4a79f40e1d159ad75b6b8a545a3e015f"
+    }
+  ]
+}

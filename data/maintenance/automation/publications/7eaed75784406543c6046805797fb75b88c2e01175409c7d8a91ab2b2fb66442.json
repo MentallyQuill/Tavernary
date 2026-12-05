@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "7eaed75784406543c6046805797fb75b88c2e01175409c7d8a91ab2b2fb66442",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1379666281:kohz87-world-state-alpha",
+      "inputDigest": "5113571ed3e6fe94d0bef6c44432bd288e7a2cf1e42324ea333e3c140b425349",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-09T06:58:24.834Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1379666281",
+    "identity": "github:1379666281"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47534151748,
+    "sourceSha": "2b69802b24c7d05f58b7d6e372703be9ace7374c"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/kohz87-world-state-alpha.json",
+      "sha256": "b32183a263f8fff5968d783a3114a163645df825d8b23d63c6bae23f18ff3e6e",
+      "gitBlobSha": "d74e7d13fede76e4d2acda8e1603207e8a78cb83"
+    }
+  ]
+}

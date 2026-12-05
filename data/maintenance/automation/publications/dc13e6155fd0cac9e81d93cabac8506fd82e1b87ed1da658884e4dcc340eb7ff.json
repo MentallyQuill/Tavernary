@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "dc13e6155fd0cac9e81d93cabac8506fd82e1b87ed1da658884e4dcc340eb7ff",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1116424091:rmt120430-sillytavern-welcomeidlevoice",
+      "inputDigest": "acbb6822d363c0c7a753fb035c625f4a3deb31e490cbcd979ea54020b52c36ed",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-09T09:03:46.325Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1116424091",
+    "identity": "github:1116424091"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47538580198,
+    "sourceSha": "858dfd777bdac3a29623de4f9180f5bf53f62061"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/rmt120430-sillytavern-welcomeidlevoice.json",
+      "sha256": "b61e566b4dd6aecf359f1cb039654f90882db59293322e5e9e8c7393c5038037",
+      "gitBlobSha": "5f6f64e52b3fd24a8c8972f96748abd7f3e43155"
+    }
+  ]
+}

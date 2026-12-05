@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "72d7923415c534dd167fbdf216abcbe6e521bfd5de14cc3202d128f80c9fc1e2",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1171030721:spadic21-comfyinject",
+      "inputDigest": "16e1c08ffa4b23d35e113610806ceffe1d4effb97121b1c8176258369abfdff6",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-09T09:02:07.317Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1171030721",
+    "identity": "github:1171030721"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47537028878,
+    "sourceSha": "399c02623469802fbd395ce4e380043abfe7c48e"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/spadic21-comfyinject.json",
+      "sha256": "dc7b904dcca2c7ac77bde099a980a846873ca98a08cb54936acc1c59664d2607",
+      "gitBlobSha": "7ef53bd36097fab4b78028a1c3eea6b2b1d5e591"
+    }
+  ]
+}

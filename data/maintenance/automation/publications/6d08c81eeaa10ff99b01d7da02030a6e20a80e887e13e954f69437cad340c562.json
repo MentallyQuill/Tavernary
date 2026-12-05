@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "6d08c81eeaa10ff99b01d7da02030a6e20a80e887e13e954f69437cad340c562",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1285208664:mentallyquill-recursion",
+      "inputDigest": "77346ab9081b7419833ba10251561dee1caf7792f2adf4e6793510bf0a27bfb1",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-09T11:27:30.160Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1285208664",
+    "identity": "github:1285208664"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47539356536,
+    "sourceSha": "5c3a34a8d08b8c2f46fe098f6239c157dd4c86ae"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/mentallyquill-recursion.json",
+      "sha256": "37d093614558181084a3bd056e8a91d6340668224ff2289a6e4a361255f76d85",
+      "gitBlobSha": "013de8f193eed23c97aea6ccb362b65b0b59f94f"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "6dc608498f7f69a78fe0478e3cd4684cfa685b0a31012978dc14ee78df5d4a8b",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1113293446:kristyku-inlinesummary",
+      "inputDigest": "41c1953e1cd506f70e1e3c638569a1e61112cab3c82201347c68d2b5cf0080df",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-09T09:00:22.711Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1113293446",
+    "identity": "github:1113293446"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47536247994,
+    "sourceSha": "d418dd52cb796d1cbcf62751ee50258de5f40f59"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/kristyku-inlinesummary.json",
+      "sha256": "29d94d9dc8b0e202026ea23a6be2e1ddd14da6bd505c3acaaf5e83bb2c5ca632",
+      "gitBlobSha": "47ed436ff3d2427c0e32d97e46cd954535c12171"
+    }
+  ]
+}

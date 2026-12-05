@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "43d75232c962ef5336a1f879cf35ef88fb4ed3bd9fe44faa0b8dd4afa1eeaf28",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1211877451:enerccio-sillytavern-persistentitemizedprompts",
+      "inputDigest": "299d02c6e38f0e2354b96992ef9a400d93be1ca32058600533f168a83991a678",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-09T06:46:08.951Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1211877451",
+    "identity": "github:1211877451"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47533416354,
+    "sourceSha": "aff56eb8b6bbe53aa2a89f6749b5db79e8f57d5e"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/enerccio-sillytavern-persistentitemizedprompts.json",
+      "sha256": "f41bc009212b678c482e0b798d90c028f5d618cd079765a7c81b6de07e0f2989",
+      "gitBlobSha": "865448d71177ac09b50ea30eaf3647d5640def89"
+    }
+  ]
+}
