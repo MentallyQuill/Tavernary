@@ -9,29 +9,30 @@
     "url": "https://github.com/virgilianshailer/AutoBackgound",
     "description": "Auto Background — SillyTavern Extension. Automatically detects scene/location changes in your chat and triggers background image generation via the Image Generation extension. Video demo https://youtu.be/p7qcV2_1a1Q",
     "default_branch": "main",
-    "head_sha": "a7d7456b50f8dba31ee787c7122cc4e5a15ac213",
-    "head_committed_at": "2026-05-23T06:46:38.000Z",
+    "head_sha": "4c50bb4fa754bca2d2c2afd451dcf50b75a67acd",
+    "head_committed_at": "2026-11-22T11:40:38.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-04-17T07:26:15.000Z",
-    "size_kb": 17
+    "size_kb": 35
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-05-23T06:46:38.000Z",
+    "latest_source_activity_at": "2026-11-22T11:40:38.000Z",
     "source_weeks": [
       {
-        "week_start": "2026-05-18",
-        "latest_at": "2026-05-23T06:46:38.000Z",
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-22T11:40:38.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-07-25T06:13:32.026Z",
-    "baseline_attempts": 0
+    "baseline_completed_at": "2026-12-04T16:08:45.239Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "4c50bb4fa754bca2d2c2afd451dcf50b75a67acd"
   },
   "community": {
     "stars_count": 2,
@@ -44,7 +45,7 @@
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-08T14:29:35.022Z",
+  "refreshed_at": "2026-12-04T16:11:18.445Z",
   "stale_since": null,
   "contributors": {
     "accounts": [
@@ -53,7 +54,8 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-08T14:27:37.803Z",
+    "refreshed_at": "2026-12-04T16:08:45.239Z",
     "stale_since": null
-  }
+  },
+  "activity_scan": null
 }

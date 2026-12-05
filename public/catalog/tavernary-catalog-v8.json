@@ -66932,7 +66932,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-08T14:29:37.337Z",
+      "refreshedAt": "2026-12-04T16:10:26.501Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -135409,8 +135409,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "a7d7456b50f8dba31ee787c7122cc4e5a15ac213",
+        "freshness": "stale",
+        "currentSha": "4c50bb4fa754bca2d2c2afd451dcf50b75a67acd",
         "report": {
           "reportId": "288f3742dfc3a73c86ba8fc93cb1e631336f702fd0a6d2616922d087b5cad343",
           "riskLevel": "low",
@@ -135497,8 +135497,8 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-05-23T06:46:38.000Z",
-        "activeWeeks12": 0,
+        "latestSourceActivityAt": "2026-11-22T11:40:38.000Z",
+        "activeWeeks12": 1,
         "weeklyActivity": [
           false,
           false,
@@ -135510,11 +135510,11 @@
           false,
           false,
           false,
-          false,
+          true,
           false
         ],
         "evidenceStatus": "complete",
-        "dormant": true
+        "dormant": false
       },
       "latestReleaseAt": null,
       "community": {
@@ -135523,14 +135523,14 @@
         "watchers": 0,
         "aggregate": 2
       },
-      "repositorySizeKb": 17,
+      "repositorySizeKb": 35,
       "license": {
         "status": "osi-approved",
         "label": "MIT",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-08T14:29:35.022Z",
+      "refreshedAt": "2026-12-04T16:11:18.445Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -163869,7 +163869,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-08T14:29:37.337Z",
+            "refreshedAt": "2026-12-04T16:10:26.501Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -183345,8 +183345,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "a7d7456b50f8dba31ee787c7122cc4e5a15ac213",
+              "freshness": "stale",
+              "currentSha": "4c50bb4fa754bca2d2c2afd451dcf50b75a67acd",
               "report": {
                 "reportId": "288f3742dfc3a73c86ba8fc93cb1e631336f702fd0a6d2616922d087b5cad343",
                 "riskLevel": "low",
@@ -183433,8 +183433,8 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-05-23T06:46:38.000Z",
-              "activeWeeks12": 0,
+              "latestSourceActivityAt": "2026-11-22T11:40:38.000Z",
+              "activeWeeks12": 1,
               "weeklyActivity": [
                 false,
                 false,
@@ -183446,11 +183446,11 @@
                 false,
                 false,
                 false,
-                false,
+                true,
                 false
               ],
               "evidenceStatus": "complete",
-              "dormant": true
+              "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
@@ -183459,14 +183459,14 @@
               "watchers": 0,
               "aggregate": 2
             },
-            "repositorySizeKb": 17,
+            "repositorySizeKb": 35,
             "license": {
               "status": "osi-approved",
               "label": "MIT",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-08T14:29:35.022Z",
+            "refreshedAt": "2026-12-04T16:11:18.445Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -294603,7 +294603,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-08T14:29:37.337Z",
+            "refreshedAt": "2026-12-04T16:10:26.501Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
