@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "6b0f940b79c6d6a095d35484b12889b173fa8af745193c6f80f5201938577d21",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1237502934:alatheus1-marinara-engine-game-sessions",
+      "inputDigest": "64f07907c887e8fa98bfd5293cffca9806e019749bc30936469a3b1d75f4d02b",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-29T16:29:33.672Z",
+    "nextEligibleAt": null,
+    "expectedSha": "3aad7d9b0df71ee25b6deca4b7000bcc3eeac712",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T09:19:08.455Z",
+  "completedAt": null
+}
