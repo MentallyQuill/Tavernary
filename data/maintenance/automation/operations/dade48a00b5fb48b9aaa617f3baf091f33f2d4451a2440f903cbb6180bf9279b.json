@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "dade48a00b5fb48b9aaa617f3baf091f33f2d4451a2440f903cbb6180bf9279b",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1088497436:kangjoseph90-risu-inlaymanager",
+      "inputDigest": "ef2b6534cbdc4cb8de0d4f07c50957193ddd5ae53f72713d9d04f6ce2267b171",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-29T16:30:12.647Z",
+    "nextEligibleAt": null,
+    "expectedSha": "3aad7d9b0df71ee25b6deca4b7000bcc3eeac712",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T09:19:08.455Z",
+  "completedAt": null
+}
