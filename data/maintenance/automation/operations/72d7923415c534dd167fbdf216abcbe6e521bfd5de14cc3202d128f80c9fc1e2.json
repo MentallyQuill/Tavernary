@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "72d7923415c534dd167fbdf216abcbe6e521bfd5de14cc3202d128f80c9fc1e2",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1171030721:spadic21-comfyinject",
+      "inputDigest": "16e1c08ffa4b23d35e113610806ceffe1d4effb97121b1c8176258369abfdff6",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-09T09:02:07.317Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d9ef4db9de975baa771b019206ef28cae7151ebe",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T16:06:18.943Z",
+  "completedAt": null
+}
