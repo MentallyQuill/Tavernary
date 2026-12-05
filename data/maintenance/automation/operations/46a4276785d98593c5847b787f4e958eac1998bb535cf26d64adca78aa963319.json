@@ -10,18 +10,18 @@
     },
     "stage": "admitted",
     "createdAt": "2026-11-09T02:33:05.700Z",
-    "nextEligibleAt": null,
+    "nextEligibleAt": "2026-12-05T16:46:53.807Z",
     "expectedSha": null,
     "workerRunId": null,
     "retry": {
       "failure": {
-        "kind": "superseded",
-        "reasonCode": "input-superseded"
+        "kind": "transient",
+        "reasonCode": "provider-unavailable"
       },
-      "transientAttempts": 1,
+      "transientAttempts": 0,
       "immediateAttempts": 0
     }
   },
-  "updatedAt": "2026-12-05T11:13:13.755Z",
+  "updatedAt": "2026-12-05T16:41:53.049Z",
   "completedAt": null
 }
