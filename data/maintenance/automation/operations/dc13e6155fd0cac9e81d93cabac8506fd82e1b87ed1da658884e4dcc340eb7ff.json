@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "dc13e6155fd0cac9e81d93cabac8506fd82e1b87ed1da658884e4dcc340eb7ff",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1116424091:rmt120430-sillytavern-welcomeidlevoice",
+      "inputDigest": "acbb6822d363c0c7a753fb035c625f4a3deb31e490cbcd979ea54020b52c36ed",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-09T09:03:46.325Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d9ef4db9de975baa771b019206ef28cae7151ebe",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T16:06:18.943Z",
+  "completedAt": null
+}
