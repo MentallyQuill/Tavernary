@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "9f5efb63eadf7593a6c241fdd333b511c2869d2c7eb69faad6842ec2ccf5776f",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1359516136:doomedskull1011-sillytavernandroid",
+      "inputDigest": "7986de4e7e84ab67542113b54f49f3e6ace1be80eb0e0712a6915e13beeabdc3",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-09T09:02:20.077Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d9ef4db9de975baa771b019206ef28cae7151ebe",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T16:06:18.943Z",
+  "completedAt": null
+}
