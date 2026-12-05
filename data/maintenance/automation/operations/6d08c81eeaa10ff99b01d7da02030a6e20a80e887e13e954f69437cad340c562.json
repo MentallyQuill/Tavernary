@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "6d08c81eeaa10ff99b01d7da02030a6e20a80e887e13e954f69437cad340c562",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1285208664:mentallyquill-recursion",
+      "inputDigest": "77346ab9081b7419833ba10251561dee1caf7792f2adf4e6793510bf0a27bfb1",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-09T11:27:30.160Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d9ef4db9de975baa771b019206ef28cae7151ebe",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-05T16:06:18.943Z",
+  "completedAt": null
+}
