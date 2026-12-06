@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "652ef5d7477978a25bb05ae3296a866d3c9b8d2ec0bb152ef61a0d32388c1603",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1183860600:pocketrisu-pocketrisu",
+      "inputDigest": "9a0d47d9cdc5ac1f624cc827db18c8499fdff5301289c62ff268d9160aab1adb",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-10T15:48:28.881Z",
+    "nextEligibleAt": null,
+    "expectedSha": "2315fefc471a0b23fb1878d841cb20ea2c452d45",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-06T17:11:52.142Z",
+  "completedAt": null
+}
