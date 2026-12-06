@@ -9,21 +9,36 @@
     "url": "https://github.com/AventurasTeam/Aventuras",
     "description": "A frontend for LLM-based text adventure",
     "default_branch": "master",
-    "head_sha": "8f271c38b16ae392d8a76cac4687e3f8bc3e5cb1",
-    "head_committed_at": "2026-11-09T20:52:36.000Z",
+    "head_sha": "448a1731a0f202ec1fdbabe759e608806c671c0a",
+    "head_committed_at": "2026-12-06T03:56:16.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-01-01T15:03:20.000Z",
-    "size_kb": 58639
+    "size_kb": 68703
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-09T20:52:36.000Z",
+    "latest_source_activity_at": "2026-12-06T03:56:16.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-06T03:56:16.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T12:52:22.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-16T22:48:40.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-09",
-        "latest_at": "2026-11-09T20:52:36.000Z",
+        "latest_at": "2026-11-15T16:23:56.000Z",
         "precision": "exact"
       },
       {
@@ -65,42 +80,27 @@
         "week_start": "2026-09-14",
         "latest_at": "2026-09-20T00:03:02.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-13T03:14:47.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-02T00:00:41.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-24",
-        "latest_at": "2026-08-30T01:52:01.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-10-09T23:20:00.000Z",
+    "latest_release_at": "2026-11-16T23:43:27.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-10T11:15:08.508Z",
+    "baseline_completed_at": "2026-12-06T10:35:36.430Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "8f271c38b16ae392d8a76cac4687e3f8bc3e5cb1"
+    "evidence_head_sha": "448a1731a0f202ec1fdbabe759e608806c671c0a"
   },
   "community": {
-    "stars_count": 216,
-    "forks_count": 35,
+    "stars_count": 221,
+    "forks_count": 36,
     "watchers_count": 13,
-    "aggregate": 264
+    "aggregate": 270
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE.md"
   },
-  "refreshed_at": "2026-11-10T11:17:42.022Z",
+  "refreshed_at": "2026-12-06T10:37:27.308Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -122,7 +122,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-10T11:15:08.508Z",
+    "refreshed_at": "2026-12-06T10:35:36.430Z",
     "stale_since": null
   }
 }
