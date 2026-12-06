@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b6ef088049056683db9957b62792008baac0253528611c1d73f5b10877db6a54",
+    "identity": {
+      "kind": "refresh",
+      "subject": "source:github-936859577",
+      "inputDigest": "35c9c575b2a4d82686c891ef86d5923e1b014cce9674a91a1dcd0bc0a8447c95",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-10T15:49:00.149Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-936859577",
+    "identity": "github:936859577"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/refresh-catalog.yml",
+    "runId": 47673444985,
+    "sourceSha": "c5a4a77337bf1ec58d8f70fb49eef26efbee2678"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/github/github-936859577.json",
+      "sha256": "c6518ca3032497f50e20938913bd54dd92e1671c7659793bfcbde822b6801d4f",
+      "gitBlobSha": "c76e82f88433096aaa18377567098173f881e854"
+    }
+  ]
+}

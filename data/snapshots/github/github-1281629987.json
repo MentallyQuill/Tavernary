@@ -9,69 +9,56 @@
     "url": "https://github.com/Beeopo/Lumiverse-Rewrite",
     "description": "ME Port",
     "default_branch": "main",
-    "head_sha": "b4007ccf738a719dbc64fd8e2880451cae0adb09",
-    "head_committed_at": "2026-08-05T05:51:17.000Z",
+    "head_sha": "b8a5597e4addffab2704c684096be176f7ae1a81",
+    "head_committed_at": "2026-12-04T16:17:08.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-06-26T18:50:10.000Z",
-    "size_kb": 210
+    "size_kb": 849
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-08-05T05:51:17.000Z",
+    "latest_source_activity_at": "2026-12-04T16:17:08.000Z",
     "source_weeks": [
       {
-        "week_start": "2026-08-03",
-        "latest_at": "2026-08-05T05:51:17.000Z",
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-04T16:17:08.000Z",
         "precision": "exact"
       },
       {
-        "week_start": "2026-07-13",
-        "latest_at": "2026-07-13T03:36:14.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-06-29",
-        "latest_at": "2026-07-05T04:59:36.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-06-22",
-        "latest_at": "2026-06-26T21:50:48.000Z",
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-22T10:02:21.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-08-05T05:52:54.000Z",
+    "latest_release_at": "2026-12-04T16:17:34.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-08-05T10:00:04.864Z",
+    "baseline_completed_at": "2026-12-06T16:32:25.760Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "b4007ccf738a719dbc64fd8e2880451cae0adb09"
+    "evidence_head_sha": "b8a5597e4addffab2704c684096be176f7ae1a81"
   },
   "community": {
     "stars_count": 2,
-    "forks_count": 0,
+    "forks_count": 1,
     "watchers_count": 0,
-    "aggregate": 2
+    "aggregate": 3
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-10T15:50:33.280Z",
+  "refreshed_at": "2026-12-06T16:34:41.267Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
-    "accounts": [
-      { "login": "Beeopo", "type": "User", "provider": "github" },
-      { "login": "Pizzaboxs", "type": "User", "provider": "github" }
-    ],
+    "accounts": [{ "login": "Beeopo", "type": "User", "provider": "github" }],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-10T15:47:47.782Z",
+    "refreshed_at": "2026-12-06T16:32:25.760Z",
     "stale_since": null
   }
 }

@@ -16075,7 +16075,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-10T15:49:57.103Z",
+      "refreshedAt": "2026-12-06T16:34:01.456Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -16148,8 +16148,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "b4007ccf738a719dbc64fd8e2880451cae0adb09",
+        "freshness": "stale",
+        "currentSha": "b8a5597e4addffab2704c684096be176f7ae1a81",
         "report": {
           "reportId": "339f97e208ee191693c3e09e04b79b1cb24dbeefe8b15a750090e43e51e01b08",
           "riskLevel": "low",
@@ -16281,19 +16281,13 @@
           "provider": "github",
           "login": "Beeopo"
         },
-        "contributors": [
-          {
-            "provider": "github",
-            "login": "Pizzaboxs",
-            "botOrAi": false
-          }
-        ],
-        "humanContributorCount": 1,
+        "contributors": [],
+        "humanContributorCount": 0,
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-08-05T05:51:17.000Z",
-        "activeWeeks12": 0,
+        "latestSourceActivityAt": "2026-12-04T16:17:08.000Z",
+        "activeWeeks12": 1,
         "weeklyActivity": [
           false,
           false,
@@ -16305,27 +16299,27 @@
           false,
           false,
           false,
-          false,
+          true,
           false
         ],
         "evidenceStatus": "complete",
-        "dormant": true
+        "dormant": false
       },
-      "latestReleaseAt": "2026-08-05T05:52:54.000Z",
+      "latestReleaseAt": "2026-12-04T16:17:34.000Z",
       "community": {
         "stars": 2,
-        "forks": 0,
+        "forks": 1,
         "watchers": 0,
-        "aggregate": 2
+        "aggregate": 3
       },
-      "repositorySizeKb": 210,
+      "repositorySizeKb": 849,
       "license": {
         "status": "osi-approved",
         "label": "MIT",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-10T15:50:33.280Z",
+      "refreshedAt": "2026-12-06T16:34:41.267Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -16355,8 +16349,7 @@
         ],
         "compatibility": [],
         "maintainers": [
-          "Beeopo",
-          "Pizzaboxs"
+          "Beeopo"
         ],
         "relationships": []
       }
@@ -94059,7 +94052,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-10T15:48:37.612Z",
+      "refreshedAt": "2026-12-06T16:34:03.118Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -119612,7 +119605,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-10T15:49:00.149Z",
+      "refreshedAt": "2026-12-06T16:34:36.369Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -203712,7 +203705,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-10T15:48:37.612Z",
+            "refreshedAt": "2026-12-06T16:34:03.118Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -218110,7 +218103,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-10T15:48:37.612Z",
+            "refreshedAt": "2026-12-06T16:34:03.118Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -278121,7 +278114,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-10T15:48:37.612Z",
+            "refreshedAt": "2026-12-06T16:34:03.118Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
