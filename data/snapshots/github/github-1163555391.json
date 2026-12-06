@@ -9,18 +9,28 @@
     "url": "https://github.com/DangerDaza/Dooms-Enhancement-Suite",
     "description": "An immersive RPG enhancement extension for SillyTavern — character tracking, lore library, TTS highlighting, portrait bar, scene headers, chat bubbles, weather effects, and more.",
     "default_branch": "main",
-    "head_sha": "893b1e17f00f63f08de913777063b61e8d424882",
-    "head_committed_at": "2026-10-25T23:51:16.000Z",
+    "head_sha": "f2907de1efb9eb652dac02d7fc9977d4348e7cda",
+    "head_committed_at": "2026-11-28T18:35:55.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-02-21T20:05:42.000Z",
-    "size_kb": 9073
+    "size_kb": 12010
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-25T23:51:16.000Z",
+    "latest_source_activity_at": "2026-11-17T11:43:07.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-17T11:43:07.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-09",
+        "latest_at": "2026-11-11T16:49:08.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-10-19",
         "latest_at": "2026-10-25T23:51:16.000Z",
@@ -50,42 +60,27 @@
         "week_start": "2026-09-14",
         "latest_at": "2026-09-16T16:20:39.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-13T18:09:38.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-06T21:25:52.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-24",
-        "latest_at": "2026-08-28T20:35:44.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": "2026-06-11T17:11:22.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-09T17:43:16.933Z",
+    "baseline_completed_at": "2026-12-06T08:57:56.666Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "893b1e17f00f63f08de913777063b61e8d424882"
+    "evidence_head_sha": "f2907de1efb9eb652dac02d7fc9977d4348e7cda"
   },
   "community": {
-    "stars_count": 61,
-    "forks_count": 9,
+    "stars_count": 67,
+    "forks_count": 10,
     "watchers_count": 3,
-    "aggregate": 73
+    "aggregate": 80
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-09T17:45:38.383Z",
+  "refreshed_at": "2026-12-06T09:00:26.612Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -95,12 +90,13 @@
       { "login": "github-actions[bot]", "type": "Bot", "provider": "github" },
       { "login": "SpicyMarinara", "type": "User", "provider": "github" },
       { "login": "IkarusV", "type": "User", "provider": "github" },
+      { "login": "MoonlightByte", "type": "User", "provider": "github" },
       { "login": "Ryah", "type": "User", "provider": "github" }
     ],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-09T17:43:16.933Z",
+    "refreshed_at": "2026-12-06T08:57:56.666Z",
     "stale_since": null
   }
 }
