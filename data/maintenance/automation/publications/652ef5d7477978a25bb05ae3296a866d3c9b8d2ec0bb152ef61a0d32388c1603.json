@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "652ef5d7477978a25bb05ae3296a866d3c9b8d2ec0bb152ef61a0d32388c1603",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1183860600:pocketrisu-pocketrisu",
+      "inputDigest": "9a0d47d9cdc5ac1f624cc827db18c8499fdff5301289c62ff268d9160aab1adb",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-10T15:48:28.881Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1183860600",
+    "identity": "github:1183860600"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47666560705,
+    "sourceSha": "ea7de9426714413439ae7bf35ec79c73c1abc79f"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/pocketrisu-pocketrisu.json",
+      "sha256": "1ba575250ab0c154fdc56e474b8e16e1e195198a62d7e6f46f1826ced024f6f8",
+      "gitBlobSha": "786e7e3873b4221ef376ef995f0a56f9b4b5b354"
+    }
+  ]
+}
