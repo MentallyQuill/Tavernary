@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "38091d836aa3e5a9c78f093ec1d34b77c5d28b4db3cd57c315f657dc1b414907",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1256623355:brasen56-merged-world-tracker",
+      "inputDigest": "fb3a91c54a2caf8ef3bb3e3336af566379e444527ed7bd9ee26673e50c428cc2",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-10T15:48:28.546Z",
+    "nextEligibleAt": null,
+    "expectedSha": "2315fefc471a0b23fb1878d841cb20ea2c452d45",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-06T17:11:52.142Z",
+  "completedAt": null
+}
