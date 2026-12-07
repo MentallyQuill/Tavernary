@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "d9ceac2f6886341c7d60349be3bb973418162f98a32d531dd72b2cd0a9fddded",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1085333493:coneja-chibi-vecthare",
+      "inputDigest": "0c1a07392a059ad182b7aa8c8b25d72ae0e84683f04b2ba2b8dac9af2d83c458",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-10T21:34:29.935Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1085333493",
+    "identity": "github:1085333493"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47885122306,
+    "sourceSha": "5dd2b89fde6536b78513ce3f3f25aa4c4d0af394"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/coneja-chibi-vecthare.json",
+      "sha256": "72d69893b8a30b749ff23a45100db071c4f608ca7b52a7434eb07b60c0dd8a79",
+      "gitBlobSha": "901b7da3407a42a650b68c1918534ec55095afa3"
+    }
+  ]
+}

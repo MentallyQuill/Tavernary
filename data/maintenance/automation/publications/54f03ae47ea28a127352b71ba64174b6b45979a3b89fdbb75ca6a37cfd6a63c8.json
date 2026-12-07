@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "54f03ae47ea28a127352b71ba64174b6b45979a3b89fdbb75ca6a37cfd6a63c8",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1399235098:pathetic777-st-tavern-architect",
+      "inputDigest": "6a81808209521511d1962540f53268ddc373e966cf8f8a3ee736f5989a2fba58",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-10T15:52:28.070Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1399235098",
+    "identity": "github:1399235098"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47881786440,
+    "sourceSha": "d47392319a044f428619d3591cb15ef35491570d"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/pathetic777-st-tavern-architect.json",
+      "sha256": "5aec3747231259095a50aa9e11e25ff9b845853146a35c86001978d64865a687",
+      "gitBlobSha": "f853fec176c011f1f118c749ba00c08bb3a2f8bb"
+    }
+  ]
+}
