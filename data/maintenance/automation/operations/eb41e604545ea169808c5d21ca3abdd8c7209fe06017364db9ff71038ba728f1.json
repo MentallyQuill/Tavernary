@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "eb41e604545ea169808c5d21ca3abdd8c7209fe06017364db9ff71038ba728f1",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1168003843:eugenesdad-risuai-agent-plugin",
+      "inputDigest": "558b4f23f6065b282466f7a2c85e7672788539617fa2fc5439ef98022cf7ac90",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-11T07:55:36.153Z",
+    "nextEligibleAt": null,
+    "expectedSha": "4dfa96ecbae92ad91f2438f0946c62cf50550958",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-07T19:19:41.318Z",
+  "completedAt": null
+}
