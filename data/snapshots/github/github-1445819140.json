@@ -9,21 +9,21 @@
     "url": "https://github.com/wewwaistyping/SLAYhomepage",
     "description": "A start screen for SillyTavern: recent bots, 30 themes, English and Russian",
     "default_branch": "main",
-    "head_sha": "6c894d52652e0bef9b0344113a28be635cb55714",
-    "head_committed_at": "2026-11-10T18:25:30.000Z",
+    "head_sha": "19a66249cfe496120581ca4faeefee5316718fb2",
+    "head_committed_at": "2026-11-13T17:19:58.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-11-04T15:08:38.000Z",
-    "size_kb": 8444
+    "size_kb": 8517
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-10T18:25:30.000Z",
+    "latest_source_activity_at": "2026-11-13T17:19:58.000Z",
     "source_weeks": [
       {
         "week_start": "2026-11-09",
-        "latest_at": "2026-11-10T18:25:30.000Z",
+        "latest_at": "2026-11-13T17:19:58.000Z",
         "precision": "exact"
       },
       {
@@ -35,23 +35,24 @@
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-10T20:18:36.020Z",
+    "baseline_completed_at": "2026-12-07T20:57:25.558Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "6c894d52652e0bef9b0344113a28be635cb55714"
+    "evidence_head_sha": "19a66249cfe496120581ca4faeefee5316718fb2"
   },
   "community": {
-    "stars_count": 1,
+    "stars_count": 2,
     "forks_count": 0,
     "watchers_count": 0,
-    "aggregate": 1
+    "aggregate": 2
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-10T20:18:36.020Z",
+  "refreshed_at": "2026-12-07T20:59:44.436Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "wewwaistyping", "type": "User", "provider": "github" }
@@ -59,8 +60,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-10T20:18:36.020Z",
+    "refreshed_at": "2026-12-07T20:57:25.558Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
