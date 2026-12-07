@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "9132c4ac750a7d953e59de98bdd1cc4c544625d61c2f60b951fe11415c4ae334",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1317590696:i5031337-sillytavern-contextual-scene-painter",
+      "inputDigest": "591e6c8559b845d5f732499f5f8f1bd091deb17231a61c0bf098db01b15d1ff5",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-10T21:33:50.014Z",
+    "nextEligibleAt": null,
+    "expectedSha": "3b6cc5ecb9d4894c1caea55c39402929ff8602d1",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-07T19:04:22.200Z",
+  "completedAt": null
+}
