@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "eb41e604545ea169808c5d21ca3abdd8c7209fe06017364db9ff71038ba728f1",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1168003843:eugenesdad-risuai-agent-plugin",
+      "inputDigest": "558b4f23f6065b282466f7a2c85e7672788539617fa2fc5439ef98022cf7ac90",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-11T07:55:36.153Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1168003843",
+    "identity": "github:1168003843"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47886912140,
+    "sourceSha": "3a1e362dfaf4f4bcc1f9cecf014ee2776152a681"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/eugenesdad-risuai-agent-plugin.json",
+      "sha256": "9e00702d271b9043c261090c8ee11f932f4dd4ff1ac554ae303d27490b6b661d",
+      "gitBlobSha": "0145a6b4fa0b26ef670c9369df347bc41d632505"
+    }
+  ]
+}

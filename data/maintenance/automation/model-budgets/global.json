@@ -37458,8 +37458,11 @@
         "runId": 47886912140,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 1,
+        "tokens": 8372
+      }
     },
     {
       "id": "456a373be81388234f7ffd80141e0a284e0212e35ff4c9c45dac5f9abb11df8b",
@@ -37477,8 +37480,11 @@
         "runId": 47886912140,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 0,
+        "tokens": 0
+      }
     },
     {
       "id": "cad4041777b9eaaf1b6660186dcc02f5b5edecd3324e601e3a42b1d31bf23b14",
