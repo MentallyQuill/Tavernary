@@ -9,8 +9,8 @@
     "url": "https://github.com/Zaakh/SillyTavern-zTracker",
     "description": "A SillyTavern extension that tracking stats with LLMs",
     "default_branch": "main",
-    "head_sha": "2f6280c2723c9d85466a37029d212c71f2d37065",
-    "head_committed_at": "2026-11-10T14:25:08.000Z",
+    "head_sha": "d5c8694cba9a2e938f3506fff4bafc354a6db521",
+    "head_committed_at": "2026-11-11T08:55:42.000Z",
     "archived": false,
     "fork": true,
     "parent": {
@@ -20,15 +20,15 @@
       "url": "https://github.com/bmen25124/SillyTavern-WTracker"
     },
     "created_at": "2026-01-21T04:48:00.000Z",
-    "size_kb": 16352
+    "size_kb": 16509
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-10T14:24:59.000Z",
+    "latest_source_activity_at": "2026-11-11T08:55:41.000Z",
     "source_weeks": [
       {
         "week_start": "2026-11-09",
-        "latest_at": "2026-11-10T14:24:59.000Z",
+        "latest_at": "2026-11-11T08:55:41.000Z",
         "precision": "exact"
       },
       {
@@ -55,32 +55,27 @@
         "week_start": "2026-09-14",
         "latest_at": "2026-09-15T12:13:31.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-11T08:34:26.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": "2026-11-03T14:54:21.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-10T15:49:37.737Z",
+    "baseline_completed_at": "2026-12-06T16:34:16.223Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "2f6280c2723c9d85466a37029d212c71f2d37065"
+    "evidence_head_sha": "d5c8694cba9a2e938f3506fff4bafc354a6db521"
   },
   "community": {
     "stars_count": 15,
-    "forks_count": 2,
+    "forks_count": 3,
     "watchers_count": 0,
-    "aggregate": 17
+    "aggregate": 18
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-10T15:52:06.214Z",
+  "refreshed_at": "2026-12-06T16:36:14.127Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -88,7 +83,7 @@
     "method": "merged-pull-requests",
     "baseline_completed_at": "2026-08-10T17:32:34.633Z",
     "scan": null,
-    "refreshed_at": "2026-11-10T15:49:37.737Z",
+    "refreshed_at": "2026-12-06T16:34:16.223Z",
     "stale_since": null
   }
 }
