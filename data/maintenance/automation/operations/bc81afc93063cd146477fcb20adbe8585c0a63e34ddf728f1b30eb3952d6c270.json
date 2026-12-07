@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "bc81afc93063cd146477fcb20adbe8585c0a63e34ddf728f1b30eb3952d6c270",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1252271768:felixchaos-rpg-roleplay-platform",
+      "inputDigest": "512dec88a152f76f5cf2b340f2d4c1e3899b9e488109c61f9187b87fa9bae827",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-11T08:11:44.616Z",
+    "nextEligibleAt": null,
+    "expectedSha": "09677b4c0a1be40f193f1cde50876cdee0b0e7e3",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-07T20:08:39.388Z",
+  "completedAt": null
+}
