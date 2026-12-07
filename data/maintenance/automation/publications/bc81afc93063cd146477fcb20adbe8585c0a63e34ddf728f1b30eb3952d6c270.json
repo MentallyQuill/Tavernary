@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "bc81afc93063cd146477fcb20adbe8585c0a63e34ddf728f1b30eb3952d6c270",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1252271768:felixchaos-rpg-roleplay-platform",
+      "inputDigest": "512dec88a152f76f5cf2b340f2d4c1e3899b9e488109c61f9187b87fa9bae827",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-11T08:11:44.616Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1252271768",
+    "identity": "github:1252271768"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47888392406,
+    "sourceSha": "10b9192c1fec792acb2d1a18511f87952c152f9b"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/felixchaos-rpg-roleplay-platform.json",
+      "sha256": "a17b23bf1268e8a38ed062851b9509da8584aa4fe7065b7c2e670e0ec0599376",
+      "gitBlobSha": "ce2d6ba90b5ad27370571811f441119d3e7926e3"
+    }
+  ]
+}
