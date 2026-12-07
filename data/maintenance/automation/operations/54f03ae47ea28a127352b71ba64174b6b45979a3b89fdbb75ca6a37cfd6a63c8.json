@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "54f03ae47ea28a127352b71ba64174b6b45979a3b89fdbb75ca6a37cfd6a63c8",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1399235098:pathetic777-st-tavern-architect",
+      "inputDigest": "6a81808209521511d1962540f53268ddc373e966cf8f8a3ee736f5989a2fba58",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-10T15:52:28.070Z",
+    "nextEligibleAt": null,
+    "expectedSha": "3b6cc5ecb9d4894c1caea55c39402929ff8602d1",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-07T19:04:22.200Z",
+  "completedAt": null
+}
