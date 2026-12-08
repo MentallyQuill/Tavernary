@@ -86863,7 +86863,7 @@
         "state": "teal",
         "riskLevel": "low",
         "freshness": "stale",
-        "currentSha": "6c42fca5a271d69db60eb53c2d6de4279885dbe7",
+        "currentSha": "9105ed0c1df4a441f0161d22c0b2ad164fe3b6b0",
         "report": {
           "reportId": "e744f272c7ce954d3544a66967c6c6c02ed6eb06dbc424523d5b702035c484cd",
           "riskLevel": "low",
@@ -87005,8 +87005,8 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-04T03:13:41.000Z",
-        "activeWeeks12": 6,
+        "latestSourceActivityAt": "2026-11-28T19:40:41.000Z",
+        "activeWeeks12": 9,
         "weeklyActivity": [
           false,
           false,
@@ -87017,28 +87017,28 @@
           true,
           true,
           true,
-          false,
-          false,
-          false
+          true,
+          true,
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 97,
+        "stars": 100,
         "forks": 12,
         "watchers": 5,
-        "aggregate": 114
+        "aggregate": 117
       },
-      "repositorySizeKb": 54965,
+      "repositorySizeKb": 55592,
       "license": {
         "status": "missing",
         "label": "Missing",
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-11T15:25:44.393Z",
+      "refreshedAt": "2026-12-07T20:59:16.254Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
