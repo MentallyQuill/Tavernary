@@ -9,18 +9,23 @@
     "url": "https://github.com/j-dandelion/Lumiverse-Canvas",
     "description": "Spindle extension for https://lumiverse.chat that adds convenient tweaks and features to enhance the UI. Aimed at deeper customization and quality-of-life improvements.",
     "default_branch": "main",
-    "head_sha": "465f6e2d55358925fa197d393932b17b4eeeb784",
-    "head_committed_at": "2026-10-07T18:06:29.000Z",
+    "head_sha": "2c843ed397c94a3e565f5f37d6b4d7e95f68dc9f",
+    "head_committed_at": "2026-12-06T14:27:19.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-06-01T09:15:47.000Z",
-    "size_kb": 5570
+    "size_kb": 3803
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-07T18:06:29.000Z",
+    "latest_source_activity_at": "2026-12-05T23:58:58.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-05T23:58:58.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-10-05",
         "latest_at": "2026-10-07T18:06:29.000Z",
@@ -35,74 +40,40 @@
         "week_start": "2026-09-21",
         "latest_at": "2026-09-27T12:39:24.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-19T15:58:06.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-13T16:41:15.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-24",
-        "latest_at": "2026-08-27T19:42:19.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-17",
-        "latest_at": "2026-08-19T05:33:36.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-10",
-        "latest_at": "2026-08-16T17:17:06.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-07-27",
-        "latest_at": "2026-08-01T02:37:01.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-07-20",
-        "latest_at": "2026-07-25T12:33:05.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-10-08T14:39:08.801Z",
+    "baseline_completed_at": "2026-12-09T13:10:25.829Z",
     "baseline_attempts": 3,
-    "evidence_head_sha": "465f6e2d55358925fa197d393932b17b4eeeb784"
+    "evidence_head_sha": "2c843ed397c94a3e565f5f37d6b4d7e95f68dc9f"
   },
   "community": {
-    "stars_count": 5,
+    "stars_count": 4,
     "forks_count": 0,
     "watchers_count": 0,
-    "aggregate": 5
+    "aggregate": 4
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-13T15:36:11.566Z",
+  "refreshed_at": "2026-12-09T13:12:37.274Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "j-dandelion", "type": "User", "provider": "github" },
+      { "login": "claude", "type": "User", "provider": "github" },
       { "login": "anderaiprosicks", "type": "User", "provider": "github" },
       { "login": "web-flow", "type": "User", "provider": "github" }
     ],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-13T15:34:04.305Z",
+    "refreshed_at": "2026-12-09T13:10:25.829Z",
     "stale_since": null
   }
 }
