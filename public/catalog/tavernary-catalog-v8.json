@@ -22257,8 +22257,8 @@
       "latestReleaseAt": "2026-09-24T10:22:29.000Z",
       "community": {
         "stars": 10,
-        "forks": 1,
-        "watchers": 1,
+        "forks": 2,
+        "watchers": 0,
         "aggregate": 12
       },
       "repositorySizeKb": 6533,
@@ -22268,7 +22268,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-13T15:39:40.465Z",
+      "refreshedAt": "2026-12-09T22:41:40.389Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -37130,10 +37130,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 7,
+        "stars": 8,
         "forks": 2,
         "watchers": 2,
-        "aggregate": 11
+        "aggregate": 12
       },
       "repositorySizeKb": 2595,
       "license": {
@@ -37142,7 +37142,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-13T22:14:59.953Z",
+      "refreshedAt": "2026-12-09T22:41:26.289Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -42173,7 +42173,7 @@
       "name": "RyokanApp",
       "kind": "frontend",
       "metadataStatus": "curated",
-      "sourceStatus": "healthy",
+      "sourceStatus": "stale",
       "primaryFunction": "frontend",
       "summary": "RyokanApp is an immersive, local-first AI roleplay frontend built for atmosphere using Rust, Tauri v2, and Svelte 5, offering native ultra-lightweight operation on Windows.",
       "canonicalUrl": "https://github.com/Finn-Hecker/RyokanApp",
@@ -42197,8 +42197,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "f7f04d2408bc4284d992b5604297c39e108294c4",
+        "freshness": "unavailable",
+        "currentSha": null,
         "report": {
           "reportId": "5882015252afec030c7aa25b64661868ffa1670ac6838551a7b157fc104d6537",
           "riskLevel": "low",
@@ -42779,7 +42779,7 @@
       },
       "preset": null,
       "refreshedAt": "2026-11-13T15:39:43.527Z",
-      "staleSince": null,
+      "staleSince": "2026-12-09T22:39:57.468Z",
       "install": null,
       "fork": null,
       "search": {
@@ -62268,10 +62268,10 @@
       },
       "latestReleaseAt": "2026-09-03T21:57:35.000Z",
       "community": {
-        "stars": 7,
+        "stars": 8,
         "forks": 1,
         "watchers": 0,
-        "aggregate": 8
+        "aggregate": 9
       },
       "repositorySizeKb": 33378,
       "license": {
@@ -62280,7 +62280,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-13T22:14:44.264Z",
+      "refreshedAt": "2026-12-09T22:41:34.549Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -138593,10 +138593,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 9,
+        "stars": 10,
         "forks": 0,
         "watchers": 0,
-        "aggregate": 9
+        "aggregate": 10
       },
       "repositorySizeKb": 4944,
       "license": {
@@ -138605,7 +138605,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-13T15:40:02.695Z",
+      "refreshedAt": "2026-12-09T22:41:46.795Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -175940,10 +175940,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 9,
+              "stars": 10,
               "forks": 0,
               "watchers": 0,
-              "aggregate": 9
+              "aggregate": 10
             },
             "repositorySizeKb": 4944,
             "license": {
@@ -175952,7 +175952,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-13T15:40:02.695Z",
+            "refreshedAt": "2026-12-09T22:41:46.795Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -270769,10 +270769,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 9,
+              "stars": 10,
               "forks": 0,
               "watchers": 0,
-              "aggregate": 9
+              "aggregate": 10
             },
             "repositorySizeKb": 4944,
             "license": {
@@ -270781,7 +270781,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-13T15:40:02.695Z",
+            "refreshedAt": "2026-12-09T22:41:46.795Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -290265,10 +290265,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 9,
+              "stars": 10,
               "forks": 0,
               "watchers": 0,
-              "aggregate": 9
+              "aggregate": 10
             },
             "repositorySizeKb": 4944,
             "license": {
@@ -290277,7 +290277,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-13T15:40:02.695Z",
+            "refreshedAt": "2026-12-09T22:41:46.795Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
