@@ -108867,8 +108867,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "05fe552b9c204a50f2eb27a0830911768ea9013d",
+        "freshness": "stale",
+        "currentSha": "9063f809562a77cbf4571b5d95b7775b3c3ff46a",
         "report": {
           "reportId": "21e18ee6b444c75c9e61a31d39b963ab6dda422c88bd3e8c2ae3753cc3c3324e",
           "riskLevel": "low",
@@ -108958,8 +108958,8 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-04T09:52:36.000Z",
-        "activeWeeks12": 2,
+        "latestSourceActivityAt": "2026-11-28T10:41:21.000Z",
+        "activeWeeks12": 4,
         "weeklyActivity": [
           false,
           false,
@@ -108970,28 +108970,28 @@
           false,
           true,
           true,
+          true,
           false,
-          false,
-          false
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 5,
-        "forks": 0,
+        "stars": 6,
+        "forks": 1,
         "watchers": 0,
-        "aggregate": 5
+        "aggregate": 7
       },
-      "repositorySizeKb": 218,
+      "repositorySizeKb": 292,
       "license": {
         "status": "osi-approved",
         "label": "MIT",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-13T15:36:36.126Z",
+      "refreshedAt": "2026-12-09T13:29:22.392Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -121600,7 +121600,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-13T15:36:36.954Z",
+      "refreshedAt": "2026-12-09T13:30:13.580Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -338946,7 +338946,7 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-13T15:36:36.954Z",
+            "refreshedAt": "2026-12-09T13:30:13.580Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
