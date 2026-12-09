@@ -9,21 +9,46 @@
     "url": "https://github.com/MaxiPawlowski/story-orchestrator",
     "description": null,
     "default_branch": "master",
-    "head_sha": "0c23f0f68984ef53ff04c1615ff25195fe7e4376",
-    "head_committed_at": "2026-11-09T22:09:58.000Z",
+    "head_sha": "1e0f539e14d0e8960c07ffa7b4ebae0a1a0d1802",
+    "head_committed_at": "2026-12-08T03:41:16.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2025-10-24T16:38:09.000Z",
-    "size_kb": 89954
+    "size_kb": 98563
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-28T12:16:24.000Z",
+    "latest_source_activity_at": "2026-12-07T19:24:04.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-07T19:24:04.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-06T20:19:19.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T21:32:53.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-09",
+        "latest_at": "2026-11-15T19:16:08.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-02",
+        "latest_at": "2026-11-08T23:34:10.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-10-26",
-        "latest_at": "2026-10-28T12:16:24.000Z",
+        "latest_at": "2026-11-01T23:04:14.000Z",
         "precision": "exact"
       },
       {
@@ -50,34 +75,58 @@
         "week_start": "2026-09-21",
         "latest_at": "2026-09-27T10:31:41.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-20T12:32:25.000Z",
-        "precision": "exact"
       }
     ],
-    "provisional_weeks": null,
+    "provisional_weeks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "latest_release_at": null,
-    "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-13T15:34:44.094Z",
+    "evidence_status": "provisional",
+    "baseline_completed_at": null,
     "baseline_attempts": 1,
     "evidence_head_sha": "04935505367be57440febf9ae5bf2b30a15de2b4"
   },
   "community": {
     "stars_count": 6,
-    "forks_count": 1,
+    "forks_count": 0,
     "watchers_count": 0,
-    "aggregate": 7
+    "aggregate": 6
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-13T15:37:23.805Z",
+  "refreshed_at": "2026-12-09T22:42:36.474Z",
   "stale_since": null,
-  "activity_scan": null,
+  "activity_scan": {
+    "head_sha": "1e0f539e14d0e8960c07ffa7b4ebae0a1a0d1802",
+    "cutoff_at": "2026-08-31T22:39:41.879Z",
+    "next_page": 26,
+    "next_index": 0,
+    "resolved_weeks": [
+      "2026-10-12",
+      "2026-10-19",
+      "2026-10-26",
+      "2026-11-02",
+      "2026-11-09",
+      "2026-11-23",
+      "2026-11-30",
+      "2026-12-07"
+    ],
+    "pending_commit": null
+  },
   "contributors": {
     "accounts": [
       { "login": "MaxiPawlowski", "type": "User", "provider": "github" }
@@ -85,7 +134,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-13T15:34:44.094Z",
+    "refreshed_at": "2026-12-09T22:39:41.879Z",
     "stale_since": null
   }
 }

@@ -9,21 +9,41 @@
     "url": "https://github.com/starlitcode/Lumiverse-Auto-Refine",
     "description": "Lumiverse extension that rewrites finished replies, or your own messages, with a prompt of writing rules you can read and edit. A rewrite is saved only if it passes its checks, and the original is kept so you can put it back.",
     "default_branch": "stable",
-    "head_sha": "20603b1f67e72fc5b17702e1df4b59749d8b2bd4",
-    "head_committed_at": "2026-11-12T21:06:56.000Z",
+    "head_sha": "979b5ccd14379b450e3bcef51fad186c517bd067",
+    "head_committed_at": "2026-12-09T21:38:14.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-09-02T03:05:23.000Z",
-    "size_kb": 39368
+    "size_kb": 50707
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-12T21:06:56.000Z",
+    "latest_source_activity_at": "2026-12-09T21:38:14.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-09T21:38:14.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-06T20:45:42.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T15:07:45.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-19T17:16:53.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-09",
-        "latest_at": "2026-11-12T21:06:56.000Z",
+        "latest_at": "2026-11-13T21:49:58.000Z",
         "precision": "exact"
       },
       {
@@ -60,29 +80,14 @@
         "week_start": "2026-09-21",
         "latest_at": "2026-09-27T20:37:37.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-19T17:03:40.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-13T11:23:40.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-06T18:24:36.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-13T15:34:51.461Z",
+    "baseline_completed_at": "2026-12-09T22:39:07.963Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "20603b1f67e72fc5b17702e1df4b59749d8b2bd4"
+    "evidence_head_sha": "979b5ccd14379b450e3bcef51fad186c517bd067"
   },
   "community": {
     "stars_count": 1,
@@ -95,7 +100,7 @@
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-13T15:37:25.783Z",
+  "refreshed_at": "2026-12-09T22:41:12.895Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -106,7 +111,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-13T15:34:51.461Z",
+    "refreshed_at": "2026-12-09T22:39:07.963Z",
     "stale_since": null
   }
 }
