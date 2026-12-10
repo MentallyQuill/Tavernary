@@ -47419,7 +47419,7 @@
         "tooltip": "The published root license is not OSI-approved."
       },
       "preset": null,
-      "refreshedAt": "2026-11-14T14:23:48.455Z",
+      "refreshedAt": "2026-12-10T21:01:19.542Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -124368,6 +124368,167 @@
       }
     },
     {
+      "id": "stillme-house-stillme-sillytavern-relay",
+      "name": "stillme-sillytavern-relay",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "memory-retrieval",
+      "summary": "SillyTavern extension giving characters persistent memory via a STILL ME continuity house: hash-chained journals, layered digests, a per-session wake package, and scored journal search.",
+      "canonicalUrl": "https://github.com/stillme-house/stillme-sillytavern-relay",
+      "catalogedAt": "2026-12-10T20:39:17.309Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "connect-external-services",
+          "label": "Connect external services",
+          "description": "Bridge roleplay workflows to messaging, media, note-taking, automation, or other services.",
+          "facet": "goal"
+        },
+        {
+          "id": "maintain-long-term-memory",
+          "label": "Maintain long-term memory",
+          "description": "Preserve and recall important information across long chats or separate sessions.",
+          "facet": "goal"
+        },
+        {
+          "id": "persistent-state",
+          "label": "Persistent state",
+          "description": "Stores structured state that survives turns, chats, sessions, or application restarts.",
+          "facet": "trait"
+        },
+        {
+          "id": "preserve-story-continuity",
+          "label": "Preserve story continuity",
+          "description": "Keep facts, canon, timelines, and narrative details consistent over time.",
+          "facet": "goal"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "d2bc5da1fa666967e04d2d2c9a5eb78e7f731557",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "stillme-house"
+        },
+        "contributors": [
+          {
+            "provider": "github",
+            "login": "humaniora499-code",
+            "botOrAi": false
+          }
+        ],
+        "humanContributorCount": 1,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-07T23:27:34.000Z",
+        "activeWeeks12": 0,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 1
+      },
+      "repositorySizeKb": 294,
+      "license": {
+        "status": "osi-approved",
+        "label": "MIT",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-10T20:39:17.309Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/stillme-house/stillme-sillytavern-relay.git",
+        "branch": null,
+        "manifestPath": null,
+        "folderName": "stillme-sillytavern-relay"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "stillme-sillytavern-relay"
+        ],
+        "aliases": [],
+        "source": [
+          "stillme-house-stillme-sillytavern-relay",
+          "github-1487613286",
+          "stillme-house/stillme-sillytavern-relay",
+          "https://github.com/stillme-house/stillme-sillytavern-relay"
+        ],
+        "summary": [
+          "SillyTavern extension giving characters persistent memory via a STILL ME continuity house: hash-chained journals, layered digests, a per-session wake package, and scored journal search."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Memory and retrieval"
+        ],
+        "tags": [
+          "Connect external services",
+          "service integrations",
+          "external bridges",
+          "third-party connections",
+          "Maintain long-term memory",
+          "durable memory",
+          "persistent memory",
+          "remember across chats",
+          "Persistent state",
+          "durable state",
+          "state persistence",
+          "cross-session state",
+          "Preserve story continuity",
+          "continuity tracking",
+          "canon consistency",
+          "story coherence"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "stillme-house",
+          "humaniora499-code"
+        ],
+        "relationships": []
+      }
+    },
+    {
       "id": "stloft-chat-bgm",
       "name": "Chat-BGM",
       "kind": "extension",
@@ -138095,7 +138256,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-14T14:23:55.362Z",
+      "refreshedAt": "2026-12-10T21:02:20.473Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -141545,7 +141706,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-14T14:24:04.118Z",
+      "refreshedAt": "2026-12-10T21:03:25.555Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -201300,7 +201461,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-14T14:23:55.362Z",
+            "refreshedAt": "2026-12-10T21:02:20.473Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -215531,7 +215692,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-14T14:23:55.362Z",
+            "refreshedAt": "2026-12-10T21:02:20.473Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
