@@ -1,0 +1,25 @@
+{
+  "schema_version": 6,
+  "id": "stillme-house-stillme-sillytavern-relay",
+  "name": "stillme-sillytavern-relay",
+  "kind": "extension",
+  "summary": "SillyTavern extension giving characters persistent memory via a STILL ME continuity house: hash-chained journals, layered digests, a per-session wake package, and scored journal search.",
+  "metadata_status": "curated",
+  "source_id": "github-1487613286",
+  "frontends": ["sillytavern"],
+  "primary_function": "memory-retrieval",
+  "tags": [
+    "connect-external-services",
+    "maintain-long-term-memory",
+    "persistent-state",
+    "preserve-story-continuity"
+  ],
+  "cataloged_at": "2026-12-10T20:39:17.309Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
