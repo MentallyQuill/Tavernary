@@ -71559,8 +71559,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "5fb7ad39de33f191a4aaf61d138f91e40d7b2526",
+        "freshness": "stale",
+        "currentSha": "cc56d46126a5c8a5353def7634118a2a91edefc8",
         "report": {
           "reportId": "d98b599a090fe2722bff300bda69236e7bae6bcfda9abd221b77603b48cad987",
           "riskLevel": "low",
@@ -71815,33 +71815,33 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-10-26T17:22:33.000Z",
+        "latestSourceActivityAt": "2026-11-18T20:04:10.000Z",
         "activeWeeks12": 5,
         "weeklyActivity": [
           false,
-          true,
-          true,
-          true,
-          false,
           false,
           true,
           true,
           false,
           false,
+          true,
+          true,
           false,
+          false,
+          true,
           false
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
-      "latestReleaseAt": "2026-10-26T17:25:10.000Z",
+      "latestReleaseAt": "2026-11-18T19:14:33.000Z",
       "community": {
-        "stars": 74,
+        "stars": 86,
         "forks": 2,
-        "watchers": 4,
-        "aggregate": 80
+        "watchers": 5,
+        "aggregate": 93
       },
-      "repositorySizeKb": 23786,
+      "repositorySizeKb": 28013,
       "license": {
         "status": "proprietary",
         "label": "Proprietary",
@@ -71866,7 +71866,7 @@
           }
         ]
       },
-      "refreshedAt": "2026-11-14T14:23:03.415Z",
+      "refreshedAt": "2026-12-09T22:41:57.226Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -210076,8 +210076,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "5fb7ad39de33f191a4aaf61d138f91e40d7b2526",
+              "freshness": "stale",
+              "currentSha": "cc56d46126a5c8a5353def7634118a2a91edefc8",
               "report": {
                 "reportId": "d98b599a090fe2722bff300bda69236e7bae6bcfda9abd221b77603b48cad987",
                 "riskLevel": "low",
@@ -210332,33 +210332,33 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-26T17:22:33.000Z",
+              "latestSourceActivityAt": "2026-11-18T20:04:10.000Z",
               "activeWeeks12": 5,
               "weeklyActivity": [
                 false,
-                true,
-                true,
-                true,
-                false,
                 false,
                 true,
                 true,
                 false,
                 false,
+                true,
+                true,
                 false,
+                false,
+                true,
                 false
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
-            "latestReleaseAt": "2026-10-26T17:25:10.000Z",
+            "latestReleaseAt": "2026-11-18T19:14:33.000Z",
             "community": {
-              "stars": 74,
+              "stars": 86,
               "forks": 2,
-              "watchers": 4,
-              "aggregate": 80
+              "watchers": 5,
+              "aggregate": 93
             },
-            "repositorySizeKb": 23786,
+            "repositorySizeKb": 28013,
             "license": {
               "status": "proprietary",
               "label": "Proprietary",
@@ -210383,7 +210383,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-14T14:23:03.415Z",
+            "refreshedAt": "2026-12-09T22:41:57.226Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -251067,8 +251067,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "5fb7ad39de33f191a4aaf61d138f91e40d7b2526",
+              "freshness": "stale",
+              "currentSha": "cc56d46126a5c8a5353def7634118a2a91edefc8",
               "report": {
                 "reportId": "d98b599a090fe2722bff300bda69236e7bae6bcfda9abd221b77603b48cad987",
                 "riskLevel": "low",
@@ -251323,33 +251323,33 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-26T17:22:33.000Z",
+              "latestSourceActivityAt": "2026-11-18T20:04:10.000Z",
               "activeWeeks12": 5,
               "weeklyActivity": [
                 false,
-                true,
-                true,
-                true,
-                false,
                 false,
                 true,
                 true,
                 false,
                 false,
+                true,
+                true,
                 false,
+                false,
+                true,
                 false
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
-            "latestReleaseAt": "2026-10-26T17:25:10.000Z",
+            "latestReleaseAt": "2026-11-18T19:14:33.000Z",
             "community": {
-              "stars": 74,
+              "stars": 86,
               "forks": 2,
-              "watchers": 4,
-              "aggregate": 80
+              "watchers": 5,
+              "aggregate": 93
             },
-            "repositorySizeKb": 23786,
+            "repositorySizeKb": 28013,
             "license": {
               "status": "proprietary",
               "label": "Proprietary",
@@ -251374,7 +251374,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-14T14:23:03.415Z",
+            "refreshedAt": "2026-12-09T22:41:57.226Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -252201,8 +252201,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "5fb7ad39de33f191a4aaf61d138f91e40d7b2526",
+              "freshness": "stale",
+              "currentSha": "cc56d46126a5c8a5353def7634118a2a91edefc8",
               "report": {
                 "reportId": "d98b599a090fe2722bff300bda69236e7bae6bcfda9abd221b77603b48cad987",
                 "riskLevel": "low",
@@ -252457,33 +252457,33 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-26T17:22:33.000Z",
+              "latestSourceActivityAt": "2026-11-18T20:04:10.000Z",
               "activeWeeks12": 5,
               "weeklyActivity": [
                 false,
-                true,
-                true,
-                true,
-                false,
                 false,
                 true,
                 true,
                 false,
                 false,
+                true,
+                true,
                 false,
+                false,
+                true,
                 false
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
-            "latestReleaseAt": "2026-10-26T17:25:10.000Z",
+            "latestReleaseAt": "2026-11-18T19:14:33.000Z",
             "community": {
-              "stars": 74,
+              "stars": 86,
               "forks": 2,
-              "watchers": 4,
-              "aggregate": 80
+              "watchers": 5,
+              "aggregate": 93
             },
-            "repositorySizeKb": 23786,
+            "repositorySizeKb": 28013,
             "license": {
               "status": "proprietary",
               "label": "Proprietary",
@@ -252508,7 +252508,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-14T14:23:03.415Z",
+            "refreshedAt": "2026-12-09T22:41:57.226Z",
             "staleSince": null,
             "install": null,
             "fork": null,
