@@ -10,7 +10,7 @@
     },
     "stage": "admitted",
     "createdAt": "1970-01-01T00:00:00.000Z",
-    "nextEligibleAt": "2026-12-10T06:26:32.783Z",
+    "nextEligibleAt": "2026-12-11T11:35:16.603Z",
     "expectedSha": null,
     "workerRunId": null,
     "retry": {
@@ -18,10 +18,10 @@
         "kind": "transient",
         "reasonCode": "github-inventory-unavailable"
       },
-      "transientAttempts": 40,
+      "transientAttempts": 41,
       "immediateAttempts": 4
     }
   },
-  "updatedAt": "2026-12-10T06:11:32.783Z",
+  "updatedAt": "2026-12-11T11:20:16.603Z",
   "completedAt": null
 }
