@@ -9,21 +9,31 @@
     "url": "https://github.com/AMousePad/LumiRealm",
     "description": "Putting RisuRealm in Lumiverse",
     "default_branch": "main",
-    "head_sha": "d4670f447c6b14742d9c90f64ebc3c71f74c9c51",
-    "head_committed_at": "2026-11-05T08:06:58.000Z",
+    "head_sha": "0b229c37cd92295dc54eac5cf970f439d169d463",
+    "head_committed_at": "2026-11-24T05:07:49.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-05-02T04:32:14.000Z",
-    "size_kb": 18744
+    "size_kb": 18748
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-05T08:06:58.000Z",
+    "latest_source_activity_at": "2026-11-24T05:07:49.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-24T05:07:49.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-09",
+        "latest_at": "2026-11-11T06:05:16.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-02",
-        "latest_at": "2026-11-05T08:06:58.000Z",
+        "latest_at": "2026-11-05T19:05:25.000Z",
         "precision": "exact"
       },
       {
@@ -50,34 +60,14 @@
         "week_start": "2026-09-21",
         "latest_at": "2026-09-27T06:32:20.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-20T12:32:18.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-13T21:59:29.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-02T21:34:33.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-24",
-        "latest_at": "2026-08-27T21:25:30.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-11-05T08:07:09.000Z",
+    "latest_release_at": "2026-11-24T04:56:42.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-15T08:23:03.593Z",
+    "baseline_completed_at": "2026-12-11T17:42:09.794Z",
     "baseline_attempts": 1,
-    "evidence_head_sha": "d4670f447c6b14742d9c90f64ebc3c71f74c9c51"
+    "evidence_head_sha": "0b229c37cd92295dc54eac5cf970f439d169d463"
   },
   "community": {
     "stars_count": 10,
@@ -90,7 +80,7 @@
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-15T08:25:19.614Z",
+  "refreshed_at": "2026-12-11T17:44:34.669Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -102,7 +92,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-15T08:23:03.593Z",
+    "refreshed_at": "2026-12-11T17:42:09.794Z",
     "stale_since": null
   }
 }
