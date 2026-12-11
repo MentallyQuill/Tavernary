@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "9e06cf41596a1b56db47a2a8451903e2ce593119ef95c4e9023a1063d13b2d4b",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1224601278:bbw3000-simplesummary",
+      "inputDigest": "4ea701665d486dd539a23d6e3766a3ca8e56607dd61ecfe7b1eaba3b23b740ac",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-06T16:34:01.456Z",
+    "nextEligibleAt": null,
+    "expectedSha": "bef9aeea40898d038083434560197ba93684c512",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-11T10:14:39.310Z",
+  "completedAt": null
+}
