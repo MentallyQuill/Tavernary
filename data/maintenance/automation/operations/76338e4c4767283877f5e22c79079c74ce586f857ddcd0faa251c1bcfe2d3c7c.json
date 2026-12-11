@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "76338e4c4767283877f5e22c79079c74ce586f857ddcd0faa251c1bcfe2d3c7c",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1152199549:finn-hecker-ryokanapp",
+      "inputDigest": "c393a449f4fc1976d7797275898ef9310044ef2dd393c06f90a5c44cc98ead15",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-13T15:39:43.527Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "permanent",
+        "reasonCode": "authorization-lost"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-11T06:47:44.860Z",
+  "completedAt": null
+}
