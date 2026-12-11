@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "c5a1c5d6aaaa8c7cfc12176c5725853d8e922aa603b851962894f84057a0e2dc",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1140216653:landozo-extension-slidermacros",
+      "inputDigest": "ebc40e9df8fef4d8bd9b600605fb696f266d4365f2c8e77d63e3e703f8ff964e",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-15T07:04:48.622Z",
+    "nextEligibleAt": null,
+    "expectedSha": "bef9aeea40898d038083434560197ba93684c512",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-11T10:14:39.310Z",
+  "completedAt": null
+}
