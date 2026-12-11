@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "c5a1c5d6aaaa8c7cfc12176c5725853d8e922aa603b851962894f84057a0e2dc",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1140216653:landozo-extension-slidermacros",
+      "inputDigest": "ebc40e9df8fef4d8bd9b600605fb696f266d4365f2c8e77d63e3e703f8ff964e",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-15T07:04:48.622Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1140216653",
+    "identity": "github:1140216653"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 48672792618,
+    "sourceSha": "ebb14a56f8f803040154543bf4f19088eafac0eb"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/landozo-extension-slidermacros.json",
+      "sha256": "a151fb19ddb150d0fefc302f392714d554ae675fe28845947c1e5c96e4fb9cbe",
+      "gitBlobSha": "2b1690121cc830d1d9a24808bd77b3eec7c205c7"
+    }
+  ]
+}
