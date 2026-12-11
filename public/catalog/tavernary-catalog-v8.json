@@ -8103,7 +8103,7 @@
         "state": "gray",
         "riskLevel": null,
         "freshness": "unassessed",
-        "currentSha": "933b04cb24b11d065484e47e5cd3ee7ac9e39e0d",
+        "currentSha": "f2111d81eb66c6239462ab648311050978e8d009",
         "report": null,
         "history": [],
         "historyUrl": null
@@ -8118,40 +8118,40 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-12T04:37:09.000Z",
-        "activeWeeks12": 5,
+        "latestSourceActivityAt": "2026-11-23T02:01:52.000Z",
+        "activeWeeks12": 6,
         "weeklyActivity": [
           false,
+          false,
+          false,
+          false,
           true,
           false,
           false,
           true,
-          false,
-          false,
           true,
           true,
           true,
-          false,
-          false
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
-      "latestReleaseAt": "2026-11-12T04:37:20.000Z",
+      "latestReleaseAt": "2026-11-23T02:02:03.000Z",
       "community": {
-        "stars": 12,
-        "forks": 0,
+        "stars": 14,
+        "forks": 1,
         "watchers": 0,
-        "aggregate": 12
+        "aggregate": 15
       },
-      "repositorySizeKb": 28748,
+      "repositorySizeKb": 35179,
       "license": {
         "status": "osi-approved",
         "label": "MIT",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-15T08:09:51.768Z",
+      "refreshedAt": "2026-12-11T17:33:07.177Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -54791,9 +54791,9 @@
       "latestReleaseAt": null,
       "community": {
         "stars": 3,
-        "forks": 0,
+        "forks": 1,
         "watchers": 0,
-        "aggregate": 3
+        "aggregate": 4
       },
       "repositorySizeKb": 5,
       "license": {
@@ -54802,7 +54802,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-15T08:10:48.954Z",
+      "refreshedAt": "2026-12-11T17:34:33.520Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -240611,7 +240611,7 @@
               "state": "gray",
               "riskLevel": null,
               "freshness": "unassessed",
-              "currentSha": "933b04cb24b11d065484e47e5cd3ee7ac9e39e0d",
+              "currentSha": "f2111d81eb66c6239462ab648311050978e8d009",
               "report": null,
               "history": [],
               "historyUrl": null
@@ -240626,40 +240626,40 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-11-12T04:37:09.000Z",
-              "activeWeeks12": 5,
+              "latestSourceActivityAt": "2026-11-23T02:01:52.000Z",
+              "activeWeeks12": 6,
               "weeklyActivity": [
                 false,
+                false,
+                false,
+                false,
                 true,
                 false,
                 false,
                 true,
-                false,
-                false,
                 true,
                 true,
                 true,
-                false,
-                false
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
-            "latestReleaseAt": "2026-11-12T04:37:20.000Z",
+            "latestReleaseAt": "2026-11-23T02:02:03.000Z",
             "community": {
-              "stars": 12,
-              "forks": 0,
+              "stars": 14,
+              "forks": 1,
               "watchers": 0,
-              "aggregate": 12
+              "aggregate": 15
             },
-            "repositorySizeKb": 28748,
+            "repositorySizeKb": 35179,
             "license": {
               "status": "osi-approved",
               "label": "MIT",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-15T08:09:51.768Z",
+            "refreshedAt": "2026-12-11T17:33:07.177Z",
             "staleSince": null,
             "install": null,
             "fork": null,
