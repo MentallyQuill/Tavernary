@@ -3,22 +3,22 @@
   "mode": "ordinary",
   "deployment": {
     "schema_version": 1,
-    "sourceSha": "1f35fb570c5547f52cea8f20b5377e54b1e7dc94",
+    "sourceSha": "e27d3ef7157a4bb595a502440e966b6ec74a7639",
     "status": "confirmed",
-    "buildId": "run-48835059002-attempt-1",
-    "bundleDigest": "bc904f8a67830131e0c4587da289cbf1ccd1308cb133bf451e8b27a08387ef42",
-    "confirmedAt": "2026-12-11T17:33:44.377Z",
+    "buildId": "run-48841060857-attempt-1",
+    "bundleDigest": "95de016132ed9f05cb19b3095513d913b8cf539189f78c868c1edc606a79f54e",
+    "confirmedAt": "2026-12-11T18:05:44.200Z",
     "confirmation": {
-      "sourceSha": "1f35fb570c5547f52cea8f20b5377e54b1e7dc94",
-      "catalogDigest": "36d2ffca43c0a5322503f4f12f3ffefe4dbca03defbe06c023f6bd6ad519a378",
-      "targetDigest": "520ec0698000ef70850f72456b8f0116596b5efa0148e334b050476ab2363c79",
-      "buildDigest": "bc904f8a67830131e0c4587da289cbf1ccd1308cb133bf451e8b27a08387ef42",
+      "sourceSha": "e27d3ef7157a4bb595a502440e966b6ec74a7639",
+      "catalogDigest": "c217aa4ad45e6ce5b1f0e7ea6da43fcafd466f414ecea19010e8b1552b193909",
+      "targetDigest": "bd5fd06c7e789687ec17050e7e4fc6447066d6c50b479b94ea0ef5c46872127d",
+      "buildDigest": "95de016132ed9f05cb19b3095513d913b8cf539189f78c868c1edc606a79f54e",
       "essentialSmokePassed": true
     },
-    "workflowRunId": 48835059002
+    "workflowRunId": 48841060857
   },
-  "observedAt": "2026-12-11T17:34:12.047Z",
-  "confirmingRunId": 48835059002,
+  "observedAt": "2026-12-11T18:06:08.214Z",
+  "confirmingRunId": 48841060857,
   "rollbackBaselineSha": null,
   "rollbackReason": null,
   "ownerActorId": null
