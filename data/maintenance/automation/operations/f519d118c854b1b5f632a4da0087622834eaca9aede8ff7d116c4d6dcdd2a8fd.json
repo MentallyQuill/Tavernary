@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f519d118c854b1b5f632a4da0087622834eaca9aede8ff7d116c4d6dcdd2a8fd",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-672419159:sillytavern-sillytavern-timelines",
+      "inputDigest": "ad3089097799308ba10f1fddf6f90ba7204920fe5b6b2271b6a7b3126d1147df",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-15T08:24:38.147Z",
+    "nextEligibleAt": null,
+    "expectedSha": "555985c8aac662fd010d23a32014490a9bd7c973",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-11T23:57:21.227Z",
+  "completedAt": null
+}
