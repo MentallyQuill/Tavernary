@@ -9,18 +9,38 @@
     "url": "https://github.com/lumenastrum/kotatsu-public",
     "description": "Kotatsu — a desktop-first SillyTavern fork with a built-in Claude subscription bridge. Public release mirror; install with one file, update from inside the app.",
     "default_branch": "main",
-    "head_sha": "0b4128b0b689361e50c228039a45444f25f40bfa",
-    "head_committed_at": "2026-11-15T01:02:13.000Z",
+    "head_sha": "f6f6e86dff8f152331b7bc94b134ddfccdd1f1e3",
+    "head_committed_at": "2026-12-07T16:10:50.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-09-08T02:23:31.000Z",
-    "size_kb": 90542
+    "size_kb": 92258
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-15T01:02:13.000Z",
+    "latest_source_activity_at": "2026-12-07T16:10:50.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-07T16:10:50.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-05T19:09:14.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-24T16:57:35.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-21T17:37:19.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-09",
         "latest_at": "2026-11-15T01:02:13.000Z",
@@ -60,32 +80,27 @@
         "week_start": "2026-09-21",
         "latest_at": "2026-09-23T15:37:23.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-08T03:07:12.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-11-15T01:02:18.000Z",
+    "latest_release_at": "2026-12-07T16:10:58.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-15T14:55:42.698Z",
+    "baseline_completed_at": "2026-12-12T00:42:28.803Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "0b4128b0b689361e50c228039a45444f25f40bfa"
+    "evidence_head_sha": "f6f6e86dff8f152331b7bc94b134ddfccdd1f1e3"
   },
   "community": {
-    "stars_count": 21,
-    "forks_count": 2,
+    "stars_count": 25,
+    "forks_count": 3,
     "watchers_count": 0,
-    "aggregate": 23
+    "aggregate": 28
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-15T14:58:13.662Z",
+  "refreshed_at": "2026-12-12T00:45:16.779Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -96,7 +111,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-15T14:55:42.698Z",
+    "refreshed_at": "2026-12-12T00:42:28.803Z",
     "stale_since": null
   }
 }
