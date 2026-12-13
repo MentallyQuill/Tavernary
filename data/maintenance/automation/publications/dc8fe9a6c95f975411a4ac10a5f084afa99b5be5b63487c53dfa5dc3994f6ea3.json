@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "dc8fe9a6c95f975411a4ac10a5f084afa99b5be5b63487c53dfa5dc3994f6ea3",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1343554430:vatip13-spec-chatssi-memo",
+      "inputDigest": "62997a1f474f7784fcf2be666ab068a11792d4bbe354df24a4893c6500fdd993",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-16T08:37:06.214Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1343554430",
+    "identity": "github:1343554430"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49166643493,
+    "sourceSha": "1b6b2883e3da1557813ab91f49dd2a62c1bdb0b7"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/vatip13-spec-chatssi-memo.json",
+      "sha256": "4490c98fc33556fafcde3a56f6032d6aff002182b4a4dd1340516ea39f3090f1",
+      "gitBlobSha": "048aee587c52e6456879068c0ee292e6d33cd565"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f8296c389e5c4d64582642f64fd2378a03c315172c55ab5984c36aadef38eee6",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1226984172:ikarusv-ikaruscheckpoint",
+      "inputDigest": "8ed4d2f3326e75c9d7a18123ab4a0917794587db21c8558121510d4feae1d122",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-16T06:36:10.212Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1226984172",
+    "identity": "github:1226984172"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49162912546,
+    "sourceSha": "96c2c54971e75b2b6824b8b946946834ac21ec8a"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/ikarusv-ikaruscheckpoint.json",
+      "sha256": "5965eb7dc697dea21a78b7d4e82e8c218919023979bb0f4d7ce24294a373348f",
+      "gitBlobSha": "95ba2f16b5f44c5d9ccc108b1e987ec6ac4ded9c"
+    }
+  ]
+}

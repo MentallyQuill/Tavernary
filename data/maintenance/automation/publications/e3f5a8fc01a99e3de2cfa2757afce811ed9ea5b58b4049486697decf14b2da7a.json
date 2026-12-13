@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "e3f5a8fc01a99e3de2cfa2757afce811ed9ea5b58b4049486697decf14b2da7a",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1415632630:ghostcatowo-next-turn",
+      "inputDigest": "ed4fca7cac6b359abf92afc6f35169cf2e0760b3f658af92ebc294341070639e",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-16T08:31:38.505Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1415632630",
+    "identity": "github:1415632630"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49165809190,
+    "sourceSha": "d6ad468a1f0d92bfdfbfc00fb9cc18d848a9d1d1"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/ghostcatowo-next-turn.json",
+      "sha256": "59ff0a4be5e3eacf1c4ce74690657e30a9312e4853d84e77cdc267ff8fd4502c",
+      "gitBlobSha": "250078c5915193b8b0502e063af06b2e5364b676"
+    }
+  ]
+}

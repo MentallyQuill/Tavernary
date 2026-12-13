@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "aef1f16e24a6e7c4f66781c10e1417100197cf894ab26a1d9907293b6d6ceb14",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1403861630:spaceship4415-st-eruda",
+      "inputDigest": "2ccd608f8d77ce6a4ff7adff9ae14d79865dc8cf452ef30a1a9b5febf1ec1c81",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-16T05:40:22.039Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1403861630",
+    "identity": "github:1403861630"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49162223172,
+    "sourceSha": "caa244ede6214829a0c5451f729cdf122632ace1"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/spaceship4415-st-eruda.json",
+      "sha256": "dfb20c8122a38759442f368d3f2ba4426f1ddef7d497efbc81173b3eea07d9ac",
+      "gitBlobSha": "b6e7e22fa284c8a93fe4f5efcd3b9e3ab65af8d2"
+    }
+  ]
+}

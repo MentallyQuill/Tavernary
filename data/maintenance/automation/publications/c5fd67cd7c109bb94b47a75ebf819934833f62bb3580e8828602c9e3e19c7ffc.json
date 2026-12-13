@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "c5fd67cd7c109bb94b47a75ebf819934833f62bb3580e8828602c9e3e19c7ffc",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1317958977:siltax03-crypto-charmm",
+      "inputDigest": "76694ae132b54077ea2ef4eb5e405f069b1bc2b2078e852f8465521aa20c431e",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-16T08:30:33.414Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1317958977",
+    "identity": "github:1317958977"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49164942611,
+    "sourceSha": "eec27cdfddc986832609ac20194490ade15dde56"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/siltax03-crypto-charmm.json",
+      "sha256": "af06aed861f49e0daee016dfadf2a7dea711798f5a5c8b62f33f8b775d82c75a",
+      "gitBlobSha": "1a3dbd481e09b01f55a90712d7e83b08c8b40d18"
+    }
+  ]
+}
