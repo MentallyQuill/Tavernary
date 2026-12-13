@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f8296c389e5c4d64582642f64fd2378a03c315172c55ab5984c36aadef38eee6",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1226984172:ikarusv-ikaruscheckpoint",
+      "inputDigest": "8ed4d2f3326e75c9d7a18123ab4a0917794587db21c8558121510d4feae1d122",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-16T06:36:10.212Z",
+    "nextEligibleAt": null,
+    "expectedSha": "6ed4db9d4acab8fc03eb09124bcf068e699f8357",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-13T22:18:29.985Z",
+  "completedAt": null
+}
