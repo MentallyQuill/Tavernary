@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "e3f5a8fc01a99e3de2cfa2757afce811ed9ea5b58b4049486697decf14b2da7a",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1415632630:ghostcatowo-next-turn",
+      "inputDigest": "ed4fca7cac6b359abf92afc6f35169cf2e0760b3f658af92ebc294341070639e",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-16T08:31:38.505Z",
+    "nextEligibleAt": null,
+    "expectedSha": "6ed4db9d4acab8fc03eb09124bcf068e699f8357",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-13T22:18:29.985Z",
+  "completedAt": null
+}
