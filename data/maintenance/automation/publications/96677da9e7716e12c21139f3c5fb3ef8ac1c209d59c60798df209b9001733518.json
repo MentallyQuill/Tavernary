@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "96677da9e7716e12c21139f3c5fb3ef8ac1c209d59c60798df209b9001733518",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1288823245:hibanan-disable-global-lore",
+      "inputDigest": "a5db8486bcd7c9ef079d3d721f7db48e78379d3e2568780d792eb15515efa5cb",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-08T19:45:31.115Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1288823245",
+    "identity": "github:1288823245"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 48119243708,
+    "sourceSha": "992e40a3af236ea34f4054b43afc4fb18c063984"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/hibanan-disable-global-lore.json",
+      "sha256": "516e285296c18069455969a448071938ec5c6af43e7bb3102de31693d1671935",
+      "gitBlobSha": "75e93dc65400455ba95f284f474f0b10f513d3d7"
+    }
+  ]
+}

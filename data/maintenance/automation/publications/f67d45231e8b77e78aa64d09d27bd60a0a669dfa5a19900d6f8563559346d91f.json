@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f67d45231e8b77e78aa64d09d27bd60a0a669dfa5a19900d6f8563559346d91f",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1132779410:platberlitz-sd-proxy",
+      "inputDigest": "858b8904db66d778d219027c83124e15a39b6abe1631e492f2d1884f7b2a28e3",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-08T16:21:25.225Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1132779410",
+    "identity": "github:1132779410"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 48117314509,
+    "sourceSha": "f3207ea9da780573b926c69891dfa2335310a496"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/platberlitz-sd-proxy.json",
+      "sha256": "7e48a883d035fc6cdd08bc855c33e61d61eed6df6b6d0cd34771177255b4e5e6",
+      "gitBlobSha": "d0e31957ffce95631db24b9dbe8938d922700b7e"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b281337dac269fe154d067f4f084553df4d9f22af72f230792a1b1157d35141a",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1283421850:nickchegg-game-engine",
+      "inputDigest": "8d30ab3d5bcb530019e54e0a1fd8f537dbea5d0ae1ef133077fa1df1a2a4cb2b",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-08T16:19:15.814Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1283421850",
+    "identity": "github:1283421850"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 47891408389,
+    "sourceSha": "e306d6aec03d909e314c693c5c07164c39af7c04"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/nickchegg-game-engine.json",
+      "sha256": "9dd95feff1151ce513217d69fa7bd4c5f90c94bee4a05c59b418eb84e18b1ec0",
+      "gitBlobSha": "7c8faf469d9e49717ded97239926d1f38da7048f"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "131d4b060446a8c1114d5282884cb252ff49287d819b4140f3c2271c25a9e43f",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1296530212:ambasas2-map",
+      "inputDigest": "f34b2920e1ea00d7da23b26cad9d217bc29b9ec91f4fa8cdd4574d023985d31b",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-16T08:37:23.578Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1296530212",
+    "identity": "github:1296530212"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49167621551,
+    "sourceSha": "e921724efe84f29d62dbec2e5174a03a2608e79e"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/ambasas2-map.json",
+      "sha256": "d963e2d91c6070fb431f2c8fe051b3dfdaae75490b3f049c330af769f1285cbf",
+      "gitBlobSha": "dd02b0d17ab093a2fffbe96d6394ce633456bbc6"
+    }
+  ]
+}

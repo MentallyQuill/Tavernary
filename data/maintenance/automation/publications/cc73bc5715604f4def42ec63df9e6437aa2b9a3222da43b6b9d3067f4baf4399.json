@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "cc73bc5715604f4def42ec63df9e6437aa2b9a3222da43b6b9d3067f4baf4399",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1269579220:xays-101-map-generators-silly-tavern",
+      "inputDigest": "9322eb09192c9990a54e54a5d3057ce8543562c2c07268ce3b36420ca9af78f4",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-08T19:46:24.738Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1269579220",
+    "identity": "github:1269579220"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 48122781433,
+    "sourceSha": "64b36a660bbacfbb7e814d8dc7c2a56698cb08d5"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/xays-101-map-generators-silly-tavern.json",
+      "sha256": "bb84251cf0394312b4ef9f926240d78921cd93d931a079b6772920246594d369",
+      "gitBlobSha": "5c7b3d57eb24a90c7b5e130edb87f7e42ce55ab8"
+    }
+  ]
+}
