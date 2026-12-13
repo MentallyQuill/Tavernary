@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "dc8fe9a6c95f975411a4ac10a5f084afa99b5be5b63487c53dfa5dc3994f6ea3",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1343554430:vatip13-spec-chatssi-memo",
+      "inputDigest": "62997a1f474f7784fcf2be666ab068a11792d4bbe354df24a4893c6500fdd993",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-16T08:37:06.214Z",
+    "nextEligibleAt": null,
+    "expectedSha": "6ed4db9d4acab8fc03eb09124bcf068e699f8357",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-13T22:18:29.985Z",
+  "completedAt": null
+}
