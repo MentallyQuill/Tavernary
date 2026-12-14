@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "028f9eb48f0fdf9a4420cd4119ace1fcc6e2ea1f1bf28acd9a7cd45b5583b238",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1462896505:ambasas2-sillytavern-worldinfoinfo",
+      "inputDigest": "b56ef947335332462f2ff7447efbe559e0fe2c8271510368d453fa04fdf5acdb",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-14T03:52:58.720Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "superseded",
+        "reasonCode": "input-superseded"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-14T05:43:24.316Z",
+  "completedAt": null
+}
