@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "zpdl2331-cyber-st-keyboard-guard",
+  "name": "st-keyboard-guard",
+  "kind": "extension",
+  "summary": "SillyTavern 모바일(안드로이드) 키보드 자동열림 방지 확장프로그램",
+  "metadata_status": "provisional",
+  "source_id": "github-1493473678",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": [],
+  "cataloged_at": "2026-12-14T06:03:44.324Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
