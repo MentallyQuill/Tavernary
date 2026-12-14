@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "chatsi-svg-sseukssak",
+  "name": "sseukssak",
+  "kind": "extension",
+  "summary": "SillyTavern extension that saves reusable injection snippets and applies them per request in one-shot or repeating mode without editing the stored chat, plus lorebook keyword registration and a creator log.",
+  "metadata_status": "curated",
+  "source_id": "github-1480474994",
+  "frontends": ["sillytavern"],
+  "primary_function": "generation-reasoning",
+  "tags": [
+    "customize-the-interface",
+    "guide-model-responses",
+    "inspect-prompts-and-generations",
+    "manage-prompts-and-presets",
+    "non-destructive"
+  ],
+  "cataloged_at": "2026-12-14T03:52:55.920Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
