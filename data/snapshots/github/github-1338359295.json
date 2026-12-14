@@ -9,18 +9,28 @@
     "url": "https://github.com/st-chd/STmulti-avatar",
     "description": null,
     "default_branch": "main",
-    "head_sha": "ccbc0e6d02e7bb719be36fc76e91131b505df609",
-    "head_committed_at": "2026-11-09T07:48:34.000Z",
+    "head_sha": "e9552bda7765e360ed42aac148fba6dd9f519974",
+    "head_committed_at": "2026-12-09T05:39:30.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-08-18T12:06:34.000Z",
-    "size_kb": 105
+    "size_kb": 163
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-09T07:48:34.000Z",
+    "latest_source_activity_at": "2026-12-09T05:39:30.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-09T05:39:30.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-23T16:37:06.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-09",
         "latest_at": "2026-11-09T07:48:34.000Z",
@@ -35,19 +45,14 @@
         "week_start": "2026-10-05",
         "latest_at": "2026-10-08T16:46:46.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-12T13:28:50.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-17T01:50:22.842Z",
+    "baseline_completed_at": "2026-12-14T16:11:19.237Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "ccbc0e6d02e7bb719be36fc76e91131b505df609"
+    "evidence_head_sha": "e9552bda7765e360ed42aac148fba6dd9f519974"
   },
   "community": {
     "stars_count": 0,
@@ -60,15 +65,15 @@
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-17T01:50:22.842Z",
+  "refreshed_at": "2026-12-14T16:13:58.248Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [{ "login": "st-chd", "type": "User", "provider": "github" }],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-17T01:50:22.842Z",
+    "refreshed_at": "2026-12-14T16:11:19.237Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }

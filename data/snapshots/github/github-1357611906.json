@@ -9,18 +9,33 @@
     "url": "https://github.com/foreverharibo-boop/verba",
     "description": null,
     "default_branch": "main",
-    "head_sha": "22eedbefda6d52310a032d192c07571eb4eb4770",
-    "head_committed_at": "2026-11-09T14:09:51.000Z",
+    "head_sha": "50c4ffa1e45c72a6432c1572209c1c2fce777bfd",
+    "head_committed_at": "2026-12-05T08:50:25.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-09-04T21:35:25.000Z",
-    "size_kb": 9210
+    "size_kb": 14147
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-09T14:09:51.000Z",
+    "latest_source_activity_at": "2026-12-05T08:50:25.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-05T08:50:25.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T06:51:19.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-18T14:15:24.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-09",
         "latest_at": "2026-11-09T14:09:51.000Z",
@@ -50,34 +65,14 @@
         "week_start": "2026-09-28",
         "latest_at": "2026-10-01T16:42:56.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-21",
-        "latest_at": "2026-09-27T12:34:46.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-20T07:35:32.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-13T20:08:20.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-05T00:58:16.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-17T02:35:25.155Z",
+    "baseline_completed_at": "2026-12-14T16:13:26.678Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "22eedbefda6d52310a032d192c07571eb4eb4770"
+    "evidence_head_sha": "50c4ffa1e45c72a6432c1572209c1c2fce777bfd"
   },
   "community": {
     "stars_count": 0,
@@ -90,8 +85,9 @@
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-17T02:35:25.155Z",
+  "refreshed_at": "2026-12-14T16:15:55.856Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "foreverharibo-boop", "type": "User", "provider": "github" },
@@ -100,8 +96,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-17T02:35:25.155Z",
+    "refreshed_at": "2026-12-14T16:13:26.678Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
