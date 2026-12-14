@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "source_id": "github-1296530212",
-  "head_sha": "63a7cd99b7a17f083af1229d472d0cda40502e40",
-  "observed_at": "2026-11-16T08:39:10.543Z",
+  "head_sha": "c4c7475495e03cfb7c1888f8590211a10008d592",
+  "observed_at": "2026-12-13T23:04:29.963Z",
   "status": "verified",
   "manifest_path": "manifest.json",
   "folder_name": "map",
   "manifest": {
-    "display_name": "🗺️ 지도",
+    "display_name": "Map",
     "key": null,
-    "minimum_client_version": "1.12.6"
+    "minimum_client_version": "1.17.0"
   }
 }

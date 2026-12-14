@@ -9,21 +9,36 @@
     "url": "https://github.com/AmbasaS2/map",
     "description": "A SillyTavern roleplay map extension that turns the current scene into an interactive map of locations, characters, quests, and clues.",
     "default_branch": "main",
-    "head_sha": "63a7cd99b7a17f083af1229d472d0cda40502e40",
-    "head_committed_at": "2026-11-16T05:15:50.000Z",
+    "head_sha": "c4c7475495e03cfb7c1888f8590211a10008d592",
+    "head_committed_at": "2026-12-13T01:39:45.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-07-10T13:27:35.000Z",
-    "size_kb": 5521
+    "size_kb": 17475
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-16T05:15:50.000Z",
+    "latest_source_activity_at": "2026-12-13T01:38:36.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-13T01:38:36.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-06T23:18:18.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T07:11:56.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-16",
-        "latest_at": "2026-11-16T05:15:50.000Z",
+        "latest_at": "2026-11-20T04:16:46.000Z",
         "precision": "exact"
       },
       {
@@ -35,30 +50,30 @@
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-16T08:37:23.578Z",
+    "baseline_completed_at": "2026-12-13T23:02:04.087Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "63a7cd99b7a17f083af1229d472d0cda40502e40"
+    "evidence_head_sha": "c4c7475495e03cfb7c1888f8590211a10008d592"
   },
   "community": {
-    "stars_count": 1,
+    "stars_count": 4,
     "forks_count": 0,
     "watchers_count": 0,
-    "aggregate": 1
+    "aggregate": 4
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-16T08:37:23.578Z",
+  "refreshed_at": "2026-12-13T23:04:29.963Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [{ "login": "AmbasaS2", "type": "User", "provider": "github" }],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-16T08:37:23.578Z",
+    "refreshed_at": "2026-12-13T23:02:04.087Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
