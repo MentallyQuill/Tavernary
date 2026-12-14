@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "ambasas2-sillytavern-worldinfoinfo",
+  "name": "SillyTavern-WorldInfoInfo",
+  "kind": "extension",
+  "summary": "A SillyTavern extension that shows which lorebook entries were verified as inserted into the latest roleplay request, why they activated, and what they contain, plus activation reasons and estimated lore token usage.",
+  "metadata_status": "curated",
+  "source_id": "github-1462896505",
+  "frontends": ["sillytavern"],
+  "primary_function": "character-worldbuilding",
+  "tags": ["inspect-prompts-and-generations", "manage-lorebooks"],
+  "cataloged_at": "2026-12-14T03:52:58.720Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}

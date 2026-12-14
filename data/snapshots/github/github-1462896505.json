@@ -1,0 +1,89 @@
+{
+  "schema_version": 4,
+  "provider": "github",
+  "source_id": "github-1462896505",
+  "repository": {
+    "id": 1462896505,
+    "owner": "AmbasaS2",
+    "name": "SillyTavern-WorldInfoInfo",
+    "url": "https://github.com/AmbasaS2/SillyTavern-WorldInfoInfo",
+    "description": "See which WorldInfo entries were active in the last generated message.",
+    "default_branch": "master",
+    "head_sha": "9c6645f1e5b79df84e20ba6c783b51b23e157ff7",
+    "head_committed_at": "2026-12-14T03:46:07.000Z",
+    "archived": false,
+    "fork": true,
+    "parent": {
+      "id": 1073960658,
+      "owner": "aikohanasaki",
+      "name": "SillyTavern-WorldInfoInfo",
+      "url": "https://github.com/aikohanasaki/SillyTavern-WorldInfoInfo"
+    },
+    "created_at": "2026-11-18T14:18:01.000Z",
+    "size_kb": 1268
+  },
+  "source_health": "healthy",
+  "activity": {
+    "latest_source_activity_at": "2026-12-14T03:45:05.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-14T03:45:05.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-13T06:08:13.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-06T23:16:59.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T07:49:35.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-19T09:31:00.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-10-19",
+        "latest_at": "2026-10-23T15:17:08.000Z",
+        "precision": "exact"
+      }
+    ],
+    "provisional_weeks": null,
+    "latest_release_at": null,
+    "evidence_status": "complete",
+    "baseline_completed_at": "2026-12-14T03:52:58.720Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "9c6645f1e5b79df84e20ba6c783b51b23e157ff7"
+  },
+  "community": {
+    "stars_count": 0,
+    "forks_count": 0,
+    "watchers_count": 0,
+    "aggregate": 0
+  },
+  "license": {
+    "status": "osi-approved",
+    "spdx_id": "AGPL-3.0",
+    "source_path": "LICENSE"
+  },
+  "refreshed_at": "2026-12-14T03:52:58.720Z",
+  "stale_since": null,
+  "contributors": {
+    "accounts": [{ "login": "AmbasaS2", "type": "User", "provider": "github" }],
+    "method": "merged-pull-requests",
+    "baseline_completed_at": "2026-12-14T03:52:58.720Z",
+    "scan": null,
+    "refreshed_at": "2026-12-14T03:52:58.720Z",
+    "stale_since": null
+  },
+  "activity_scan": null
+}
