@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "st-chd-typingindicatorplusminus",
+  "name": "TypingIndicatorPlusMinus",
+  "kind": "extension",
+  "summary": "A SillyTavern extension that shows a typing indicator beneath the chat while a character is composing a reply, forked from Loggo's Typing Indicator+ under the same AGPL-3.0 license.",
+  "metadata_status": "curated",
+  "source_id": "github-1482235882",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": ["customize-the-interface"],
+  "cataloged_at": "2026-12-14T03:53:16.635Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
