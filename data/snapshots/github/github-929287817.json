@@ -9,23 +9,40 @@
     "url": "https://github.com/Bronya-Rand/Guinevere-UI-Extension",
     "description": "An UI overhaul extension making your SillyTavern your way",
     "default_branch": "master",
-    "head_sha": "d93c056ccdd7720253b167fe1a29ad0cbbe66f9d",
-    "head_committed_at": "2025-09-21T22:17:34.000Z",
+    "head_sha": "27568a20f3c11f33148351ccdb8bf2305a3c0f36",
+    "head_committed_at": "2026-12-06T22:27:33.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2025-02-08T07:29:20.000Z",
-    "size_kb": 4977
+    "size_kb": 12593
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2025-09-06T00:05:09.000Z",
-    "source_weeks": [],
+    "latest_source_activity_at": "2026-12-06T22:27:33.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-06T22:27:33.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T22:12:22.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-21T18:52:57.000Z",
+        "precision": "exact"
+      }
+    ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-07-25T02:15:54.114Z",
-    "baseline_attempts": 0
+    "baseline_completed_at": "2026-12-14T08:19:09.757Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "27568a20f3c11f33148351ccdb8bf2305a3c0f36"
   },
   "community": {
     "stars_count": 74,
@@ -38,7 +55,7 @@
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-16T17:17:13.681Z",
+  "refreshed_at": "2026-12-14T08:21:47.991Z",
   "stale_since": null,
   "contributors": {
     "accounts": [
@@ -48,7 +65,8 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-16T17:14:46.265Z",
+    "refreshed_at": "2026-12-14T08:19:09.757Z",
     "stale_since": null
-  }
+  },
+  "activity_scan": null
 }

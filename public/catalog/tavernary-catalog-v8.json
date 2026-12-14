@@ -21626,8 +21626,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "d93c056ccdd7720253b167fe1a29ad0cbbe66f9d",
+        "freshness": "stale",
+        "currentSha": "27568a20f3c11f33148351ccdb8bf2305a3c0f36",
         "report": {
           "reportId": "a76eac6e62f0b053e32eafa29b56f0a87d82c7d1ceb427b216b521abc79be2cf",
           "riskLevel": "low",
@@ -21744,8 +21744,8 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2025-09-06T00:05:09.000Z",
-        "activeWeeks12": 0,
+        "latestSourceActivityAt": "2026-12-06T22:27:33.000Z",
+        "activeWeeks12": 2,
         "weeklyActivity": [
           false,
           false,
@@ -21757,11 +21757,11 @@
           false,
           false,
           false,
-          false,
-          false
+          true,
+          true
         ],
         "evidenceStatus": "complete",
-        "dormant": true
+        "dormant": false
       },
       "latestReleaseAt": null,
       "community": {
@@ -21770,14 +21770,14 @@
         "watchers": 2,
         "aggregate": 85
       },
-      "repositorySizeKb": 4977,
+      "repositorySizeKb": 12593,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-16T17:17:13.681Z",
+      "refreshedAt": "2026-12-14T08:21:47.991Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -25585,10 +25585,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 3,
+        "stars": 4,
         "forks": 0,
         "watchers": 0,
-        "aggregate": 3
+        "aggregate": 4
       },
       "repositorySizeKb": 2276,
       "license": {
@@ -25597,7 +25597,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-16T17:17:25.316Z",
+      "refreshedAt": "2026-12-14T08:20:12.645Z",
       "staleSince": null,
       "install": null,
       "fork": null,
