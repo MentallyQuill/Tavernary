@@ -9,18 +9,23 @@
     "url": "https://github.com/siltax03-crypto/charmM",
     "description": null,
     "default_branch": "main",
-    "head_sha": "82463dda56f3b2ffb544b0206a9ef9f8f48cb499",
-    "head_committed_at": "2026-10-27T11:35:11.000Z",
+    "head_sha": "9c5dbdac17466bcb99bb56259bb9331537a092d7",
+    "head_committed_at": "2026-12-07T07:34:46.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-07-31T05:09:47.000Z",
-    "size_kb": 1161
+    "size_kb": 1318
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-27T11:35:11.000Z",
+    "latest_source_activity_at": "2026-12-07T07:34:46.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-07T07:34:46.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-10-26",
         "latest_at": "2026-10-27T11:35:11.000Z",
@@ -45,24 +50,14 @@
         "week_start": "2026-09-21",
         "latest_at": "2026-09-22T13:57:48.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-20T07:04:12.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-01T05:50:49.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-16T08:30:33.414Z",
+    "baseline_completed_at": "2026-12-13T23:02:04.455Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "82463dda56f3b2ffb544b0206a9ef9f8f48cb499"
+    "evidence_head_sha": "9c5dbdac17466bcb99bb56259bb9331537a092d7"
   },
   "community": {
     "stars_count": 0,
@@ -75,8 +70,9 @@
     "spdx_id": null,
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-16T08:30:33.414Z",
+  "refreshed_at": "2026-12-13T23:04:32.207Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "siltax03-crypto", "type": "User", "provider": "github" }
@@ -84,8 +80,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-16T08:30:33.414Z",
+    "refreshed_at": "2026-12-13T23:02:04.455Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
