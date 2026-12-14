@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "16926394f32de925468945ea577fc9be323cee2b45998da178c47ea876300115",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1463563324:ambasas2-lore-manager",
+      "inputDigest": "5f03889e27e9454d34c3c7a2f05c91381d19406466b2ce95d6b10e3026b450ed",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-14T03:53:10.122Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "superseded",
+        "reasonCode": "input-superseded"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-14T06:50:02.640Z",
+  "completedAt": null
+}
