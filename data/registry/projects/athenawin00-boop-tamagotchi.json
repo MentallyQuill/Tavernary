@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "athenawin00-boop-tamagotchi",
+  "name": "Tamagotchi",
+  "kind": "extension",
+  "summary": "SillyTavern extension that lets you care for the character you are chatting with like a Tamagotchi: their avatar appears in a small window and reacts in their own tone of voice when you feed them or play with them.",
+  "metadata_status": "curated",
+  "source_id": "github-1470450882",
+  "frontends": ["sillytavern"],
+  "primary_function": "rpg-systems",
+  "tags": [],
+  "cataloged_at": "2026-12-14T03:51:44.827Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
