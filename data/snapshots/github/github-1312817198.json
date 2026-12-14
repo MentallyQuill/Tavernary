@@ -9,21 +9,36 @@
     "url": "https://github.com/ze-ro-soda/storybooster",
     "description": null,
     "default_branch": "main",
-    "head_sha": "a55705c135190b6438cfab5c00c31f81c258e52e",
-    "head_committed_at": "2026-11-16T09:06:29.000Z",
+    "head_sha": "d80924d984b74ea128348536099d82209e362e91",
+    "head_committed_at": "2026-12-09T10:39:43.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-07-26T13:17:51.000Z",
-    "size_kb": 4428
+    "size_kb": 1737
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-16T09:06:29.000Z",
+    "latest_source_activity_at": "2026-12-09T10:39:43.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-09T10:39:43.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-02T07:24:47.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-26T00:52:15.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-16",
-        "latest_at": "2026-11-16T09:06:29.000Z",
+        "latest_at": "2026-11-18T08:36:26.000Z",
         "precision": "exact"
       },
       {
@@ -50,19 +65,14 @@
         "week_start": "2026-09-21",
         "latest_at": "2026-09-27T15:57:07.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-14T13:44:23.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-16T17:03:13.807Z",
+    "baseline_completed_at": "2026-12-13T23:01:48.517Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "a55705c135190b6438cfab5c00c31f81c258e52e"
+    "evidence_head_sha": "d80924d984b74ea128348536099d82209e362e91"
   },
   "community": {
     "stars_count": 0,
@@ -71,8 +81,9 @@
     "aggregate": 0
   },
   "license": { "status": "missing", "spdx_id": null, "source_path": null },
-  "refreshed_at": "2026-11-16T17:03:13.807Z",
+  "refreshed_at": "2026-12-13T23:03:50.683Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "ze-ro-soda", "type": "User", "provider": "github" }
@@ -80,8 +91,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-16T17:03:13.807Z",
+    "refreshed_at": "2026-12-13T23:01:48.517Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }

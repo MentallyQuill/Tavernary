@@ -9,18 +9,33 @@
     "url": "https://github.com/AmbasaS2/folio",
     "description": "A lightweight character-first browser for finding, organizing, and opening existing SillyTavern chats without indexing chat contents.",
     "default_branch": "main",
-    "head_sha": "acdf87da953c4af76b663cd86107f49ec59df85a",
-    "head_committed_at": "2026-11-16T05:17:54.000Z",
+    "head_sha": "0d7c1ded72c3339dca5ab14cc23569fff0075be0",
+    "head_committed_at": "2026-12-13T01:30:37.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-08-25T12:41:54.000Z",
-    "size_kb": 3597
+    "size_kb": 13663
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-16T05:17:54.000Z",
+    "latest_source_activity_at": "2026-12-13T01:29:20.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-13T01:29:20.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-05T15:13:40.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-26T07:02:47.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-16",
         "latest_at": "2026-11-16T05:17:54.000Z",
@@ -35,9 +50,9 @@
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-16T10:58:51.575Z",
+    "baseline_completed_at": "2026-12-13T23:01:47.324Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "acdf87da953c4af76b663cd86107f49ec59df85a"
+    "evidence_head_sha": "0d7c1ded72c3339dca5ab14cc23569fff0075be0"
   },
   "community": {
     "stars_count": 1,
@@ -50,15 +65,15 @@
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-16T10:58:51.575Z",
+  "refreshed_at": "2026-12-13T23:04:00.595Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [{ "login": "AmbasaS2", "type": "User", "provider": "github" }],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-16T10:58:51.575Z",
+    "refreshed_at": "2026-12-13T23:01:47.324Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
