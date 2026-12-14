@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "ambasas2-lore-manager",
+  "name": "lore-manager",
+  "kind": "extension",
+  "summary": "A lightweight SillyTavern fork of Lorebook Manager that reads, searches, edits, and translates lorebooks in a standalone library or the integrated World Info editor, with per-entry injection modes and memory translation.",
+  "metadata_status": "curated",
+  "source_id": "github-1463563324",
+  "frontends": ["sillytavern"],
+  "primary_function": "character-worldbuilding",
+  "tags": ["manage-lorebooks"],
+  "cataloged_at": "2026-12-14T03:53:10.122Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
