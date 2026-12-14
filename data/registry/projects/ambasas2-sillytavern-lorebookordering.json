@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "ambasas2-sillytavern-lorebookordering",
+  "name": "SillyTavern-LorebookOrdering",
+  "kind": "extension",
+  "summary": "SillyTavern extension that manages lorebook priorities, token budgets, and character-specific settings, with optional Jev recall and recommended budgets applied once to unconfigured Memory or Nexus books.",
+  "metadata_status": "curated",
+  "source_id": "github-1463701493",
+  "frontends": ["sillytavern"],
+  "primary_function": "memory-retrieval",
+  "tags": ["manage-context-limits", "manage-lorebooks"],
+  "cataloged_at": "2026-12-14T03:53:13.242Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
