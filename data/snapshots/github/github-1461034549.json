@@ -1,0 +1,62 @@
+{
+  "schema_version": 4,
+  "provider": "github",
+  "source_id": "github-1461034549",
+  "repository": {
+    "id": 1461034549,
+    "owner": "vatip13-spec",
+    "name": "Codex-Scene-Image",
+    "url": "https://github.com/vatip13-spec/Codex-Scene-Image",
+    "description": null,
+    "default_branch": "main",
+    "head_sha": "6d6a4e8e8186115ceddeecc3f74cc477a32dee34",
+    "head_committed_at": "2026-12-12T06:18:08.000Z",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "created_at": "2026-11-17T06:58:14.000Z",
+    "size_kb": 33
+  },
+  "source_health": "healthy",
+  "activity": {
+    "latest_source_activity_at": "2026-12-12T06:18:08.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-12T06:18:08.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-17T06:58:47.000Z",
+        "precision": "exact"
+      }
+    ],
+    "provisional_weeks": null,
+    "latest_release_at": null,
+    "evidence_status": "complete",
+    "baseline_completed_at": "2026-12-14T06:04:47.840Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "6d6a4e8e8186115ceddeecc3f74cc477a32dee34"
+  },
+  "community": {
+    "stars_count": 0,
+    "forks_count": 0,
+    "watchers_count": 0,
+    "aggregate": 0
+  },
+  "license": { "status": "missing", "spdx_id": null, "source_path": null },
+  "refreshed_at": "2026-12-14T06:04:47.840Z",
+  "stale_since": null,
+  "contributors": {
+    "accounts": [
+      { "login": "vatip13-spec", "type": "User", "provider": "github" }
+    ],
+    "method": "repository-contributors",
+    "baseline_completed_at": null,
+    "scan": null,
+    "refreshed_at": "2026-12-14T06:04:47.840Z",
+    "stale_since": null
+  },
+  "activity_scan": null
+}

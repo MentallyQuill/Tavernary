@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "vatip13-spec-codex-scene-image",
+  "name": "Codex-Scene-Image",
+  "kind": "extension",
+  "summary": "CLI UI extension for SillyTavern offering scene selection, English prompt authoring, Korean-language review with English revision, and popup image generation via Codex and Antigravity.",
+  "metadata_status": "curated",
+  "source_id": "github-1461034549",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": ["generate-images"],
+  "cataloged_at": "2026-12-14T06:04:47.840Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
