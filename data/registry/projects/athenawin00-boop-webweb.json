@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "athenawin00-boop-webweb",
+  "name": "webweb",
+  "kind": "extension",
+  "summary": "SillyTavern extension that scans chat history to show how much each persona played with each character, with a relationship list, a 15-slot hall of fame, a monthly chronicle, and an interactive pair graph.",
+  "metadata_status": "curated",
+  "source_id": "github-1493530584",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": ["organize-chats-and-messages", "track-characters-and-world-state"],
+  "cataloged_at": "2026-12-14T06:04:35.447Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
