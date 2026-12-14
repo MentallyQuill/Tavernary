@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "chatcity-world-imessage",
+  "name": "iMessage",
+  "kind": "extension",
+  "summary": "SillyTavern extension that lets you exchange text messages with SillyTavern characters, group-chat members, and story figures through an iPhone iMessage-style chat screen.",
+  "metadata_status": "curated",
+  "source_id": "github-1490938929",
+  "frontends": ["sillytavern"],
+  "primary_function": "rpg-systems",
+  "tags": ["add-visual-immersion", "run-group-roleplay"],
+  "cataloged_at": "2026-12-14T03:53:37.144Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
