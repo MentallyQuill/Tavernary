@@ -12537,6 +12537,140 @@
       }
     },
     {
+      "id": "athenawin00-boop-webweb",
+      "name": "webweb",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "SillyTavern extension that scans chat history to show how much each persona played with each character, with a relationship list, a 15-slot hall of fame, a monthly chronicle, and an interactive pair graph.",
+      "canonicalUrl": "https://github.com/athenawin00-boop/webweb",
+      "catalogedAt": "2026-12-14T06:04:35.447Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "organize-chats-and-messages",
+          "label": "Organize chats and messages",
+          "description": "Search, group, bookmark, browse, archive, or navigate conversations and messages.",
+          "facet": "goal"
+        },
+        {
+          "id": "track-characters-and-world-state",
+          "label": "Track characters and world state",
+          "description": "Track changing stats, relationships, inventory, time, facts, or scene state.",
+          "facet": "goal"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "059aab562b86de77828d280e8aa354a249237080",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "athenawin00-boop"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-12T11:23:54.000Z",
+        "activeWeeks12": 0,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 44,
+      "license": {
+        "status": "osi-approved",
+        "label": "MIT",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-14T06:04:35.447Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/athenawin00-boop/webweb.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "webweb"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "webweb"
+        ],
+        "aliases": [],
+        "source": [
+          "athenawin00-boop-webweb",
+          "github-1493530584",
+          "athenawin00-boop/webweb",
+          "https://github.com/athenawin00-boop/webweb"
+        ],
+        "summary": [
+          "SillyTavern extension that scans chat history to show how much each persona played with each character, with a relationship list, a 15-slot hall of fame, a monthly chronicle, and an interactive pair graph."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [
+          "Organize chats and messages",
+          "chat organization",
+          "message bookmarks",
+          "conversation search",
+          "Track characters and world state",
+          "state tracking",
+          "stat trackers",
+          "world state tracking"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "athenawin00-boop"
+        ],
+        "relationships": []
+      }
+    },
+    {
       "id": "atlas4285-sillytavern-contextcompact",
       "name": "SillyTavern-ContextCompact",
       "kind": "extension",
@@ -27383,10 +27517,10 @@
       },
       "latestReleaseAt": "2026-01-09T09:54:24.000Z",
       "community": {
-        "stars": 173,
-        "forks": 18,
+        "stars": 174,
+        "forks": 16,
         "watchers": 3,
-        "aggregate": 194
+        "aggregate": 193
       },
       "repositorySizeKb": 271,
       "license": {
@@ -27395,7 +27529,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-16T17:17:04.587Z",
+      "refreshedAt": "2026-12-14T06:52:51.053Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -61928,7 +62062,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-16T17:16:35.501Z",
+      "refreshedAt": "2026-12-14T06:47:49.035Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -97861,7 +97995,7 @@
         "state": "gray",
         "riskLevel": null,
         "freshness": "unassessed",
-        "currentSha": "45f8db563e1c314ed2aab227613b28eb5ea1084e",
+        "currentSha": "d60addb2f0064b358bff7edf51d1c8bfc815908e",
         "report": null,
         "history": [],
         "historyUrl": null
@@ -98037,12 +98171,12 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-01T08:29:37.000Z",
-        "activeWeeks12": 8,
+        "latestSourceActivityAt": "2026-11-20T21:13:54.000Z",
+        "activeWeeks12": 6,
         "weeklyActivity": [
-          true,
-          true,
-          true,
+          false,
+          false,
+          false,
           true,
           true,
           true,
@@ -98050,7 +98184,7 @@
           true,
           false,
           false,
-          false,
+          true,
           false
         ],
         "evidenceStatus": "complete",
@@ -98058,19 +98192,19 @@
       },
       "latestReleaseAt": "2026-10-09T19:18:58.000Z",
       "community": {
-        "stars": 211,
-        "forks": 87,
-        "watchers": 3,
-        "aggregate": 301
+        "stars": 225,
+        "forks": 90,
+        "watchers": 2,
+        "aggregate": 317
       },
-      "repositorySizeKb": 222576,
+      "repositorySizeKb": 204441,
       "license": {
         "status": "proprietary",
         "label": "Proprietary",
         "tooltip": "The published root license is not OSI-approved."
       },
       "preset": null,
-      "refreshedAt": "2026-11-16T17:16:50.681Z",
+      "refreshedAt": "2026-12-14T06:49:02.295Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -135068,6 +135202,131 @@
       }
     },
     {
+      "id": "vatip13-spec-codex-scene-image",
+      "name": "Codex-Scene-Image",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "CLI UI extension for SillyTavern offering scene selection, English prompt authoring, Korean-language review with English revision, and popup image generation via Codex and Antigravity.",
+      "canonicalUrl": "https://github.com/vatip13-spec/Codex-Scene-Image",
+      "catalogedAt": "2026-12-14T06:04:47.840Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "generate-images",
+          "label": "Generate images",
+          "description": "Create AI-generated images, illustrations, portraits, or backgrounds for roleplay.",
+          "facet": "goal"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "6d6a4e8e8186115ceddeecc3f74cc477a32dee34",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "vatip13-spec"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-12T06:18:08.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 33,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-14T06:04:47.840Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/vatip13-spec/Codex-Scene-Image.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "Codex-Scene-Image"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "Codex-Scene-Image"
+        ],
+        "aliases": [],
+        "source": [
+          "vatip13-spec-codex-scene-image",
+          "github-1461034549",
+          "vatip13-spec/Codex-Scene-Image",
+          "https://github.com/vatip13-spec/Codex-Scene-Image"
+        ],
+        "summary": [
+          "CLI UI extension for SillyTavern offering scene selection, English prompt authoring, Korean-language review with English revision, and popup image generation via Codex and Antigravity."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [
+          "Generate images",
+          "image generation",
+          "AI art generation",
+          "scene illustration",
+          "picture generation"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "vatip13-spec"
+        ],
+        "relationships": []
+      }
+    },
+    {
       "id": "vatip13-spec-sillytavern-minesweeper",
       "name": "sillytavern-minesweeper",
       "kind": "extension",
@@ -145566,6 +145825,118 @@
         ],
         "maintainers": [
           "Zorgonatis"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "id": "zpdl2331-cyber-st-keyboard-guard",
+      "name": "st-keyboard-guard",
+      "kind": "extension",
+      "metadataStatus": "provisional",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "SillyTavern 모바일(안드로이드) 키보드 자동열림 방지 확장프로그램",
+      "canonicalUrl": "https://github.com/zpdl2331-cyber/st-keyboard-guard",
+      "catalogedAt": "2026-12-14T06:03:44.324Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "947c3b8d1142f67432214c1e78d7784ea957366f",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "zpdl2331-cyber"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-13T18:24:30.000Z",
+        "activeWeeks12": 0,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 5,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-14T06:03:44.324Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/zpdl2331-cyber/st-keyboard-guard.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "st-keyboard-guard"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "st-keyboard-guard"
+        ],
+        "aliases": [],
+        "source": [
+          "zpdl2331-cyber-st-keyboard-guard",
+          "github-1493473678",
+          "zpdl2331-cyber/st-keyboard-guard",
+          "https://github.com/zpdl2331-cyber/st-keyboard-guard"
+        ],
+        "summary": [
+          "SillyTavern 모바일(안드로이드) 키보드 자동열림 방지 확장프로그램"
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "zpdl2331-cyber"
         ],
         "relationships": []
       }
@@ -239978,7 +240349,7 @@
               "state": "gray",
               "riskLevel": null,
               "freshness": "unassessed",
-              "currentSha": "45f8db563e1c314ed2aab227613b28eb5ea1084e",
+              "currentSha": "d60addb2f0064b358bff7edf51d1c8bfc815908e",
               "report": null,
               "history": [],
               "historyUrl": null
@@ -240154,12 +240525,12 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-11-01T08:29:37.000Z",
-              "activeWeeks12": 8,
+              "latestSourceActivityAt": "2026-11-20T21:13:54.000Z",
+              "activeWeeks12": 6,
               "weeklyActivity": [
-                true,
-                true,
-                true,
+                false,
+                false,
+                false,
                 true,
                 true,
                 true,
@@ -240167,7 +240538,7 @@
                 true,
                 false,
                 false,
-                false,
+                true,
                 false
               ],
               "evidenceStatus": "complete",
@@ -240175,19 +240546,19 @@
             },
             "latestReleaseAt": "2026-10-09T19:18:58.000Z",
             "community": {
-              "stars": 211,
-              "forks": 87,
-              "watchers": 3,
-              "aggregate": 301
+              "stars": 225,
+              "forks": 90,
+              "watchers": 2,
+              "aggregate": 317
             },
-            "repositorySizeKb": 222576,
+            "repositorySizeKb": 204441,
             "license": {
               "status": "proprietary",
               "label": "Proprietary",
               "tooltip": "The published root license is not OSI-approved."
             },
             "preset": null,
-            "refreshedAt": "2026-11-16T17:16:50.681Z",
+            "refreshedAt": "2026-12-14T06:49:02.295Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -267895,7 +268266,7 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-16T17:16:35.501Z",
+            "refreshedAt": "2026-12-14T06:47:49.035Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -338638,7 +339009,7 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-16T17:16:35.501Z",
+            "refreshedAt": "2026-12-14T06:47:49.035Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
