@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "d21cc6f1cb3c6519b3e4129afa63e60eb5339901e2cbe8e42d96f905fa7f30ec",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1218665690:nialyn-mid-polyceph",
+      "inputDigest": "58b76e16b86cd7116c40a1a81c34237fd4ebc5805148e553055fad42e0aac238",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-17T05:57:10.681Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d11ba81a9bbe02c05a95d89572e7f16bf5f1d521",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-15T01:18:19.959Z",
+  "completedAt": null
+}
