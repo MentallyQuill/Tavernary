@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b7fc3320c654f9a7b7a8fd8836b3980e3ba44a0e3b08124672b94e15979530e3",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1305445141:datacat-run-datacat-sillytavern-browser",
+      "inputDigest": "d96d9587747aa2ebc37d18e576b0024a59297b7b5861e4907810fa97983235d7",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-17T05:55:20.180Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d11ba81a9bbe02c05a95d89572e7f16bf5f1d521",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-15T01:18:19.959Z",
+  "completedAt": null
+}
