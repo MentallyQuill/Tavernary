@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "99794a70b5a7bc720b387d654422ae109d51d943ea8f1277f985cd8c5f93ba9f",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1296529971:ambasas2-konggomul-talk",
+      "inputDigest": "7762d664826f52c0a669b1893ce6443c59f33268b05c6c3c0a1127d4b35a9b99",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-17T05:37:21.965Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d11ba81a9bbe02c05a95d89572e7f16bf5f1d521",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-15T01:18:19.959Z",
+  "completedAt": null
+}
