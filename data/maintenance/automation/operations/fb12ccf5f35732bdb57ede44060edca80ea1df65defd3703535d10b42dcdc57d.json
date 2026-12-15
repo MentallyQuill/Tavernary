@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "fb12ccf5f35732bdb57ede44060edca80ea1df65defd3703535d10b42dcdc57d",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1158218954:senriyuki-sillytavern-horae",
+      "inputDigest": "18e2d2c293670cd9db89ea299bc6f206f224a7f87a7321dd56800604dd3ac174",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-17T04:16:16.104Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d11ba81a9bbe02c05a95d89572e7f16bf5f1d521",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-15T01:18:19.959Z",
+  "completedAt": null
+}
