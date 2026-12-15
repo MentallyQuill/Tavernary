@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "18f7bed3a438f8fea15fb589afcb0da7a00cf2920e63881e3a1862193037fec5",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1268160811:enclavum-otaku",
+      "inputDigest": "1a660aa4cf3659738ed1519dda4caa03fe77767349b358beb5897c18fbf63d98",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-17T02:47:05.261Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d11ba81a9bbe02c05a95d89572e7f16bf5f1d521",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-15T01:18:19.959Z",
+  "completedAt": null
+}
