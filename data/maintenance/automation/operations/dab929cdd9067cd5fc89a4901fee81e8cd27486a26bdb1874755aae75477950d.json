@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "dab929cdd9067cd5fc89a4901fee81e8cd27486a26bdb1874755aae75477950d",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-885667005:lenanderson-sillytavern-custommodels",
+      "inputDigest": "f7c6a81efc7b44f073ba69a2a2e34cc9de9d1661f8f42993bd43449d9e0cf7a4",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-17T04:16:00.371Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d11ba81a9bbe02c05a95d89572e7f16bf5f1d521",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-15T01:18:19.959Z",
+  "completedAt": null
+}
