@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "21ed4fe49ce2ec1d6acaa2663c928ef8220bc68582287869c8e4a99510ccaa6e",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1296928830:prolix-oc-lumiverse-xtimeline",
+      "inputDigest": "e0a4a1a677ccdb388aa273b0f3d789cb082bb485a60794edc04660037a44fd04",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-17T05:52:57.091Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d11ba81a9bbe02c05a95d89572e7f16bf5f1d521",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-15T01:18:19.959Z",
+  "completedAt": null
+}
