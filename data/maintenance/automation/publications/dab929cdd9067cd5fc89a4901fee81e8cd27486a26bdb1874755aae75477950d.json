@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "dab929cdd9067cd5fc89a4901fee81e8cd27486a26bdb1874755aae75477950d",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-885667005:lenanderson-sillytavern-custommodels",
+      "inputDigest": "f7c6a81efc7b44f073ba69a2a2e34cc9de9d1661f8f42993bd43449d9e0cf7a4",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-17T04:16:00.371Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-885667005",
+    "identity": "github:885667005"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49422012398,
+    "sourceSha": "41f2de70a512c4bdf1149d9d82a1ca3078741d89"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/lenanderson-sillytavern-custommodels.json",
+      "sha256": "c0f74e03579a5fee183cde5e254635b3b3a7f6c467e5b85be9a0b326b8c2c0bb",
+      "gitBlobSha": "c7492834150c7a794a6d3242f442275afc41f96a"
+    }
+  ]
+}

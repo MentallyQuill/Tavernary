@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "cc3f91902cb0feefd6586fd439dffc0186d12ddfe5657b7c114b3e80f4c69655",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1327103953:0cyris-sillytavern-imagegen",
+      "inputDigest": "a6e6f792307697eaebc95df76fa5f2522a5c57e27b373824d1fa95ee81e042e5",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-17T05:54:12.144Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1327103953",
+    "identity": "github:1327103953"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49429575653,
+    "sourceSha": "6d3fbe004afb6d723500adf719d5dd4aa1a881ce"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/0cyris-sillytavern-imagegen.json",
+      "sha256": "2bdb141a321c5e9b91d41fbc1f1e6c484ec83ad97b67f4e3d283db5806c9ceab",
+      "gitBlobSha": "488e6b9061a374780bbcffc26e9541e54a14dd1b"
+    }
+  ]
+}

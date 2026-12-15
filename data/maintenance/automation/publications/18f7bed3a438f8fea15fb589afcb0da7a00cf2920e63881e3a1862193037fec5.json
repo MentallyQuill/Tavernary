@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "18f7bed3a438f8fea15fb589afcb0da7a00cf2920e63881e3a1862193037fec5",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1268160811:enclavum-otaku",
+      "inputDigest": "1a660aa4cf3659738ed1519dda4caa03fe77767349b358beb5897c18fbf63d98",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-17T02:47:05.261Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1268160811",
+    "identity": "github:1268160811"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49420596483,
+    "sourceSha": "bdf02b1cd1dfb29076849633180415076bd8b358"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/enclavum-otaku.json",
+      "sha256": "c02ff04c12c2b3d1fa4209f6e89b929957ef9efbdece5460bf30187860bf4f19",
+      "gitBlobSha": "9e3075bbbe58ddbedb81f4e18acde068f6822acb"
+    }
+  ]
+}

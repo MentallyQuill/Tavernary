@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b7fc3320c654f9a7b7a8fd8836b3980e3ba44a0e3b08124672b94e15979530e3",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1305445141:datacat-run-datacat-sillytavern-browser",
+      "inputDigest": "d96d9587747aa2ebc37d18e576b0024a59297b7b5861e4907810fa97983235d7",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-17T05:55:20.180Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1305445141",
+    "identity": "github:1305445141"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49430974883,
+    "sourceSha": "3476fa6811c59686c7d13bb3c910fe2b35bfdc30"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/datacat-run-datacat-sillytavern-browser.json",
+      "sha256": "86b66c49a1e70d0b210d9a33586b02562f1debac2d884354ffd9dfad297d9105",
+      "gitBlobSha": "ecc1d6af06a44685aececd74649fd1c7293de529"
+    }
+  ]
+}

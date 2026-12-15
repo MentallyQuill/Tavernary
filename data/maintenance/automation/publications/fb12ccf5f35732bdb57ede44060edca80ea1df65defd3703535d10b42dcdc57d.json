@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "fb12ccf5f35732bdb57ede44060edca80ea1df65defd3703535d10b42dcdc57d",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1158218954:senriyuki-sillytavern-horae",
+      "inputDigest": "18e2d2c293670cd9db89ea299bc6f206f224a7f87a7321dd56800604dd3ac174",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-17T04:16:16.104Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1158218954",
+    "identity": "github:1158218954"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49423568525,
+    "sourceSha": "88598429b6f66da6256bf1ba970f0df18255827e"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/senriyuki-sillytavern-horae.json",
+      "sha256": "fcb01f7734427f3b38d4c8a711dbcd8519c6e7c54860d73c2f3600ec512042cc",
+      "gitBlobSha": "8c2aaeeb70166bcf5981b55d725df2916cb6e661"
+    }
+  ]
+}

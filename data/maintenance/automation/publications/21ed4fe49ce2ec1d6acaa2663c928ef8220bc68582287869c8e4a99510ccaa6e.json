@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "21ed4fe49ce2ec1d6acaa2663c928ef8220bc68582287869c8e4a99510ccaa6e",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1296928830:prolix-oc-lumiverse-xtimeline",
+      "inputDigest": "e0a4a1a677ccdb388aa273b0f3d789cb082bb485a60794edc04660037a44fd04",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-17T05:52:57.091Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1296928830",
+    "identity": "github:1296928830"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49428256318,
+    "sourceSha": "b51f2f000f846271f35d7279620cba7aaf812546"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/prolix-oc-lumiverse-xtimeline.json",
+      "sha256": "d8b674d2e264bf95e75b1498a74ab588dde59b6ddceb5776aec5f4864290eae6",
+      "gitBlobSha": "18d23eeb42ad407fd7b7ddb53796d66aaf9ff865"
+    }
+  ]
+}

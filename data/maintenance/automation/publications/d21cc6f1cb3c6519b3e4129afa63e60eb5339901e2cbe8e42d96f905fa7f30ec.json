@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "d21cc6f1cb3c6519b3e4129afa63e60eb5339901e2cbe8e42d96f905fa7f30ec",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1218665690:nialyn-mid-polyceph",
+      "inputDigest": "58b76e16b86cd7116c40a1a81c34237fd4ebc5805148e553055fad42e0aac238",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-17T05:57:10.681Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1218665690",
+    "identity": "github:1218665690"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49432488553,
+    "sourceSha": "f4de0d96715e7bbb5b40e16fa10513aedf5cc9ed"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/nialyn-mid-polyceph.json",
+      "sha256": "fc1b1e0b27215d6d099dacbdc9155b60c0dd5bfbde81b008265bbe31caf3b0b2",
+      "gitBlobSha": "4bb15f80377e9eb1cb25c105f8f4f19af960795c"
+    }
+  ]
+}
