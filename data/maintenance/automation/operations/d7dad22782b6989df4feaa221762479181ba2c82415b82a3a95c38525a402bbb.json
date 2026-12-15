@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "d7dad22782b6989df4feaa221762479181ba2c82415b82a3a95c38525a402bbb",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1392412977:foreverharibo-boop-100log",
+      "inputDigest": "b88f9b2bf9315298127fe034d9fb92a2e37cf0da5f57f90562420bf7170bd93c",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-17T04:34:54.730Z",
+    "nextEligibleAt": "2026-12-16T01:06:31.433Z",
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "configuration",
+        "reasonCode": "budget-exhausted"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-15T01:06:31.433Z",
+  "completedAt": null
+}
