@@ -7,20 +7,25 @@
     "owner": "aelfwyne",
     "name": "Lore-Library-Lite",
     "url": "https://github.com/aelfwyne/Lore-Library-Lite",
-    "description": "A fork of the Lore Library feature from Doom's Enhancement Suite.",
+    "description": "A fork of the Lore Library feature from Doom's Enhancement Suite. Many new features added.",
     "default_branch": "main",
-    "head_sha": "b5db683887409c775ce5f06236e993d57f00b6ff",
-    "head_committed_at": "2026-10-30T02:31:49.000Z",
+    "head_sha": "95e386c2242d3f8b4ca0b62fceb4d925e49e07af",
+    "head_committed_at": "2026-12-06T19:51:55.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-07-26T21:24:49.000Z",
-    "size_kb": 456
+    "size_kb": 511
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-30T02:31:49.000Z",
+    "latest_source_activity_at": "2026-12-06T19:51:55.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-06T19:51:55.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-10-26",
         "latest_at": "2026-10-30T02:31:49.000Z",
@@ -30,32 +35,27 @@
         "week_start": "2026-09-28",
         "latest_at": "2026-09-30T02:26:54.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-10",
-        "latest_at": "2026-08-16T20:24:10.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-01T07:00:08.496Z",
+    "baseline_completed_at": "2026-12-16T18:11:45.720Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "b5db683887409c775ce5f06236e993d57f00b6ff"
+    "evidence_head_sha": "95e386c2242d3f8b4ca0b62fceb4d925e49e07af"
   },
   "community": {
-    "stars_count": 5,
+    "stars_count": 6,
     "forks_count": 0,
     "watchers_count": 0,
-    "aggregate": 5
+    "aggregate": 6
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-17T17:05:04.761Z",
+  "refreshed_at": "2026-12-16T18:14:03.107Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -63,7 +63,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-17T17:02:29.599Z",
+    "refreshed_at": "2026-12-16T18:11:45.720Z",
     "stale_since": null
   }
 }
