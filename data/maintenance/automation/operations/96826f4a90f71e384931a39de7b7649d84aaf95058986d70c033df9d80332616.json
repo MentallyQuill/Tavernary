@@ -8,20 +8,13 @@
       "inputDigest": "6e4da4d398e26b02158fef6d19da843e9fa46d95ec431e59d4be8f3484a7ee4f",
       "policyVersion": "2026-07-29"
     },
-    "stage": "admitted",
+    "stage": "deployment-confirmed",
     "createdAt": "2026-11-17T05:37:21.965Z",
-    "nextEligibleAt": "2026-12-15T04:24:00.757Z",
-    "expectedSha": null,
+    "nextEligibleAt": "2026-12-16T21:42:42.205Z",
+    "expectedSha": "a89b9a49b99bacabae748e4e54f76701d675f202",
     "workerRunId": null,
-    "retry": {
-      "failure": {
-        "kind": "transient",
-        "reasonCode": "github-inventory-unavailable"
-      },
-      "transientAttempts": 0,
-      "immediateAttempts": 0
-    }
+    "retry": null
   },
-  "updatedAt": "2026-12-15T04:18:42.261Z",
+  "updatedAt": "2026-12-16T21:27:42.205Z",
   "completedAt": null
 }
