@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "5b4f13af0bb87098d96a673bcc8d9e94b37d50e71c97424ea46570d8ffb313f0",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1412485167:athenawin00-boop-persona-manager",
+      "inputDigest": "83404fd81d21d520bb082321f0df28ab5ec0f94cc06c55e10a2d31699e28c172",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-17T06:12:51.264Z",
+    "nextEligibleAt": null,
+    "expectedSha": "1e7ab40bb4133ed2976dcea02303e1995256bd08",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-16T05:10:02.247Z",
+  "completedAt": null
+}
