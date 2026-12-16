@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "trevorbennett-see-real-token-usage",
+  "name": "see-real-token-usage",
+  "kind": "extension",
+  "summary": "A SillyTavern extension that shows the token usage each API actually reported per generated message, split into cached and non-cached input, and displays per-message cost with configurable pricing rules.",
+  "metadata_status": "curated",
+  "source_id": "github-1499580085",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": ["inspect-prompts-and-generations", "monitor-token-usage-and-cost"],
+  "cataloged_at": "2026-12-16T19:51:03.224Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
