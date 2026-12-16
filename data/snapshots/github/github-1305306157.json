@@ -9,21 +9,36 @@
     "url": "https://github.com/ganon3264/focus",
     "description": "A roleplaying frontend for use with LLMs.",
     "default_branch": "master",
-    "head_sha": "b7d34ec7ca00ba8f0a6fa602592daede241f2be2",
-    "head_committed_at": "2026-11-16T17:08:20.000Z",
+    "head_sha": "473c35d322fa670b145087f385c3225380542766",
+    "head_committed_at": "2026-12-16T12:52:56.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-07-19T00:13:30.000Z",
-    "size_kb": 7984
+    "size_kb": 10338
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-16T17:08:20.000Z",
+    "latest_source_activity_at": "2026-12-16T12:52:56.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-16T12:52:56.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-13T21:04:26.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T18:10:01.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-16",
-        "latest_at": "2026-11-16T17:08:20.000Z",
+        "latest_at": "2026-11-22T14:38:04.000Z",
         "precision": "exact"
       },
       {
@@ -60,47 +75,27 @@
         "week_start": "2026-09-28",
         "latest_at": "2026-10-01T18:41:45.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-21",
-        "latest_at": "2026-09-27T20:07:32.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-20T13:00:40.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-10T11:45:27.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-08-31T14:21:23.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-17T17:02:43.555Z",
+    "baseline_completed_at": "2026-12-16T18:12:13.336Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "b7d34ec7ca00ba8f0a6fa602592daede241f2be2"
+    "evidence_head_sha": "473c35d322fa670b145087f385c3225380542766"
   },
   "community": {
-    "stars_count": 11,
+    "stars_count": 10,
     "forks_count": 0,
     "watchers_count": 0,
-    "aggregate": 11
+    "aggregate": 10
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-17T17:05:47.989Z",
+  "refreshed_at": "2026-12-16T18:15:00.171Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -110,7 +105,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-17T17:02:43.555Z",
+    "refreshed_at": "2026-12-16T18:12:13.336Z",
     "stale_since": null
   }
 }
