@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "361ea5bb6dd0bcc63ab24105c1727fcd2c6c3c1d41dc7aa7fcc7c457c119f4c6",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1459043426:sillytavern-extension-providerexample",
+      "inputDigest": "35eb0d01b605ea35dba1c2d98f2c9a9393c2bbc0862f7ff9bf8346c582fe2d24",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-18T04:17:57.484Z",
+    "nextEligibleAt": null,
+    "expectedSha": "35e256904d8ddc50b60f5c52463bf259d8f0a41c",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-17T15:02:54.429Z",
+  "completedAt": null
+}
