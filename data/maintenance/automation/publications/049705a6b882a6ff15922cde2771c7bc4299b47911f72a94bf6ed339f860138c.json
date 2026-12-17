@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "049705a6b882a6ff15922cde2771c7bc4299b47911f72a94bf6ed339f860138c",
+    "identity": {
+      "kind": "refresh",
+      "subject": "source:github-1408443855",
+      "inputDigest": "546ded1e15bd2bfcfce03bd64ed655c3b9a1a8027371743d6ed81ea5820131d4",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-17T19:45:33.766Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1408443855",
+    "identity": "github:1408443855"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/refresh-catalog.yml",
+    "runId": 49868356548,
+    "sourceSha": "ad881b5af40ebe8e6bd83da825ad7cc7a0d87d01"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/github/github-1408443855.json",
+      "sha256": "3a1b641cd383324a395b913d20b3c3582aa4d47d2be1db9f449f77e84c3e29ad",
+      "gitBlobSha": "4a6e276dca3e15e343e79fcd256a6d9e92b51269"
+    },
+    {
+      "path": "data/snapshots/install/github-1408443855.json",
+      "sha256": "255c52a2ceac26155941dc59c7e7c7acae96b916e182a4dc84426d60e6afeaac",
+      "gitBlobSha": "0a20967608225fdc3254d007d2676010cfd306de"
+    }
+  ]
+}

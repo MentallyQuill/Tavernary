@@ -9,24 +9,30 @@
     "url": "https://github.com/st-chd/persona-cards",
     "description": null,
     "default_branch": "main",
-    "head_sha": "c24e7dff1a3ba56932bec178d9adbf1191d2ba77",
-    "head_committed_at": "2026-08-19T06:04:45.000Z",
+    "head_sha": "9db9147774d9a771de72a6494b47779040dc99bf",
+    "head_committed_at": "2026-11-23T16:36:32.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-06-24T09:55:45.000Z",
-    "size_kb": 131
+    "size_kb": 149
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-08-19T06:04:45.000Z",
-    "source_weeks": [],
+    "latest_source_activity_at": "2026-11-23T16:36:32.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-23T16:36:32.000Z",
+        "precision": "exact"
+      }
+    ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-17T20:30:12.987Z",
+    "baseline_completed_at": "2026-12-16T18:15:31.858Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "c24e7dff1a3ba56932bec178d9adbf1191d2ba77"
+    "evidence_head_sha": "9db9147774d9a771de72a6494b47779040dc99bf"
   },
   "community": {
     "stars_count": 0,
@@ -39,15 +45,15 @@
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-17T20:30:12.987Z",
+  "refreshed_at": "2026-12-16T18:18:20.603Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [{ "login": "st-chd", "type": "User", "provider": "github" }],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-17T20:30:12.987Z",
+    "refreshed_at": "2026-12-16T18:15:31.858Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
