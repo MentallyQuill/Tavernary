@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "99345bb815e90fba101be55bbb3ba160ffa8fdabd668bd26be96cb03db05792c",
+    "identity": {
+      "kind": "refresh",
+      "subject": "source:github-1260251871",
+      "inputDigest": "d7fe63f02ae7c55dec73dbfa64340c33d9e93a1bf5abd5a7aa055813d9cc6399",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-18T08:55:03.889Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "permanent",
+        "reasonCode": "validation-failed"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-17T21:18:03.111Z",
+  "completedAt": null
+}
