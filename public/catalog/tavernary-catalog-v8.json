@@ -75130,7 +75130,7 @@
         "state": "teal",
         "riskLevel": "low",
         "freshness": "stale",
-        "currentSha": "c0c9530680fc2d6d79eeed0894248714ced4acb8",
+        "currentSha": "058c67b3db15c779b27bf3757727e11eb4488e60",
         "report": {
           "reportId": "3b20a70ff103c83296ad1ae652aad239856b95e40e27093be2708ab937363308",
           "riskLevel": "low",
@@ -75398,12 +75398,12 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-16T12:23:40.000Z",
-        "activeWeeks12": 10,
+        "latestSourceActivityAt": "2026-11-27T18:29:07.000Z",
+        "activeWeeks12": 8,
         "weeklyActivity": [
-          true,
-          true,
-          true,
+          false,
+          false,
+          false,
           false,
           true,
           true,
@@ -75412,7 +75412,7 @@
           true,
           true,
           true,
-          false
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
@@ -75424,14 +75424,14 @@
         "watchers": 0,
         "aggregate": 10
       },
-      "repositorySizeKb": 7360,
+      "repositorySizeKb": 7615,
       "license": {
         "status": "osi-approved",
         "label": "MIT",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-17T17:09:05.132Z",
+      "refreshedAt": "2026-12-16T18:14:16.999Z",
       "staleSince": null,
       "install": null,
       "fork": null,
