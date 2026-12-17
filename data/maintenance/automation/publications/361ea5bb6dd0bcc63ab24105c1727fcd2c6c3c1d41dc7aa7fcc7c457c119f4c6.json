@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "361ea5bb6dd0bcc63ab24105c1727fcd2c6c3c1d41dc7aa7fcc7c457c119f4c6",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1459043426:sillytavern-extension-providerexample",
+      "inputDigest": "35eb0d01b605ea35dba1c2d98f2c9a9393c2bbc0862f7ff9bf8346c582fe2d24",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-18T04:17:57.484Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1459043426",
+    "identity": "github:1459043426"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50054888765,
+    "sourceSha": "26edcee78ae92535342dbb2eaf576a9bc58fb12d"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/sillytavern-extension-providerexample.json",
+      "sha256": "891dd92749ecb9bd5ba68e39dbd31140ba87fa29c160cc349aa85ddf2cb8534d",
+      "gitBlobSha": "c3e4849b41f1baed98bd337dff99f573f3dd27b7"
+    }
+  ]
+}
