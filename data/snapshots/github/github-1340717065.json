@@ -9,24 +9,30 @@
     "url": "https://github.com/bongbong11/MINIGAME",
     "description": null,
     "default_branch": "main",
-    "head_sha": "2c9bc1ce3fe98a5bb5ef6600bcf5ca52ba9c1d4e",
-    "head_committed_at": "2026-08-22T09:49:32.000Z",
+    "head_sha": "210b036e218aeec6c3b4ead23070f30bca239664",
+    "head_committed_at": "2026-11-27T09:48:38.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-08-20T13:13:01.000Z",
-    "size_kb": 269
+    "size_kb": 275
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-08-22T09:49:32.000Z",
-    "source_weeks": [],
+    "latest_source_activity_at": "2026-11-27T09:48:38.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-27T09:48:38.000Z",
+        "precision": "exact"
+      }
+    ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-18T07:54:02.022Z",
+    "baseline_completed_at": "2026-12-17T14:34:35.794Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "2c9bc1ce3fe98a5bb5ef6600bcf5ca52ba9c1d4e"
+    "evidence_head_sha": "210b036e218aeec6c3b4ead23070f30bca239664"
   },
   "community": {
     "stars_count": 0,
@@ -35,8 +41,9 @@
     "aggregate": 0
   },
   "license": { "status": "missing", "spdx_id": null, "source_path": null },
-  "refreshed_at": "2026-11-18T07:54:02.022Z",
+  "refreshed_at": "2026-12-17T14:37:19.580Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "bongbong11", "type": "User", "provider": "github" }
@@ -44,8 +51,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-18T07:54:02.022Z",
+    "refreshed_at": "2026-12-17T14:34:35.794Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
