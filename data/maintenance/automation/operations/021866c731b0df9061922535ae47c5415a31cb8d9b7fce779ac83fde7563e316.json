@@ -10,7 +10,7 @@
     },
     "stage": "deployment-confirmed",
     "createdAt": "2026-11-17T05:55:20.180Z",
-    "nextEligibleAt": "2026-12-17T03:10:07.543Z",
+    "nextEligibleAt": "2026-12-17T04:11:49.478Z",
     "expectedSha": "17589403ec43fe6085d310b1011f9dd3d7aef31c",
     "workerRunId": null,
     "retry": {
@@ -18,10 +18,10 @@
         "kind": "transient",
         "reasonCode": "provider-unavailable"
       },
-      "transientAttempts": 1,
+      "transientAttempts": 2,
       "immediateAttempts": 0
     }
   },
-  "updatedAt": "2026-12-17T02:55:07.543Z",
+  "updatedAt": "2026-12-17T03:44:54.187Z",
   "completedAt": null
 }
