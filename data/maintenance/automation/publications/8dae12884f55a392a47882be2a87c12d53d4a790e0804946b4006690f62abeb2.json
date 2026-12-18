@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "8dae12884f55a392a47882be2a87c12d53d4a790e0804946b4006690f62abeb2",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1284801740:foreverharibo-boop-narrative-card",
+      "inputDigest": "6a0bbaeef5c6b71f03f25ae7c2b2382f640a27296784089a8e49e73f9f8f5780",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-18T13:50:09.467Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1284801740",
+    "identity": "github:1284801740"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50289091624,
+    "sourceSha": "058cb58d90b68c9a94a695ef0aedc59d24ecd02c"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/foreverharibo-boop-narrative-card.json",
+      "sha256": "c08c75f48a811077a33f56f0afb1c98d48590865e3bd2ac63d5c91f8db6bf46e",
+      "gitBlobSha": "a0ab744bf6aa91f377b76504b525ed03a778803b"
+    }
+  ]
+}
