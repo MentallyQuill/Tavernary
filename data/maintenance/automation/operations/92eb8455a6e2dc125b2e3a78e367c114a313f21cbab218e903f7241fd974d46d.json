@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "92eb8455a6e2dc125b2e3a78e367c114a313f21cbab218e903f7241fd974d46d",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1064216308:aikohanasaki-sillytavern-ccpromptmanager",
+      "inputDigest": "67dff5917f3e1835015574683203d9dfd2d001e23af37ce5e48df83724a134be",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-12T00:44:41.407Z",
+    "nextEligibleAt": null,
+    "expectedSha": "ee83ccc948761ce93e4086e7514e91f7e370c7d7",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-18T05:43:38.924Z",
+  "completedAt": null
+}
