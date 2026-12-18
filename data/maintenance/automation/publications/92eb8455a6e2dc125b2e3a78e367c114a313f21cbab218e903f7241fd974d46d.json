@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "92eb8455a6e2dc125b2e3a78e367c114a313f21cbab218e903f7241fd974d46d",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1064216308:aikohanasaki-sillytavern-ccpromptmanager",
+      "inputDigest": "67dff5917f3e1835015574683203d9dfd2d001e23af37ce5e48df83724a134be",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-12T00:44:41.407Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1064216308",
+    "identity": "github:1064216308"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49028750232,
+    "sourceSha": "c26f854273d0d14c2dc95219069242887853def8"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/aikohanasaki-sillytavern-ccpromptmanager.json",
+      "sha256": "a4e91a9308e5c38b1b5b5078d5f2958e116ad09d2c35fbb164b426788e291648",
+      "gitBlobSha": "bce876a8acd69cd39e6457ab2c4d59bb0eb3f6ac"
+    }
+  ]
+}
