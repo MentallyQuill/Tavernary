@@ -9,18 +9,28 @@
     "url": "https://github.com/AMousePad/LumiBooks",
     "description": "A Simple Memory Extension",
     "default_branch": "main",
-    "head_sha": "9b621dd43f5b4f4d9888d952e2b174bb575ece29",
-    "head_committed_at": "2026-11-12T01:24:16.000Z",
+    "head_sha": "b1c7e05a1f1a7b6e5174a63b17bf8b389c66c79f",
+    "head_committed_at": "2026-12-16T01:18:21.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-05-25T07:13:23.000Z",
-    "size_kb": 7011
+    "size_kb": 7892
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-12T01:24:16.000Z",
+    "latest_source_activity_at": "2026-12-16T01:18:21.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-16T01:18:21.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-22T18:16:37.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-09",
         "latest_at": "2026-11-12T01:24:16.000Z",
@@ -55,32 +65,27 @@
         "week_start": "2026-09-28",
         "latest_at": "2026-10-01T07:44:10.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-17T03:44:33.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-11-12T01:24:28.000Z",
+    "latest_release_at": "2026-12-16T01:18:31.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-18T16:38:13.459Z",
+    "baseline_completed_at": "2026-12-18T14:07:01.518Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "9b621dd43f5b4f4d9888d952e2b174bb575ece29"
+    "evidence_head_sha": "b1c7e05a1f1a7b6e5174a63b17bf8b389c66c79f"
   },
   "community": {
-    "stars_count": 13,
+    "stars_count": 16,
     "forks_count": 3,
     "watchers_count": 0,
-    "aggregate": 16
+    "aggregate": 19
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-18T16:41:30.955Z",
+  "refreshed_at": "2026-12-18T14:09:48.774Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -90,7 +95,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-18T16:38:13.459Z",
+    "refreshed_at": "2026-12-18T14:07:01.518Z",
     "stale_since": null
   }
 }
