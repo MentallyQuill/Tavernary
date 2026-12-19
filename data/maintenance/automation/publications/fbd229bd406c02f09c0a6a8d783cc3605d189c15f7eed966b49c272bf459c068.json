@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "fbd229bd406c02f09c0a6a8d783cc3605d189c15f7eed966b49c272bf459c068",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1301622469:foreverharibo-boop-kink",
+      "inputDigest": "53afb950f8cf6ea7b44e186f7a3d8a5934b9f720f911c9ee84f5b39e407de782",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-19T06:21:12.395Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1301622469",
+    "identity": "github:1301622469"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50295835047,
+    "sourceSha": "69cd7f3457f2e07677de7a317939686af43df1fa"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/foreverharibo-boop-kink.json",
+      "sha256": "72b7ddecd38682e80a381c1d8b6fd76335c640407f5aaffc252b48f8f85e9e9f",
+      "gitBlobSha": "8e111bf7ac59c54212073bf1a8f99ddeec828b75"
+    }
+  ]
+}
