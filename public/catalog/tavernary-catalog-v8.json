@@ -10661,7 +10661,7 @@
       "name": "SillyTavern OutfitSwitch",
       "kind": "extension",
       "metadataStatus": "curated",
-      "sourceStatus": "healthy",
+      "sourceStatus": "stale",
       "primaryFunction": "character-worldbuilding",
       "summary": "OutfitSwitch swaps a SillyTavern character's costume the moment keywords trigger during streamed responses. Manual overrides stay one click away, keeping wardrobe changes simple and focused.",
       "canonicalUrl": "https://github.com/Archkr/SillyTavern-OutfitSwitch",
@@ -10697,8 +10697,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "2052f747e7c59b4421d0a1e634e17bc1e4b2bac3",
+        "freshness": "unavailable",
+        "currentSha": null,
         "report": {
           "reportId": "2709ce0a6fb6fbe541907e2f677ce401e84ff22cd8299ab99f9db07538f66dfc",
           "riskLevel": "low",
@@ -10819,14 +10819,8 @@
       },
       "preset": null,
       "refreshedAt": "2026-11-19T16:48:22.868Z",
-      "staleSince": null,
-      "install": {
-        "kind": "sillytavern-extension-git",
-        "repositoryUrl": "https://github.com/Archkr/SillyTavern-OutfitSwitch.git",
-        "branch": null,
-        "manifestPath": "manifest.json",
-        "folderName": "SillyTavern-OutfitSwitch"
-      },
+      "staleSince": "2026-12-19T13:30:02.371Z",
+      "install": null,
       "fork": null,
       "search": {
         "title": [
@@ -44387,7 +44381,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-19T06:33:52.310Z",
+      "refreshedAt": "2026-12-19T13:32:08.364Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -116624,9 +116618,9 @@
       "latestReleaseAt": null,
       "community": {
         "stars": 35,
-        "forks": 7,
+        "forks": 8,
         "watchers": 2,
-        "aggregate": 44
+        "aggregate": 45
       },
       "repositorySizeKb": 2144,
       "license": {
@@ -116635,7 +116629,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-19T16:49:23.604Z",
+      "refreshedAt": "2026-12-19T13:31:39.714Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
