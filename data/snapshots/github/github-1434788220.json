@@ -7,23 +7,38 @@
     "owner": "brabro1",
     "name": "SillyTavern-PocketTavern",
     "url": "https://github.com/brabro1/SillyTavern-PocketTavern",
-    "description": "Pocket Tavern: SillyTavern, made for your phone. A phone-first app layout for SillyTavern on Android and Termux. (Alpha)",
+    "description": "Alpha: SillyTavern as one calm, fast app on your phone and computer. Bottom tabs on phones, a side rail on desktop, every setting explained. Your chats and characters stay untouched.",
     "default_branch": "main",
-    "head_sha": "04403def6f909f24f799682ed014b085ccc3f0d5",
-    "head_committed_at": "2026-11-22T15:18:54.000Z",
+    "head_sha": "abf31766fba0766a928334caccfeded98e1e3543",
+    "head_committed_at": "2026-12-18T12:42:35.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-10-26T18:37:20.000Z",
-    "size_kb": 46498
+    "size_kb": 93640
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-22T15:18:54.000Z",
+    "latest_source_activity_at": "2026-12-18T12:42:35.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-18T12:42:35.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-04T03:21:55.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T19:30:24.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-16",
-        "latest_at": "2026-11-22T15:18:54.000Z",
+        "latest_at": "2026-11-22T19:48:27.000Z",
         "precision": "exact"
       },
       {
@@ -43,32 +58,32 @@
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": null,
+    "latest_release_at": "2026-12-18T12:55:15.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-23T02:20:20.745Z",
+    "baseline_completed_at": "2026-12-19T13:29:57.976Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "04403def6f909f24f799682ed014b085ccc3f0d5"
+    "evidence_head_sha": "abf31766fba0766a928334caccfeded98e1e3543"
   },
   "community": {
-    "stars_count": 15,
-    "forks_count": 4,
-    "watchers_count": 0,
-    "aggregate": 19
+    "stars_count": 28,
+    "forks_count": 5,
+    "watchers_count": 1,
+    "aggregate": 34
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-23T02:20:20.745Z",
+  "refreshed_at": "2026-12-19T13:32:15.678Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [{ "login": "brabro1", "type": "User", "provider": "github" }],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-23T02:20:20.745Z",
+    "refreshed_at": "2026-12-19T13:29:57.976Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
