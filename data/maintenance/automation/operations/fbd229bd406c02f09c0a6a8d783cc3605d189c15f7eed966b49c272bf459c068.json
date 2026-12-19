@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "fbd229bd406c02f09c0a6a8d783cc3605d189c15f7eed966b49c272bf459c068",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1301622469:foreverharibo-boop-kink",
+      "inputDigest": "53afb950f8cf6ea7b44e186f7a3d8a5934b9f720f911c9ee84f5b39e407de782",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-19T06:21:12.395Z",
+    "nextEligibleAt": null,
+    "expectedSha": "172614a0487ea1639d02cfa52ca816a0cc19fab8",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-19T07:30:18.551Z",
+  "completedAt": null
+}
