@@ -10,11 +10,18 @@
     },
     "stage": "admitted",
     "createdAt": "2026-11-19T06:21:47.388Z",
-    "nextEligibleAt": "2026-12-19T13:20:07.734Z",
+    "nextEligibleAt": null,
     "expectedSha": null,
     "workerRunId": null,
-    "retry": null
+    "retry": {
+      "failure": {
+        "kind": "permanent",
+        "reasonCode": "validation-failed"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
   },
-  "updatedAt": "2026-12-19T13:05:07.734Z",
+  "updatedAt": "2026-12-19T14:13:34.146Z",
   "completedAt": null
 }
