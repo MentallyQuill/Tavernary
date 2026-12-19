@@ -9,18 +9,23 @@
     "url": "https://github.com/luisbrandao/SillyTavern-Director",
     "description": "Director for silly tavern.",
     "default_branch": "master",
-    "head_sha": "deb98ca60cc57f7195e2a4e739f378aaae29caa3",
-    "head_committed_at": "2026-10-31T19:25:32.000Z",
+    "head_sha": "8389ec013c317e5d2ad7e037d8c459b93ce54501",
+    "head_committed_at": "2026-12-18T19:54:46.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-06-09T03:42:41.000Z",
-    "size_kb": 234
+    "size_kb": 257
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-31T19:25:32.000Z",
+    "latest_source_activity_at": "2026-12-18T19:54:46.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-18T19:54:46.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-10-26",
         "latest_at": "2026-10-31T19:25:32.000Z",
@@ -30,19 +35,20 @@
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-19T17:39:14.352Z",
+    "baseline_completed_at": "2026-12-19T13:29:54.084Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "deb98ca60cc57f7195e2a4e739f378aaae29caa3"
+    "evidence_head_sha": "8389ec013c317e5d2ad7e037d8c459b93ce54501"
   },
   "community": {
-    "stars_count": 9,
+    "stars_count": 10,
     "forks_count": 2,
     "watchers_count": 0,
-    "aggregate": 11
+    "aggregate": 12
   },
   "license": { "status": "missing", "spdx_id": null, "source_path": null },
-  "refreshed_at": "2026-11-19T17:39:14.352Z",
+  "refreshed_at": "2026-12-19T13:32:09.995Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "luisbrandao", "type": "User", "provider": "github" }
@@ -50,8 +56,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-19T17:39:14.352Z",
+    "refreshed_at": "2026-12-19T13:29:54.084Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
