@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "2c73b4b863984f982acd038db64d87a92d13905a5295dd9ef37c2976db945337",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1263145747:starlitcode-lumiverse-auto-retry",
+      "inputDigest": "8d8553463bbc28f11b147c8beec27f59737fb280f9d336135df091e60b0dcfb1",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-25T18:08:57.784Z",
+    "nextEligibleAt": null,
+    "expectedSha": "b970d9fddd8ad44c08a0492bd824f3b01c7715b8",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-20T21:25:53.345Z",
+  "completedAt": null
+}
