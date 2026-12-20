@@ -97161,8 +97161,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "fd24164ed04d1eb54f940d217068af4a51618d3c",
+        "freshness": "stale",
+        "currentSha": "c9d737d3277f19844c37ef0e74ab8584ee977a84",
         "report": {
           "reportId": "89a5cbef39f646dbcc36f4b8086cfc1afe3cb576de5445b5aaa2ecbf16e8b84e",
           "riskLevel": "low",
@@ -97532,21 +97532,21 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-01T08:01:30.000Z",
+        "latestSourceActivityAt": "2026-12-15T11:50:30.000Z",
         "activeWeeks12": 4,
         "weeklyActivity": [
           false,
-          true,
-          false,
-          true,
-          true,
           false,
           false,
           true,
+          true,
+          false,
+          false,
+          true,
           false,
           false,
           false,
-          false
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
@@ -97554,18 +97554,18 @@
       "latestReleaseAt": null,
       "community": {
         "stars": 11,
-        "forks": 5,
+        "forks": 6,
         "watchers": 1,
-        "aggregate": 17
+        "aggregate": 18
       },
-      "repositorySizeKb": 3210,
+      "repositorySizeKb": 39462,
       "license": {
         "status": "proprietary",
         "label": "Proprietary",
         "tooltip": "The published root license is not OSI-approved."
       },
       "preset": null,
-      "refreshedAt": "2026-11-24T19:05:53.339Z",
+      "refreshedAt": "2026-12-20T06:14:54.152Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -230466,8 +230466,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "fd24164ed04d1eb54f940d217068af4a51618d3c",
+              "freshness": "stale",
+              "currentSha": "c9d737d3277f19844c37ef0e74ab8584ee977a84",
               "report": {
                 "reportId": "89a5cbef39f646dbcc36f4b8086cfc1afe3cb576de5445b5aaa2ecbf16e8b84e",
                 "riskLevel": "low",
@@ -230837,21 +230837,21 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-11-01T08:01:30.000Z",
+              "latestSourceActivityAt": "2026-12-15T11:50:30.000Z",
               "activeWeeks12": 4,
               "weeklyActivity": [
                 false,
-                true,
-                false,
-                true,
-                true,
                 false,
                 false,
                 true,
+                true,
+                false,
+                false,
+                true,
                 false,
                 false,
                 false,
-                false
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
@@ -230859,18 +230859,18 @@
             "latestReleaseAt": null,
             "community": {
               "stars": 11,
-              "forks": 5,
+              "forks": 6,
               "watchers": 1,
-              "aggregate": 17
+              "aggregate": 18
             },
-            "repositorySizeKb": 3210,
+            "repositorySizeKb": 39462,
             "license": {
               "status": "proprietary",
               "label": "Proprietary",
               "tooltip": "The published root license is not OSI-approved."
             },
             "preset": null,
-            "refreshedAt": "2026-11-24T19:05:53.339Z",
+            "refreshedAt": "2026-12-20T06:14:54.152Z",
             "staleSince": null,
             "install": null,
             "fork": null,
