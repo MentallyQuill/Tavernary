@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "2c73b4b863984f982acd038db64d87a92d13905a5295dd9ef37c2976db945337",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1263145747:starlitcode-lumiverse-auto-retry",
+      "inputDigest": "8d8553463bbc28f11b147c8beec27f59737fb280f9d336135df091e60b0dcfb1",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-25T18:08:57.784Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1263145747",
+    "identity": "github:1263145747"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50624283800,
+    "sourceSha": "3138f02c62bcd9ae90a5ec35ce2b4adafa949856"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/starlitcode-lumiverse-auto-retry.json",
+      "sha256": "c37a0bc7f6e37c3cd4363fca86dcc3de61e409a2aae4de017ec038dd9d9bd409",
+      "gitBlobSha": "0a1c2ce598a6018b0cfb0daeee15063af8f7022d"
+    }
+  ]
+}

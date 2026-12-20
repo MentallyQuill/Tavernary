@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "88fc21cf0e96b308a1cb9903b47b9594dd7e4962d816cece48dda11f5858d3e8",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1205995441:amousepad-hone",
+      "inputDigest": "ed6784c7331c4d73aeb444a4d5142d297113654b7efe63b8b6ff41fb9397f30a",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T01:29:32.776Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1205995441",
+    "identity": "github:1205995441"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50625271560,
+    "sourceSha": "0df63a1ca84490b680ebb40f86e19607b8c0e7b0"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/amousepad-hone.json",
+      "sha256": "bea92bef82b0b85d88eef0079ba1e3321eca9287fb38405ea10e0657392c4a01",
+      "gitBlobSha": "4785091e1daed51ffe97ceda4e684b94438f3bf2"
+    }
+  ]
+}

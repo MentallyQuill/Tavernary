@@ -40411,8 +40411,11 @@
         "runId": 49238034800,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 1,
+        "tokens": 7761
+      }
     },
     {
       "id": "5d779d8c14e1ff1835ef8644603d87d488295756056258f3672ebd37a4e14f04",
@@ -40430,8 +40433,11 @@
         "runId": 49238034800,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 0,
+        "tokens": 0
+      }
     },
     {
       "id": "9ad3c44e8fd347f9f9cfa1905ceeba2fc3e3f50d0f2a330c6bc95aa973ade131",
@@ -43149,8 +43155,11 @@
         "runId": 50624283800,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 1,
+        "tokens": 10274
+      }
     },
     {
       "id": "8aa469b9e89be44c0b85c9857b1a8b78414700a39f9419b03a017e9a9b037401",
@@ -43168,8 +43177,11 @@
         "runId": 50624283800,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 0,
+        "tokens": 0
+      }
     },
     {
       "id": "42ee548dba66f1d93ec9d9bd84dd795898d6116fde12a5f7fb9b249881a17957",
@@ -43187,8 +43199,11 @@
         "runId": 50625271560,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 1,
+        "tokens": 7917
+      }
     },
     {
       "id": "4bd217db208003bcfe4e575586f294820f9ae6d45774bbda4cc0313f7a6992ec",
@@ -43206,8 +43221,11 @@
         "runId": 50625271560,
         "workflow": ".github/workflows/review-catalog-policy.yml"
       },
-      "settled": false,
-      "usage": null
+      "settled": true,
+      "usage": {
+        "requests": 0,
+        "tokens": 0
+      }
     }
   ]
 }

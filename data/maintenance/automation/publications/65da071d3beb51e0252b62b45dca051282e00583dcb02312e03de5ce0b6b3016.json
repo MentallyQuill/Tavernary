@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "65da071d3beb51e0252b62b45dca051282e00583dcb02312e03de5ce0b6b3016",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1470450882:athenawin00-boop-tamagotchi",
+      "inputDigest": "2b6900d4b2b1b209acc07bdedcf34967f9b30a6aa737dd877d4a3f750201e1e6",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-14T03:51:44.827Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1470450882",
+    "identity": "github:1470450882"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49238034800,
+    "sourceSha": "8c0974d0f94e934ea65f1272c59ab3261f1538fc"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/athenawin00-boop-tamagotchi.json",
+      "sha256": "25604858bc3c72d01fe75909f54d0fd0e12d5eaf440a3a69b5ff6df70482f579",
+      "gitBlobSha": "aab2f752787ea5c54cafcd606fbcf754a6351168"
+    }
+  ]
+}
