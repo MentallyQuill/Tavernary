@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "532c124d55bf03bb03fda6c67c43bba14df2390acc9f5d3b0ed4fffafa3a0b65",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1373069141:foreverharibo-boop-veereubaa",
+      "inputDigest": "5d719bcbf01511d3b37d5a051283f61e08b0c19664cb4bb501557312ea4579c8",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-19T06:22:04.090Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1373069141",
+    "identity": "github:1373069141"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50482226281,
+    "sourceSha": "095babeacdc8ba49616d66df5bff625231c44f67"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/foreverharibo-boop-veereubaa.json",
+      "sha256": "c405c8f354799acb274337edaac00bbb5bc55bb6bb335037badd75f6b1bd91f7",
+      "gitBlobSha": "85db997f6e747a47a793e76520df3bd8d04145e5"
+    }
+  ]
+}
