@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "e9b92ea10e7546968c42a857f200bb4e050acccde83bf8777681f03f1c0197fb",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1463701493:ambasas2-sillytavern-lorebookordering",
+      "inputDigest": "440b47e1502267779f8a2ddf608510302a2ef1ea96df2ce52037a3139c99d307",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-14T03:53:13.242Z",
+    "nextEligibleAt": null,
+    "expectedSha": "053fe6492af70ee5bc517ee2f8bab45d64bd9acb",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-20T21:41:13.847Z",
+  "completedAt": null
+}
