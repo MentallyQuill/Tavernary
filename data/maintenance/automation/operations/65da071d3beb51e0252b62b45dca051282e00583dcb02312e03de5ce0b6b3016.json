@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "65da071d3beb51e0252b62b45dca051282e00583dcb02312e03de5ce0b6b3016",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1470450882:athenawin00-boop-tamagotchi",
+      "inputDigest": "2b6900d4b2b1b209acc07bdedcf34967f9b30a6aa737dd877d4a3f750201e1e6",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-14T03:51:44.827Z",
+    "nextEligibleAt": null,
+    "expectedSha": "b970d9fddd8ad44c08a0492bd824f3b01c7715b8",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-20T21:25:53.345Z",
+  "completedAt": null
+}
