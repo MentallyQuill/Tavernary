@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "8ca9026beee931b9d5932b988eda9a6c0bde4a8e5b7c163711b02c139035eecc",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1489335696:foreverharibo-boop-random-play",
+      "inputDigest": "4460c008448a36b79cf204d555c30ce9ec8b387dad94cb48fa4838593dad41f4",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-14T03:52:55.785Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1489335696",
+    "identity": "github:1489335696"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49236506425,
+    "sourceSha": "cce3cfbe4fe54ef35b934d1cc61fcc4c2ac4b93b"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/foreverharibo-boop-random-play.json",
+      "sha256": "4350a45edbd20f2c24e179890853c1510f6228ecefd85dd55d1c8a45a08d74ac",
+      "gitBlobSha": "014ab15ed2b82d12939c90e03f5b089a88ecf8db"
+    }
+  ]
+}

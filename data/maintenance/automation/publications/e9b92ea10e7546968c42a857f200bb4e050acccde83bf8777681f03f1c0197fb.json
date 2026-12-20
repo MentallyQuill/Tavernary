@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "e9b92ea10e7546968c42a857f200bb4e050acccde83bf8777681f03f1c0197fb",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1463701493:ambasas2-sillytavern-lorebookordering",
+      "inputDigest": "440b47e1502267779f8a2ddf608510302a2ef1ea96df2ce52037a3139c99d307",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-14T03:53:13.242Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1463701493",
+    "identity": "github:1463701493"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49233398353,
+    "sourceSha": "34417eb87164ecd68252ef89fe92d80f0b2841d3"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/ambasas2-sillytavern-lorebookordering.json",
+      "sha256": "e8393d43dc254ab7738dbb331dfdf24f3fdd9c2f36fab1bb7d91170fa190900f",
+      "gitBlobSha": "a8e052281494b1f1ede73809108f1f55bf33e808"
+    }
+  ]
+}
