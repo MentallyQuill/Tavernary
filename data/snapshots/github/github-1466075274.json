@@ -9,21 +9,36 @@
     "url": "https://github.com/starlitcode/Lumiverse-Auto-Foley",
     "description": "Lumiverse extension that gives your TTS voice acting and sound effects. A second model marks how each line is said and adds the sounds of what happens, then each character, persona and NPC speaks in their own voice. Every prompt, note and question can be read and changed in its settings.",
     "default_branch": "stable",
-    "head_sha": "78ff11aadce9bbe2848c89ed0f1fb661c3bd692a",
-    "head_committed_at": "2026-11-25T13:54:00.000Z",
+    "head_sha": "d375b3568e93066ec1fd8c13dabc34f472132d1d",
+    "head_committed_at": "2026-12-20T09:41:32.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-11-21T01:41:56.000Z",
-    "size_kb": 5701
+    "size_kb": 26849
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-25T13:54:00.000Z",
+    "latest_source_activity_at": "2026-12-20T09:41:32.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-20T09:41:32.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-13T12:24:01.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-05T21:54:22.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-23",
-        "latest_at": "2026-11-25T13:54:00.000Z",
+        "latest_at": "2026-11-29T23:08:22.000Z",
         "precision": "exact"
       },
       {
@@ -35,23 +50,24 @@
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-25T14:18:16.113Z",
+    "baseline_completed_at": "2026-12-20T13:38:44.103Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "78ff11aadce9bbe2848c89ed0f1fb661c3bd692a"
+    "evidence_head_sha": "d375b3568e93066ec1fd8c13dabc34f472132d1d"
   },
   "community": {
     "stars_count": 0,
-    "forks_count": 0,
+    "forks_count": 1,
     "watchers_count": 0,
-    "aggregate": 0
+    "aggregate": 1
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-25T14:18:16.113Z",
+  "refreshed_at": "2026-12-20T13:41:09.095Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "claude", "type": "User", "provider": "github" },
@@ -60,8 +76,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-25T14:18:16.113Z",
+    "refreshed_at": "2026-12-20T13:38:44.103Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }

@@ -9,21 +9,36 @@
     "url": "https://github.com/Sagesheep/NarrativeEngine-P",
     "description": "Self-hosted AI Dungeon Master - run extended TTRPG campaigns with smart memory, living NPCs, and any OpenAI-compatible LLM",
     "default_branch": "main",
-    "head_sha": "df7aa48775f6f50db86dd87261fe5be092c2677a",
-    "head_committed_at": "2026-11-24T13:03:29.000Z",
+    "head_sha": "842665b9a3569a91cd94497ea0a535360fe25fad",
+    "head_committed_at": "2026-12-19T12:05:49.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-04-19T11:01:33.000Z",
-    "size_kb": 78481
+    "size_kb": 80344
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-24T13:03:29.000Z",
+    "latest_source_activity_at": "2026-12-19T12:05:49.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-19T12:05:49.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-13T13:56:34.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-04T15:05:00.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-23",
-        "latest_at": "2026-11-24T13:03:29.000Z",
+        "latest_at": "2026-11-29T15:02:51.000Z",
         "precision": "exact"
       },
       {
@@ -65,42 +80,27 @@
         "week_start": "2026-09-28",
         "latest_at": "2026-10-04T23:18:11.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-21",
-        "latest_at": "2026-09-23T20:48:49.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-20T21:35:32.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-12T02:32:43.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-11-22T11:01:53.000Z",
+    "latest_release_at": "2026-12-12T03:13:30.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-24T19:03:28.085Z",
+    "baseline_completed_at": "2026-12-20T13:38:27.991Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "df7aa48775f6f50db86dd87261fe5be092c2677a"
+    "evidence_head_sha": "842665b9a3569a91cd94497ea0a535360fe25fad"
   },
   "community": {
-    "stars_count": 135,
-    "forks_count": 39,
-    "watchers_count": 5,
-    "aggregate": 179
+    "stars_count": 140,
+    "forks_count": 41,
+    "watchers_count": 6,
+    "aggregate": 187
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-24T19:06:07.825Z",
+  "refreshed_at": "2026-12-20T13:40:51.404Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -115,7 +115,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-24T19:03:28.085Z",
+    "refreshed_at": "2026-12-20T13:38:27.991Z",
     "stale_since": null
   }
 }

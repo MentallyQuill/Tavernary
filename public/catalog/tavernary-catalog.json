@@ -33891,7 +33891,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-25T07:44:31.153Z",
+      "refreshedAt": "2026-12-20T13:40:22.448Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -67631,14 +67631,14 @@
         "watchers": 0,
         "aggregate": 13
       },
-      "repositorySizeKb": 1287,
+      "repositorySizeKb": 1418,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-24T19:09:01.316Z",
+      "refreshedAt": "2026-12-20T13:40:59.221Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -106406,7 +106406,7 @@
         "state": "teal",
         "riskLevel": "low",
         "freshness": "stale",
-        "currentSha": "df7aa48775f6f50db86dd87261fe5be092c2677a",
+        "currentSha": "842665b9a3569a91cd94497ea0a535360fe25fad",
         "report": {
           "reportId": "3f82c563a8545fe1b9054da51ef5a159943276c40562254f62dd9ae12b5fc7f0",
           "riskLevel": "low",
@@ -106595,12 +106595,12 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-24T13:03:29.000Z",
-        "activeWeeks12": 12,
+        "latestSourceActivityAt": "2026-12-19T12:05:49.000Z",
+        "activeWeeks12": 9,
         "weeklyActivity": [
-          true,
-          true,
-          true,
+          false,
+          false,
+          false,
           true,
           true,
           true,
@@ -106614,21 +106614,21 @@
         "evidenceStatus": "complete",
         "dormant": false
       },
-      "latestReleaseAt": "2026-11-22T11:01:53.000Z",
+      "latestReleaseAt": "2026-12-12T03:13:30.000Z",
       "community": {
-        "stars": 135,
-        "forks": 39,
-        "watchers": 5,
-        "aggregate": 179
+        "stars": 140,
+        "forks": 41,
+        "watchers": 6,
+        "aggregate": 187
       },
-      "repositorySizeKb": 78481,
+      "repositorySizeKb": 80344,
       "license": {
         "status": "osi-approved",
         "label": "MIT",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-24T19:06:07.825Z",
+      "refreshedAt": "2026-12-20T13:40:51.404Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -124735,7 +124735,7 @@
         "state": "gray",
         "riskLevel": null,
         "freshness": "unassessed",
-        "currentSha": "78ff11aadce9bbe2848c89ed0f1fb661c3bd692a",
+        "currentSha": "d375b3568e93066ec1fd8c13dabc34f472132d1d",
         "report": null,
         "history": [],
         "historyUrl": null
@@ -124756,7 +124756,7 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-25T13:54:00.000Z",
+        "latestSourceActivityAt": "2026-12-20T09:41:32.000Z",
         "activeWeeks12": 2,
         "weeklyActivity": [
           false,
@@ -124778,18 +124778,18 @@
       "latestReleaseAt": null,
       "community": {
         "stars": 0,
-        "forks": 0,
+        "forks": 1,
         "watchers": 0,
-        "aggregate": 0
+        "aggregate": 1
       },
-      "repositorySizeKb": 5701,
+      "repositorySizeKb": 26849,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-25T14:18:16.113Z",
+      "refreshedAt": "2026-12-20T13:41:09.095Z",
       "staleSince": null,
       "install": null,
       "fork": null,
