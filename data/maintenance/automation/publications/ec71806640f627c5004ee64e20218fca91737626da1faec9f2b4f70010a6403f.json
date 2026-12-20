@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "ec71806640f627c5004ee64e20218fca91737626da1faec9f2b4f70010a6403f",
+    "identity": {
+      "kind": "refresh",
+      "subject": "source:catalog-maintenance",
+      "inputDigest": "5f7c9a17c5dfb039d82117ca244bf8c643b49fa69cec9aa6ae8275242f0b88b6",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-25T18:05:41.438Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "catalog-maintenance",
+    "identity": "github-reactions:MentallyQuill/Tavernary"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/refresh-catalog.yml",
+    "runId": 50632166964,
+    "sourceSha": "82e95965d203fe888c22ecc56659cb06c5c827d4"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/github-refresh.json",
+      "sha256": "348d1f81e715d77d41980554b5dd101ea6e7819faeb6e957460532db955202a3",
+      "gitBlobSha": "e942ffa1612a35f115a16af7eb49d86fa1ef9395"
+    },
+    {
+      "path": "data/snapshots/github/kits/111-932.json",
+      "sha256": "607dbda94417c89c4e483ffd93f8d9f3c4855c1c3616b9b16777b0977f8e084a",
+      "gitBlobSha": "08c7dc738adcbdc217a9b8c0a583856123c83de6"
+    },
+    {
+      "path": "data/snapshots/github/kits/232-153.json",
+      "sha256": "d4449822b671b0efdcef1600af2d4ec6a48291cd912899867f80dfdbd25da5c1",
+      "gitBlobSha": "e4a054f2c4a1aa9c1728678092ea8db271af60b7"
+    },
+    {
+      "path": "data/snapshots/github/kits/aiko-s-loadout-30.json",
+      "sha256": "8f3815b0daa3bc0600a93e0ed8abe198df462986de9ed45a213b934e945505e1",
+      "gitBlobSha": "b0c62bb4d8ab610f422cde4af76d4f447305e5ac"
+    },
+    {
+      "path": "data/snapshots/github/kits/anotha-one-717.json",
+      "sha256": "36219937278ee0f6011bc6682ac050fce02786b28c7d6679f07cef6f37cce77b",
+      "gitBlobSha": "0c68993572e90428111b62a8e77bffcbf9728ae3"
+    },
+    {
+      "path": "data/snapshots/github/kits/burpp-570.json",
+      "sha256": "aff2a9a46cd0f1e2b5b671faad5544571a3d9747494ee6bc0e07dde761154d36",
+      "gitBlobSha": "0d67ab7b498b19dd87c1e93b6e3730ae90c99fcb"
+    },
+    {
+      "path": "data/snapshots/github/kits/chay-1066.json",
+      "sha256": "f0296e59805551ecf9199f8b4dadd93fe8b06732042b1c7df162f7be95acfe7d",
+      "gitBlobSha": "34e542435df350f4ca4da49961a7b348b1814e96"
+    },
+    {
+      "path": "data/snapshots/github/kits/csdad-1238.json",
+      "sha256": "bd30b3705d082419186369eecfc634c438aab96a869157a0ab6abc99037c922b",
+      "gitBlobSha": "3975995d1b1f904b6f3499ea01988c433e8366f7"
+    },
+    {
+      "path": "data/snapshots/github/kits/dragonx-654.json",
+      "sha256": "17457b699df5c749d793ed9efe21ed2a0aa16de3eb5a80218b74e7a588244f8c",
+      "gitBlobSha": "f3b73e833760104777cf992d809087b1b9203a86"
+    },
+    {
+      "path": "data/snapshots/github/kits/hart-kits-1-744.json",
+      "sha256": "79ed91a4c2230a683c213c158f05d52a719a4791cfa5dace440249c1b36bc350",
+      "gitBlobSha": "3cdf6f122099374ec2be15f7d52ec36496800bb0"
+    },
+    {
+      "path": "data/snapshots/github/kits/hart-s-extension-list-1019.json",
+      "sha256": "497612584613f2e8b0973a3b359c1ef1a6aac59e0d7b1fbef4839d739110146f",
+      "gitBlobSha": "ae99426b75bfaaba6a78c198d61acf2dd729d991"
+    },
+    {
+      "path": "data/snapshots/github/kits/hart-s-extension-list-775.json",
+      "sha256": "9e51ad2f55d8761aca8876bc732096c213121a1197be1de82d98a31dac55fdc7",
+      "gitBlobSha": "03e0d0c466598379b287cf3da70d43ed1c206918"
+    },
+    {
+      "path": "data/snapshots/github/kits/idk-bro-716.json",
+      "sha256": "a7e3e048d9738875f2eaa034036978a9118e09add274f2c6c64e3d3fca2b97e1",
+      "gitBlobSha": "8ce707a89d3d29c59da4b9f3fa071f62e568ea37"
+    },
+    {
+      "path": "data/snapshots/github/kits/jjn-1021.json",
+      "sha256": "4f4f570f8a7f6d0991fbe9b5af2c64a72023190d0a43ac2b659dec82e90319d6",
+      "gitBlobSha": "3d98de9791e5f205fe034afb4e43455c45d59b37"
+    },
+    {
+      "path": "data/snapshots/github/kits/juuzz-31.json",
+      "sha256": "fdd8a408d3194d4b2b5f5461af17bd34eaa113f08335e006c70af1acb8a8d44d",
+      "gitBlobSha": "c828fb73c19fee6a2cacacae27e5031bb2cb4d3a"
+    },
+    {
+      "path": "data/snapshots/github/kits/jvh-192.json",
+      "sha256": "8a34854d0cb5011d352352574163617af432370e0a377b42028b5e0317a21538",
+      "gitBlobSha": "523469b41bbc2d4a929af2e51604af608dc70c27"
+    },
+    {
+      "path": "data/snapshots/github/kits/kit-953.json",
+      "sha256": "6470469fedd96f6d8ae7382ba9b2b10d75e292ebf1e95c3db98bcffbc0b57cd7",
+      "gitBlobSha": "e43aa09ef04bac861b4981539d746da7bf158b69"
+    },
+    {
+      "path": "data/snapshots/github/kits/lumi-815.json",
+      "sha256": "e01ccf7aa8f94162c89e541c7f3f36dad714538c5eb73972e344c0e6e68260ca",
+      "gitBlobSha": "5fccc978d18b853c0f2b4bd69956cd0a7c06ffe4"
+    },
+    {
+      "path": "data/snapshots/github/kits/megumin-best-63.json",
+      "sha256": "ab31df8ef981c84aa858f981c62524cde3c948179cc7fff95fd3a1c132d424aa",
+      "gitBlobSha": "58fc5a2126d23b9b2cb0d9473e74ad0f7b5707a3"
+    },
+    {
+      "path": "data/snapshots/github/kits/mike-s-simple-setup-655.json",
+      "sha256": "ca18e1447bbbc6cbc2fbc116814b4bf72816b03e69bd6a09f3eb696f4c4dbb55",
+      "gitBlobSha": "879633438eb2724bc20e5b94b4c11b93e3bdb75f"
+    },
+    {
+      "path": "data/snapshots/github/kits/my-kit-1014.json",
+      "sha256": "67fa120f6e15c3c227f402284e78cc00c8fbb9acb7c65408d5b82cb27f0db7ba",
+      "gitBlobSha": "fcd743fe541c235d3d54da1406410aae18e8a28a"
+    },
+    {
+      "path": "data/snapshots/github/kits/my-kit-1245.json",
+      "sha256": "a55a1c940f75610dab3996db6079c2decbe5c470ee7c06a645107c6a11e016ed",
+      "gitBlobSha": "526c45cb6b39d035d1d8f609dfee44f7532c8c9e"
+    },
+    {
+      "path": "data/snapshots/github/kits/new-715.json",
+      "sha256": "b5dbe82e9356350090f374d5da398437bbe5bb935987bc174a1f9e006b6cd940",
+      "gitBlobSha": "1da75d2ad788455f9691e32e7eb2953c2a209db1"
+    },
+    {
+      "path": "data/snapshots/github/kits/retiredhippie-s-go-to-780.json",
+      "sha256": "29ce4a4284fb88e44cb8e155476edf43afca2a5b9348e283cbc0b9d1c1fb6223",
+      "gitBlobSha": "30686091b4d52a795e0f2ec9be8d9a9a7ffba07f"
+    },
+    {
+      "path": "data/snapshots/github/kits/rp-kit1-633.json",
+      "sha256": "27b675a50a347a257943088846963345f3c5d19bf7d0313fe812df4e54cced9c",
+      "gitBlobSha": "9a16f2a7ae7fbe8d9741567771d0c92f35f1c653"
+    },
+    {
+      "path": "data/snapshots/github/kits/silly-tavern-1015.json",
+      "sha256": "946053f84cadf7a62fa87c50682550e8ba3fb8a773e72304bfc5d37806ee596c",
+      "gitBlobSha": "2d0efcc36eb2e9dcbbd0c8e819a26a562f07f3ba"
+    },
+    {
+      "path": "data/snapshots/github/kits/super-awesome-test-kit-109.json",
+      "sha256": "eac6f4275aaa00af491c8fff211cd30f511a7df1aaa9a31b198bd2592085c784",
+      "gitBlobSha": "2a91ee2c01beac9a15c92fd6dfd33d7f4db30b73"
+    },
+    {
+      "path": "data/snapshots/github/kits/test-135.json",
+      "sha256": "ab3135513ce2ba77ce8d122ef865878d130b7d8b2850e158dffc722aee6002ae",
+      "gitBlobSha": "3ae198e444ae524d435f3047f0ffed657d212bde"
+    },
+    {
+      "path": "data/snapshots/github/kits/test-visual-novel-kit-544.json",
+      "sha256": "89dcd0592f6bcc8ab21892c1dcb11744156105737015f5a3380f897e6089130d",
+      "gitBlobSha": "75c00b17a17a69c5103388a732fc2c14ab836095"
+    },
+    {
+      "path": "data/snapshots/github/kits/teste-116.json",
+      "sha256": "bb8c22ee553fb6a51ee641991a14169a326bf90e69452411108d4b9831945e99",
+      "gitBlobSha": "a5c3feecfc0995e729147a7ee38229d35ecba3f3"
+    },
+    {
+      "path": "data/snapshots/github/kits/testing-out-1237.json",
+      "sha256": "cb25274c14ee7aaac59af799628dee29fce53245f0f66f41458e19d2485fde70",
+      "gitBlobSha": "d8028eef0b527f10832c93e8ded1c62c67f8e2fc"
+    },
+    {
+      "path": "data/snapshots/github/kits/the-kit-464.json",
+      "sha256": "57c794289a44a96229302be26fe443832cfe02d1899a2f7048ac3885c1965cef",
+      "gitBlobSha": "44047b48f1f67e671aff361ed191e09ee53a03f6"
+    },
+    {
+      "path": "data/snapshots/github/kits/the-kit-773.json",
+      "sha256": "3e2c3e0d8eb65b73622907b8eaa19ccbe09c448c63eb2f4f91292a30022974ca",
+      "gitBlobSha": "c9def8d81ea1a103c161ca85bd3509466516611f"
+    },
+    {
+      "path": "data/snapshots/github/kits/tung-tung-896.json",
+      "sha256": "31983ea235e99d002505a400e174d9e131c52a8747c83137205406fcfd6c6c31",
+      "gitBlobSha": "f4c23968833fc3ee9818874a7af89076a3a43659"
+    },
+    {
+      "path": "data/snapshots/github/kits/ultimate-harry-potter-18.json",
+      "sha256": "d4f2b4eb8990a0ceb3a536b5bd15da76e5e2573f9af1257e9bd8729822dec71a",
+      "gitBlobSha": "d21c753861f0994aad62ac0eaddfaa516b1e3211"
+    }
+  ]
+}
