@@ -24204,8 +24204,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "b03dac39fd82d75bc1a3f17f4f0b23e956838946",
+        "freshness": "stale",
+        "currentSha": "09bd01d76f2d532bd726c7fe1ea0e519d588fa41",
         "report": {
           "reportId": "b8da7443472ac9f4f6685e660af9f9b1923a51a7356e53c136ff9cbae8daa9f6",
           "riskLevel": "low",
@@ -24364,8 +24364,8 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-09-13T06:55:37.000Z",
-        "activeWeeks12": 0,
+        "latestSourceActivityAt": "2026-12-19T08:48:59.000Z",
+        "activeWeeks12": 1,
         "weeklyActivity": [
           false,
           false,
@@ -24378,10 +24378,10 @@
           false,
           false,
           false,
-          false
+          true
         ],
         "evidenceStatus": "complete",
-        "dormant": true
+        "dormant": false
       },
       "latestReleaseAt": null,
       "community": {
@@ -24390,14 +24390,14 @@
         "watchers": 0,
         "aggregate": 12
       },
-      "repositorySizeKb": 1093,
+      "repositorySizeKb": 1325,
       "license": {
         "status": "osi-approved",
         "label": "MIT",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-25T18:08:19.714Z",
+      "refreshedAt": "2026-12-20T15:51:12.965Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -30700,10 +30700,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 10,
+        "stars": 9,
         "forks": 0,
         "watchers": 0,
-        "aggregate": 10
+        "aggregate": 9
       },
       "repositorySizeKb": 75,
       "license": {
@@ -30750,7 +30750,7 @@
           }
         ]
       },
-      "refreshedAt": "2026-11-25T18:08:10.430Z",
+      "refreshedAt": "2026-12-20T16:01:11.624Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -38475,7 +38475,7 @@
         "state": "gray",
         "riskLevel": null,
         "freshness": "unassessed",
-        "currentSha": "0f0ce2d1cb25179ea6aa180d0b6f6723c1f89db1",
+        "currentSha": "fc8c4023b240d8558f2884127c3a5526b529b684",
         "report": null,
         "history": [],
         "historyUrl": null
@@ -38485,13 +38485,19 @@
           "provider": "github",
           "login": "Enerccio"
         },
-        "contributors": [],
+        "contributors": [
+          {
+            "provider": "github",
+            "login": "dependabot[bot]",
+            "botOrAi": true
+          }
+        ],
         "humanContributorCount": 0,
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-24T08:10:52.000Z",
-        "activeWeeks12": 9,
+        "latestSourceActivityAt": "2026-12-15T11:33:36.000Z",
+        "activeWeeks12": 12,
         "weeklyActivity": [
           true,
           true,
@@ -38502,28 +38508,28 @@
           true,
           true,
           true,
-          false,
-          false,
-          false
+          true,
+          true,
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
-      "latestReleaseAt": "2026-11-24T08:21:25.000Z",
+      "latestReleaseAt": "2026-12-15T10:19:53.000Z",
       "community": {
-        "stars": 2,
+        "stars": 3,
         "forks": 1,
         "watchers": 0,
-        "aggregate": 3
+        "aggregate": 4
       },
-      "repositorySizeKb": 189759,
+      "repositorySizeKb": 198770,
       "license": {
         "status": "osi-approved",
         "label": "MIT",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-25T18:08:11.690Z",
+      "refreshedAt": "2026-12-20T15:49:46.256Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -38578,7 +38584,8 @@
         ],
         "compatibility": [],
         "maintainers": [
-          "Enerccio"
+          "Enerccio",
+          "dependabot[bot]"
         ],
         "relationships": []
       }
