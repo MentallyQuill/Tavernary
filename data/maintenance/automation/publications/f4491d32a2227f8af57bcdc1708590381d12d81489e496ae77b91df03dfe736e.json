@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f4491d32a2227f8af57bcdc1708590381d12d81489e496ae77b91df03dfe736e",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1493473678:zpdl2331-cyber-st-keyboard-guard",
+      "inputDigest": "738cd211d2f4579a0d208c30c025e85cb77bbc8786bd1cb66058a959fba95012",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-14T06:03:44.324Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1493473678",
+    "identity": "github:1493473678"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49244854993,
+    "sourceSha": "b414b00b54c248bc5084378b0880d8205fc60b81"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/zpdl2331-cyber-st-keyboard-guard.json",
+      "sha256": "118d313153625c2c29a2f1fc5733bc1967f0d821b8941f500e155b3958b62851",
+      "gitBlobSha": "f6ea62d48f24635d3aaa6ac8558606132b17f85c"
+    }
+  ]
+}

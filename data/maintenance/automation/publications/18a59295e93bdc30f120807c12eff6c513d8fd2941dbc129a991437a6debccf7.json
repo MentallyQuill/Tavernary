@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "18a59295e93bdc30f120807c12eff6c513d8fd2941dbc129a991437a6debccf7",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1493530584:athenawin00-boop-webweb",
+      "inputDigest": "b7df826b8c3004a059cb2f86ba46086f3f991be8c36540bbae1daf481f4f9395",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-14T06:04:35.447Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1493530584",
+    "identity": "github:1493530584"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49246212285,
+    "sourceSha": "5e4c4df0d7d2272e686b942d3a0321bc3313b404"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/athenawin00-boop-webweb.json",
+      "sha256": "2c1b7230993743cd757d81d5429fc73d99a34bd8c02834a35fbe1681d8f82b3c",
+      "gitBlobSha": "1d5f068151baf2c4797cd0759423488d9827c436"
+    }
+  ]
+}
