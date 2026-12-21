@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f4491d32a2227f8af57bcdc1708590381d12d81489e496ae77b91df03dfe736e",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1493473678:zpdl2331-cyber-st-keyboard-guard",
+      "inputDigest": "738cd211d2f4579a0d208c30c025e85cb77bbc8786bd1cb66058a959fba95012",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-14T06:03:44.324Z",
+    "nextEligibleAt": null,
+    "expectedSha": "145b9ceba166b5da258322f3b1d0d0eb11b528e2",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-21T07:25:21.933Z",
+  "completedAt": null
+}
