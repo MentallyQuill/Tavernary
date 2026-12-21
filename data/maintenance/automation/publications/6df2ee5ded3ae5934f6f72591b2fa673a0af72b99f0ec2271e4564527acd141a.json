@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "6df2ee5ded3ae5934f6f72591b2fa673a0af72b99f0ec2271e4564527acd141a",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1294022879:japolino-inlay-illustrator",
+      "inputDigest": "10528528c20aaf7f786e55118daa72b13d960f4cc885555efe0ade96449faf3a",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T05:27:41.213Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1294022879",
+    "identity": "github:1294022879"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50821900792,
+    "sourceSha": "f20636283a5fe53518c7a33e57f72cc572f95840"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/japolino-inlay-illustrator.json",
+      "sha256": "a796e63b4627f78a47d36034a94a3b9ceb2b0f9bd9667f4609ec0e9b80ebbae4",
+      "gitBlobSha": "3c3f3ffa04ce3d30efc0042fcbf58a5e230cccde"
+    }
+  ]
+}
