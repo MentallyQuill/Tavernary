@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "18a59295e93bdc30f120807c12eff6c513d8fd2941dbc129a991437a6debccf7",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1493530584:athenawin00-boop-webweb",
+      "inputDigest": "b7df826b8c3004a059cb2f86ba46086f3f991be8c36540bbae1daf481f4f9395",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-14T06:04:35.447Z",
+    "nextEligibleAt": null,
+    "expectedSha": "145b9ceba166b5da258322f3b1d0d0eb11b528e2",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-21T07:25:21.933Z",
+  "completedAt": null
+}
