@@ -9,49 +9,56 @@
     "url": "https://github.com/SillyTavern/Extension-Notebook",
     "description": "Adds a place to store your notes. Supports rich text formatting.",
     "default_branch": "main",
-    "head_sha": "4737cd36d5f53cacc76203dd6dbcb673bafe13b4",
-    "head_committed_at": "2026-04-05T22:05:38.000Z",
+    "head_sha": "cf3b023588654ab6d6059c1f316bf13a1f666e46",
+    "head_committed_at": "2026-12-20T17:43:46.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2024-05-01T18:47:32.000Z",
-    "size_kb": 554
+    "size_kb": 487
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": null,
-    "source_weeks": [],
+    "latest_source_activity_at": "2026-12-20T17:43:46.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-20T17:43:46.000Z",
+        "precision": "exact"
+      }
+    ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-07-27T10:52:18.639Z",
+    "baseline_completed_at": "2026-12-21T17:04:57.192Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "4737cd36d5f53cacc76203dd6dbcb673bafe13b4"
+    "evidence_head_sha": "cf3b023588654ab6d6059c1f316bf13a1f666e46"
   },
   "community": {
-    "stars_count": 35,
+    "stars_count": 36,
     "forks_count": 10,
     "watchers_count": 2,
-    "aggregate": 47
+    "aggregate": 48
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-26T05:25:43.854Z",
+  "refreshed_at": "2026-12-21T17:07:10.301Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "Cohee1207", "type": "User", "provider": "github" },
       { "login": "dependabot[bot]", "type": "Bot", "provider": "github" },
+      { "login": "Wolfsblvt", "type": "User", "provider": "github" },
       { "login": "Succubyss", "type": "User", "provider": "github" }
     ],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-26T05:23:56.223Z",
+    "refreshed_at": "2026-12-21T17:04:57.192Z",
     "stale_since": null
   }
 }
