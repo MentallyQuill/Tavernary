@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "37f7f77cde51e7f1a2bc6e0ff14f935e1757bf317ef875f40e04b5d50bb9e8c6",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-915968373:icefog72-sillytavern-customthemestyleinputs",
+      "inputDigest": "d33fa55d9a3b341586507370c87cdb92e1a9183cf7c2481a016841dad16c55a4",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T01:31:23.818Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-915968373",
+    "identity": "github:915968373"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50817881846,
+    "sourceSha": "77a8d7e2451e842042768efd07de18c33626d415"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/icefog72-sillytavern-customthemestyleinputs.json",
+      "sha256": "644bc5fcd3761ef47f240b4e1d6484dafa36552add70105d747988f2eed7125a",
+      "gitBlobSha": "5a3af52e0f71b06a584b42bd341cfd58368e1983"
+    }
+  ]
+}

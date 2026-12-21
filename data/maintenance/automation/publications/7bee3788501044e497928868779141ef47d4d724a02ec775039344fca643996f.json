@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "7bee3788501044e497928868779141ef47d4d724a02ec775039344fca643996f",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1311208544:foreverharibo-boop-chatlog",
+      "inputDigest": "7d9b679091cfc5ae932a9552d6912403bdb5cb16c3d0350f5229a569deba7a44",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-19T06:21:47.401Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1311208544",
+    "identity": "github:1311208544"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50813829108,
+    "sourceSha": "727eb9c65daf33437c8c2f3b78046b0b88a755aa"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/foreverharibo-boop-chatlog.json",
+      "sha256": "fe2bb9752465c23f58e26d8b21fc24f802d6de056efcf731a4c4ee212ab855a4",
+      "gitBlobSha": "62b6f94b15cbe2fd6b3abde12e2e7b740023ef95"
+    }
+  ]
+}

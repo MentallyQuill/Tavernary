@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "8cef0f050cae634430ca96730f200d96cfc06b268b0a4619bef75ca5eef8aab7",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-891213062:lenanderson-sillytavern-worldinfoinfo",
+      "inputDigest": "6ced8f2eca70cecc78a87388b7deb2ac9b6d83c95bfaf548437ee2af74b6c9ef",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T01:30:34.442Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-891213062",
+    "identity": "github:891213062"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50815838027,
+    "sourceSha": "95a4854772e1f0ce014ef3941e0f6659dc421f8a"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/lenanderson-sillytavern-worldinfoinfo.json",
+      "sha256": "d3975cf6139b8e048a8632b4fd7b747d66c0e9d7c5dd08e60d74615808bb727d",
+      "gitBlobSha": "4fc1ee2c52115615fbfde9148504220167c1ac2d"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "30f93d7148c2460bba53560f9d7c6fa66ae23b1951685e24abaf9e16828afa55",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1370298869:lordelmelonii-lorestitch",
+      "inputDigest": "a2b28e26c88028540fdda201ae435ddb75064364f112d52f5a7aa633673fc4a2",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T01:33:34.281Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1370298869",
+    "identity": "github:1370298869"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 50819866373,
+    "sourceSha": "9072b7d7002ea13aa73c49238a7318238bafe77b"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/lordelmelonii-lorestitch.json",
+      "sha256": "f7d9bc52e835625c03d4c9213b952fd27f9cc044979a704ba7dc8403cd3a6f5f",
+      "gitBlobSha": "44ad3493db136a631c3f5ca5bfcefac53912efea"
+    }
+  ]
+}
