@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "23411558bd221a2857b34d72311d2002ca3574cd124a264d5e585a9975b50d86",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1461034549:vatip13-spec-codex-scene-image",
+      "inputDigest": "6b4e2361504c7c075a56ffc79f7eb5ddb6d06f35f3962dac6f02a2edaed525c3",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-14T06:04:47.840Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1461034549",
+    "identity": "github:1461034549"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49248513859,
+    "sourceSha": "e940dc3555e47342554dea4b9e52cfcaf98a2bfb"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/vatip13-spec-codex-scene-image.json",
+      "sha256": "eb2cf688d15a5d7ef7f05ba99f0576629805c7933803622a77a4a396a078f7d9",
+      "gitBlobSha": "b30c40257ffd6603101c26d35951868c5d1dd316"
+    }
+  ]
+}
