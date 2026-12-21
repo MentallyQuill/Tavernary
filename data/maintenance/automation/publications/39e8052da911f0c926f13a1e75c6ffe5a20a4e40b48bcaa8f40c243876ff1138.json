@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "39e8052da911f0c926f13a1e75c6ffe5a20a4e40b48bcaa8f40c243876ff1138",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1482235882:st-chd-typingindicatorplusminus",
+      "inputDigest": "50f8373e254c02a4b2eb6913e7fc5885cf13808d940cfcffa3a61d430c28ed9a",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-14T03:53:16.635Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1482235882",
+    "identity": "github:1482235882"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49234542212,
+    "sourceSha": "6de2c503cd51e22ba63b0653419ad4e6ddd730f8"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/st-chd-typingindicatorplusminus.json",
+      "sha256": "edb70e2762823d5d20ea0d803689b7b18566c1eb5cdc403b3232c26d7890e588",
+      "gitBlobSha": "7998f60736f0214611b973ff7b306028df8d51d8"
+    }
+  ]
+}
