@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "ec71806640f627c5004ee64e20218fca91737626da1faec9f2b4f70010a6403f",
+    "identity": {
+      "kind": "refresh",
+      "subject": "source:catalog-maintenance",
+      "inputDigest": "5f7c9a17c5dfb039d82117ca244bf8c643b49fa69cec9aa6ae8275242f0b88b6",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "finalized",
+    "createdAt": "2026-11-25T18:05:41.438Z",
+    "nextEligibleAt": null,
+    "expectedSha": "a002217d9c3470814dc1b9e3d85fae74a91b8b8e",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-21T01:07:41.661Z",
+  "completedAt": "2026-12-21T01:07:41.661Z"
+}
