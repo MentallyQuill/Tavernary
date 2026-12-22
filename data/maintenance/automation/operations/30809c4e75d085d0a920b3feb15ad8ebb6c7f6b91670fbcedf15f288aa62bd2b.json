@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "30809c4e75d085d0a920b3feb15ad8ebb6c7f6b91670fbcedf15f288aa62bd2b",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1213348010:virgilianshailer-direct-ask",
+      "inputDigest": "74706adc90b9edd4c3d425e30c379dc8e8a80460b4e44c96526876f53b6aaa3e",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-26T14:11:09.373Z",
+    "nextEligibleAt": null,
+    "expectedSha": "f278aa523fe386aa71090d252e2f2798e6b63c00",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-22T15:21:29.047Z",
+  "completedAt": null
+}
