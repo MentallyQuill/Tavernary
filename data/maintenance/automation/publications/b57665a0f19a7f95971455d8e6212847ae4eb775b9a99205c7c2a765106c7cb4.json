@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b57665a0f19a7f95971455d8e6212847ae4eb775b9a99205c7c2a765106c7cb4",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1218770712:noineri-vibe-tavern",
+      "inputDigest": "bcd5b15fddbbe2b00c88606b1b41a349a545be2aaf28a40bd794c5f6743b0a28",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T17:54:07.364Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1218770712",
+    "identity": "github:1218770712"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51076109130,
+    "sourceSha": "f5df4ae6f32c759a65597e68ebab92608d93da67"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/noineri-vibe-tavern.json",
+      "sha256": "e111f875f3ddce68285e46e3b7a4c5f2dd0ab5694c98edee3fb511662c996733",
+      "gitBlobSha": "d1f55577f699ecc49c1f6e60bdea1cfa4d32737a"
+    }
+  ]
+}
