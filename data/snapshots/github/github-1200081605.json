@@ -15,7 +15,7 @@
     "fork": false,
     "parent": null,
     "created_at": "2026-04-03T02:42:02.000Z",
-    "size_kb": 1227
+    "size_kb": 1760
   },
   "source_health": "healthy",
   "activity": {
@@ -40,17 +40,17 @@
     "evidence_head_sha": "a7f6c8e67efb0442921d060e048b40fab00caa07"
   },
   "community": {
-    "stars_count": 79,
+    "stars_count": 83,
     "forks_count": 13,
     "watchers_count": 1,
-    "aggregate": 93
+    "aggregate": 97
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-26T17:52:40.218Z",
+  "refreshed_at": "2026-12-22T15:16:02.608Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -60,7 +60,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-26T17:51:04.123Z",
+    "refreshed_at": "2026-12-22T15:13:21.390Z",
     "stale_since": null
   }
 }

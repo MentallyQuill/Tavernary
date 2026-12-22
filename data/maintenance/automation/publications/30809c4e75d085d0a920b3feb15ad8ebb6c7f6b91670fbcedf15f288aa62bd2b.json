@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "30809c4e75d085d0a920b3feb15ad8ebb6c7f6b91670fbcedf15f288aa62bd2b",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1213348010:virgilianshailer-direct-ask",
+      "inputDigest": "74706adc90b9edd4c3d425e30c379dc8e8a80460b4e44c96526876f53b6aaa3e",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T14:11:09.373Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1213348010",
+    "identity": "github:1213348010"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51069809684,
+    "sourceSha": "b7a238fc933f6acdf15e3581900163c205ef9f66"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/virgilianshailer-direct-ask.json",
+      "sha256": "774a07081e30d04e8bfb7c41b24d2e06b2aaa293750689221c43c216086247d4",
+      "gitBlobSha": "bc0c86220bd6b3aa2aa3cf193a9d67b3a1b5d0e8"
+    }
+  ]
+}

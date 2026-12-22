@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "446ac82c75866dd36ce67c060cf7a41e5cb09e83f57d1cb7f120177953e83ae3",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1252414946:mokimoko-sillytavern-landingpageredux",
+      "inputDigest": "51239940e02d72d127ba19cc529b7740155adfd90253c5d4f7037f182e8faf25",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T14:11:18.567Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1252414946",
+    "identity": "github:1252414946"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51071781773,
+    "sourceSha": "4bbe07c06f013425869e5b9f123c16806513ee67"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/mokimoko-sillytavern-landingpageredux.json",
+      "sha256": "499de0389fc96eac3a15f0f2a0e34f06a6877c07f64700c57898d389db34acea",
+      "gitBlobSha": "de0046463b4e595d28fdb02a921963d81e891b06"
+    }
+  ]
+}

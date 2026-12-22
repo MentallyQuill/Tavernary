@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "6394cbd3f334af39e923333b5318656755ebb6920e4016ad40141f9f51f4bcdd",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1216025460:eval3n4-sillytavern-starmem",
+      "inputDigest": "75a75a9d766b6efd5bc1c63584295c9d5bcce724c87dc6bee1945ae4eb3f39b5",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T14:00:25.851Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1216025460",
+    "identity": "github:1216025460"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51067880651,
+    "sourceSha": "58c495637738e389ab078cde4aea4a9b1151986b"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/eval3n4-sillytavern-starmem.json",
+      "sha256": "2549f6669f1f70aa87d95a2fc0bcba2f62d78b9de76c9a00326a330c1716d78e",
+      "gitBlobSha": "2f511f961fcc6d39916d2c23c8b9b5550738e049"
+    }
+  ]
+}
