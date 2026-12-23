@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "fruitshelf1-givememycache",
+  "name": "givememycache",
+  "kind": "extension",
+  "summary": "A SillyTavern extension that shows the cache hit rate for each reply, and helps identify what changed and why a response was cached anew when the number drops.",
+  "metadata_status": "curated",
+  "source_id": "github-1501726341",
+  "frontends": ["sillytavern"],
+  "primary_function": "developer-infrastructure",
+  "tags": ["inspect-prompts-and-generations", "monitor-token-usage-and-cost"],
+  "cataloged_at": "2026-12-23T01:26:35.953Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
