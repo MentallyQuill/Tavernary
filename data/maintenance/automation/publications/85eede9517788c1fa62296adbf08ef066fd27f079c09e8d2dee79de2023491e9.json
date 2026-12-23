@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "85eede9517788c1fa62296adbf08ef066fd27f079c09e8d2dee79de2023491e9",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1383252515:keepsanity-sillytavern-trace",
+      "inputDigest": "3959def3143790e9c114a5e1a8f11dc8f8cae97126751c44b413aa636cff6390",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-16T18:13:46.822Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1383252515",
+    "identity": "github:1383252515"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49854715711,
+    "sourceSha": "ca8d47205a876646c7d756efb1bdcdc5a108e840"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/keepsanity-sillytavern-trace.json",
+      "sha256": "1defdb8321c6028b95dbe0471e66c46ec32a196f3e6a65e006816dd76ae00d41",
+      "gitBlobSha": "24d3fb2ef4f11d4fc7b85e7062be0f0535104320"
+    }
+  ]
+}
