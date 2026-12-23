@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b0aa411cc58c5aee252efb16bb512923397610b0acecaebb28fcdf27008fe382",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1144634345:loggo-presets-sillytavern-avatarquickpaste",
+      "inputDigest": "d56fd8efd6ba0d2fbd8986c8cff45f8f8f6f2ffe13e7751374532f03a4d65d4c",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-27T00:20:35.790Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1144634345",
+    "identity": "github:1144634345"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51337156659,
+    "sourceSha": "4ed48d3fef42c5e0c16af13571593cbdfbca65a9"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/loggo-presets-sillytavern-avatarquickpaste.json",
+      "sha256": "4cfd8a290210a19543e4e9581ebbacc1dac02effb09a398eff320f6e00b773fa",
+      "gitBlobSha": "4a70589f4ea48dadf014e11dbf982532fe4f7e06"
+    }
+  ]
+}
