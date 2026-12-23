@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "zpdl2331-cyber-st-character-sommelier",
+  "name": "st-character-sommelier",
+  "kind": "extension",
+  "summary": "Character Sommelier is a SillyTavern extension that identifies a character's flavor at a glance, remodels character sheets and relationships with AI, pairs tailored personas, and translates greetings.",
+  "metadata_status": "curated",
+  "source_id": "github-1503237033",
+  "frontends": ["sillytavern"],
+  "primary_function": "character-worldbuilding",
+  "tags": ["manage-characters-and-personas", "translate-roleplay-content"],
+  "cataloged_at": "2026-12-23T01:26:31.757Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
