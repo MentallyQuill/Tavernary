@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "68a71ce68b1bb50b8edacf38514b30af39e2ea70d67eda78af398ed3a8095a08",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1337984621:vatip13-spec-sillytavern-minesweeper",
+      "inputDigest": "5278745c21d3b6637778d6fda04fff41d1e9df1aea9c07702215adb2fa0d0480",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-16T03:08:16.250Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1337984621",
+    "identity": "github:1337984621"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 49698923992,
+    "sourceSha": "373bf8b424005015c318e0605526821968c787f2"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/vatip13-spec-sillytavern-minesweeper.json",
+      "sha256": "9518992205cac6e77f1552e125662d0c9846b11f7bfe41b7ee0c4a180c24ea37",
+      "gitBlobSha": "f4988e39b2a3d4752123b49274c6288c3611b3da"
+    }
+  ]
+}
