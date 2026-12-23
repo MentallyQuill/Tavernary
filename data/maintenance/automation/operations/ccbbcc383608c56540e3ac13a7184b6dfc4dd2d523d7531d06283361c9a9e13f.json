@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "ccbbcc383608c56540e3ac13a7184b6dfc4dd2d523d7531d06283361c9a9e13f",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1503241672:zpdl2331-cyber-st-model-comparator",
+      "inputDigest": "ec78af3ca258b476c192b254a61dba0a1877421e61fe7e429a573241fd75b514",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-23T01:26:12.391Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "superseded",
+        "reasonCode": "input-superseded"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-23T04:18:17.732Z",
+  "completedAt": null
+}
