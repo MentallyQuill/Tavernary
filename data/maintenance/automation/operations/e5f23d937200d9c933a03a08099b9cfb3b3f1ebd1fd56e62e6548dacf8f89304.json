@@ -8,20 +8,13 @@
       "inputDigest": "2dbab82ec5d5fc507a532dbc1dcd556a1bbb5c7fc372dbcc7d4af3a341e403e2",
       "policyVersion": "2026-07-29"
     },
-    "stage": "admitted",
-    "createdAt": "2026-11-03T15:25:15.859Z",
-    "nextEligibleAt": "2026-11-27T17:40:56.768Z",
-    "expectedSha": null,
+    "stage": "published",
+    "createdAt": "2026-11-26T17:56:06.064Z",
+    "nextEligibleAt": null,
+    "expectedSha": "a040aeb732febcf67de88757d9fbf08beb8af4fe",
     "workerRunId": null,
-    "retry": {
-      "failure": {
-        "kind": "configuration",
-        "reasonCode": "budget-exhausted"
-      },
-      "transientAttempts": 5,
-      "immediateAttempts": 0
-    }
+    "retry": null
   },
-  "updatedAt": "2026-11-26T17:40:56.768Z",
+  "updatedAt": "2026-12-23T00:43:12.112Z",
   "completedAt": null
 }
