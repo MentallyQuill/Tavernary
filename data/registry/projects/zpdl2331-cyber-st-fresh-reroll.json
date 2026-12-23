@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "zpdl2331-cyber-st-fresh-reroll",
+  "name": "st-fresh-reroll",
+  "kind": "extension",
+  "summary": "Lightweight SillyTavern extension that breaks the AI server's prompt cache only when rerolling or swiping, so each attempt regenerates from a clean state and returns fresher, less repetitive replies.",
+  "metadata_status": "curated",
+  "source_id": "github-1504569745",
+  "frontends": ["sillytavern"],
+  "primary_function": "generation-reasoning",
+  "tags": ["increase-narrative-variety"],
+  "cataloged_at": "2026-12-23T03:22:50.385Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
