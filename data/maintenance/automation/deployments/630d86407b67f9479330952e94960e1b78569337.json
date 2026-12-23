@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "sourceSha": "630d86407b67f9479330952e94960e1b78569337",
+  "status": "confirmed",
+  "buildId": "run-51369204348-attempt-1",
+  "bundleDigest": "dc211846718b67e9ca2967ed281f13d1dee1e8b52365c17453f2734ccf9a7b19",
+  "confirmedAt": "2026-12-23T15:41:27.707Z",
+  "confirmation": {
+    "sourceSha": "630d86407b67f9479330952e94960e1b78569337",
+    "catalogDigest": "b8b6107d4adc8c084e94dd873527c478fd679d6690384ca8cb752d4856dcc7a9",
+    "targetDigest": "38fa2e49ae7393ba8c88e2c187ad14de82eb14ace134f40e8cc12b1c558a72f7",
+    "buildDigest": "dc211846718b67e9ca2967ed281f13d1dee1e8b52365c17453f2734ccf9a7b19",
+    "essentialSmokePassed": true
+  },
+  "workflowRunId": 51369204348
+}
