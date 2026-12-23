@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "18770d5101b6fe32f4a47c42f375922655104c138e6d96c971631fe094c046eb",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1382809106:dulgadurbit-sillycanvas",
+      "inputDigest": "9dcedb0f1b5a92764fd078098aa4f4067597b69adea9b07eaa0db3e860b6af8e",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T18:45:49.251Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1382809106",
+    "identity": "github:1382809106"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51082909075,
+    "sourceSha": "72c49ee054e21036cb04be6225949c114de9998e"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/dulgadurbit-sillycanvas.json",
+      "sha256": "6d552da906e0a9a277863bcdb286c50e8ea2f2bdf88e90eb04af0b29adfeedef",
+      "gitBlobSha": "264cc7e5a7490897089255b07e41511cf03749d4"
+    }
+  ]
+}

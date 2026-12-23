@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "eee60f9429edb67eefff43d61a55562838516d7674a1b895d2b5b670b7feb34e",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-609727033:agnaistic-agnai",
+      "inputDigest": "e0828772bdc5da2a89298cbb6181862765cdb5744a7157955ea08357aa733dd8",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T18:44:36.303Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-609727033",
+    "identity": "github:609727033"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51080748947,
+    "sourceSha": "6aa575ee35e935bfca5cacc35c8021312671be31"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/agnaistic-agnai.json",
+      "sha256": "e7dfef99bed92fc4ccf417f472e2dfc4f0b0812c742d18034224d92e5f477014",
+      "gitBlobSha": "05847755d4bbccd111640273e2c31d092bc5714c"
+    }
+  ]
+}

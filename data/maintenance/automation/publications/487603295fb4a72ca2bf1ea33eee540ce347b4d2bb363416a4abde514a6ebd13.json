@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "487603295fb4a72ca2bf1ea33eee540ce347b4d2bb363416a4abde514a6ebd13",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1338469080:mentallyquill-tavernarycompanion",
+      "inputDigest": "47a86d223957f1969f264bc315c98b2fde377eede2f6e69ad6d10b3d8cb5fe88",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T22:37:49.418Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1338469080",
+    "identity": "github:1338469080"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51085003179,
+    "sourceSha": "84ce0ba578175bf775b3362a02f36b11bb8fcc97"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/mentallyquill-tavernarycompanion.json",
+      "sha256": "3e9e309fa9fc4f9a37d9522332f3b253309ae2829e621ec121a597114aa3a21d",
+      "gitBlobSha": "7bd8be8348a711467ed2538630753ef25de92b8b"
+    }
+  ]
+}
