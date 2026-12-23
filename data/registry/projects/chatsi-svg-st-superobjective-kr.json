@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "chatsi-svg-st-superobjective-kr",
+  "name": "ST-SuperObjective-KR",
+  "kind": "extension",
+  "summary": "A major enhancement and partial rewrite of the existing Objective extension for SillyTavern.",
+  "metadata_status": "provisional",
+  "source_id": "github-1504385463",
+  "frontends": ["sillytavern"],
+  "primary_function": "rpg-systems",
+  "tags": [],
+  "cataloged_at": "2026-12-23T03:22:58.925Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
