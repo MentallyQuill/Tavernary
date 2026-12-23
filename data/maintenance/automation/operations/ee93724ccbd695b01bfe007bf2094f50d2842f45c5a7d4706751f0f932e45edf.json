@@ -9,8 +9,8 @@
       "policyVersion": "2026-07-29"
     },
     "stage": "admitted",
-    "createdAt": "2026-11-17T17:05:14.121Z",
-    "nextEligibleAt": "2026-12-16T19:02:10.571Z",
+    "createdAt": "2026-12-16T18:13:23.265Z",
+    "nextEligibleAt": "2026-12-23T03:38:20.655Z",
     "expectedSha": null,
     "workerRunId": null,
     "retry": {
@@ -18,10 +18,10 @@
         "kind": "transient",
         "reasonCode": "provider-network-error"
       },
-      "transientAttempts": 1,
+      "transientAttempts": 2,
       "immediateAttempts": 0
     }
   },
-  "updatedAt": "2026-12-16T18:45:53.222Z",
+  "updatedAt": "2026-12-23T02:33:11.261Z",
   "completedAt": null
 }
