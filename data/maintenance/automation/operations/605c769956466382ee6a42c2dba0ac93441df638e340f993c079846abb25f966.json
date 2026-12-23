@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "605c769956466382ee6a42c2dba0ac93441df638e340f993c079846abb25f966",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1498969682:stloft-sillytavern-custommodels",
+      "inputDigest": "7b5b8a0ced2a725b1a202d07dbf3ce9bdb2588714c8084fd49c7e254ba926cf2",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-23T01:25:33.850Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "superseded",
+        "reasonCode": "input-superseded"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-23T04:33:34.931Z",
+  "completedAt": null
+}
