@@ -1,0 +1,57 @@
+{
+  "schema_version": 4,
+  "provider": "github",
+  "source_id": "github-1506565352",
+  "repository": {
+    "id": 1506565352,
+    "owner": "vatip13-spec",
+    "name": "NanoGPT-Quota",
+    "url": "https://github.com/vatip13-spec/NanoGPT-Quota",
+    "description": null,
+    "default_branch": "main",
+    "head_sha": "782e769895ccec982590bf0f46f9e9dc1cf6d2fd",
+    "head_committed_at": "2026-12-22T05:08:31.000Z",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "created_at": "2026-12-22T04:23:20.000Z",
+    "size_kb": 12
+  },
+  "source_health": "healthy",
+  "activity": {
+    "latest_source_activity_at": "2026-12-22T05:08:31.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-12-21",
+        "latest_at": "2026-12-22T05:08:31.000Z",
+        "precision": "exact"
+      }
+    ],
+    "provisional_weeks": null,
+    "latest_release_at": null,
+    "evidence_status": "complete",
+    "baseline_completed_at": "2026-12-23T03:23:32.754Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "782e769895ccec982590bf0f46f9e9dc1cf6d2fd"
+  },
+  "community": {
+    "stars_count": 0,
+    "forks_count": 0,
+    "watchers_count": 0,
+    "aggregate": 0
+  },
+  "license": { "status": "missing", "spdx_id": null, "source_path": null },
+  "refreshed_at": "2026-12-23T03:23:32.754Z",
+  "stale_since": null,
+  "contributors": {
+    "accounts": [
+      { "login": "vatip13-spec", "type": "User", "provider": "github" }
+    ],
+    "method": "repository-contributors",
+    "baseline_completed_at": null,
+    "scan": null,
+    "refreshed_at": "2026-12-23T03:23:32.754Z",
+    "stale_since": null
+  },
+  "activity_scan": null
+}
