@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "e5f23d937200d9c933a03a08099b9cfb3b3f1ebd1fd56e62e6548dacf8f89304",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-932766847:rivelledays-sillytavern-moonlitechoestheme",
+      "inputDigest": "2dbab82ec5d5fc507a532dbc1dcd556a1bbb5c7fc372dbcc7d4af3a341e403e2",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-26T17:56:06.064Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-932766847",
+    "identity": "github:932766847"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51078388567,
+    "sourceSha": "a2aaf4238bead34f4f6eff0b8a102517594728ef"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/rivelledays-sillytavern-moonlitechoestheme.json",
+      "sha256": "02b0222f26c2155d69a144c14721c000392adfa5a1f8e4ca6d27961adc346f32",
+      "gitBlobSha": "eafc90a856aeef27ebcb0636e7f3c0f1b79375a5"
+    }
+  ]
+}
