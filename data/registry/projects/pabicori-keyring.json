@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "pabicori-keyring",
+  "name": "Keyring",
+  "kind": "extension",
+  "summary": "Keyring is a SillyTavern extension by pabicori, installed from its GitHub repository; after updating, users refresh and open Keyring in extension settings, running in an HTTPS or localhost environment.",
+  "metadata_status": "curated",
+  "source_id": "github-1504970332",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": [],
+  "cataloged_at": "2026-12-23T03:22:45.876Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
