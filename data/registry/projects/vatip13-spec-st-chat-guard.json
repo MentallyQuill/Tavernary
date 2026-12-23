@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "vatip13-spec-st-chat-guard",
+  "name": "st-chat-guard",
+  "kind": "extension",
+  "summary": "Chat Guard (st-chat-guard) is a standalone extension for SillyTavern that works independently of themes, generation APIs, and server plugins.",
+  "metadata_status": "curated",
+  "source_id": "github-1481793713",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": [],
+  "cataloged_at": "2026-12-23T03:22:21.518Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
