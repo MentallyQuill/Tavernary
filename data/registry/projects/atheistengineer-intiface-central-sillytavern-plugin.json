@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "atheistengineer-intiface-central-sillytavern-plugin",
+  "name": "Intiface_Central-Sillytavern-plugin",
+  "kind": "extension",
+  "summary": "A SillyTavern plugin that integrates Intiface Central and Buttplug.io for haptic device interactions during AI roleplay.",
+  "metadata_status": "provisional",
+  "source_id": "github-1506118665",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": [],
+  "cataloged_at": "2026-12-23T04:06:02.347Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
