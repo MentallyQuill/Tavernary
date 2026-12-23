@@ -91543,7 +91543,7 @@
         "state": "teal",
         "riskLevel": "low",
         "freshness": "stale",
-        "currentSha": "976c3af1c07153152221b0d8055251a59a40bd6a",
+        "currentSha": "dbe453231fa1e30692d17b1dba3dc4096fbd5c63",
         "report": {
           "reportId": "f0866aac17ff18b826733e6b10034744643f088da5eabc511476d8c3dce65d42",
           "riskLevel": "low",
@@ -91845,40 +91845,40 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-16T21:03:13.000Z",
-        "activeWeeks12": 8,
+        "latestSourceActivityAt": "2026-12-01T19:40:33.000Z",
+        "activeWeeks12": 9,
         "weeklyActivity": [
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
           false,
-          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
           false,
           false
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
-      "latestReleaseAt": "2026-11-01T09:05:12.000Z",
+      "latestReleaseAt": "2026-12-01T20:06:02.000Z",
       "community": {
-        "stars": 84,
+        "stars": 92,
         "forks": 5,
-        "watchers": 0,
-        "aggregate": 89
+        "watchers": 1,
+        "aggregate": 98
       },
-      "repositorySizeKb": 85473,
+      "repositorySizeKb": 90486,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-26T17:54:07.364Z",
+      "refreshedAt": "2026-12-23T09:46:53.143Z",
       "staleSince": null,
       "install": null,
       "fork": null,
