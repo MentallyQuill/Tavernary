@@ -1,0 +1,69 @@
+{
+  "schema_version": 4,
+  "provider": "github",
+  "source_id": "github-1506118665",
+  "repository": {
+    "id": 1506118665,
+    "owner": "atheistengineer",
+    "name": "Intiface_Central-Sillytavern-plugin",
+    "url": "https://github.com/atheistengineer/Intiface_Central-Sillytavern-plugin",
+    "description": "A SillyTavern plugin that integrates Intiface Central and Buttplug.io for haptic device interactions during AI roleplay.",
+    "default_branch": "main",
+    "head_sha": "dd2681c13b5971ef2414819f2358bd6143888b9e",
+    "head_committed_at": "2026-12-23T03:31:55.000Z",
+    "archived": false,
+    "fork": true,
+    "parent": {
+      "id": 1034514716,
+      "owner": "Enclave0775",
+      "name": "Intiface_Central-Sillytavern-plugin",
+      "url": "https://github.com/Enclave0775/Intiface_Central-Sillytavern-plugin"
+    },
+    "created_at": "2026-12-21T19:41:41.000Z",
+    "size_kb": 469
+  },
+  "source_health": "healthy",
+  "activity": {
+    "latest_source_activity_at": "2026-12-23T03:31:55.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-12-21",
+        "latest_at": "2026-12-23T03:31:55.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-19T02:13:45.000Z",
+        "precision": "exact"
+      }
+    ],
+    "provisional_weeks": null,
+    "latest_release_at": null,
+    "evidence_status": "complete",
+    "baseline_completed_at": "2026-12-23T04:06:02.347Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "dd2681c13b5971ef2414819f2358bd6143888b9e"
+  },
+  "community": {
+    "stars_count": 0,
+    "forks_count": 0,
+    "watchers_count": 0,
+    "aggregate": 0
+  },
+  "license": {
+    "status": "osi-approved",
+    "spdx_id": "AGPL-3.0",
+    "source_path": "LICENSE"
+  },
+  "refreshed_at": "2026-12-23T04:06:02.347Z",
+  "stale_since": null,
+  "contributors": {
+    "accounts": [],
+    "method": "merged-pull-requests",
+    "baseline_completed_at": "2026-12-23T04:06:02.347Z",
+    "scan": null,
+    "refreshed_at": "2026-12-23T04:06:02.347Z",
+    "stale_since": null
+  },
+  "activity_scan": null
+}
