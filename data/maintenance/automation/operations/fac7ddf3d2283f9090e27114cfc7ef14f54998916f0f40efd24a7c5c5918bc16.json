@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "fac7ddf3d2283f9090e27114cfc7ef14f54998916f0f40efd24a7c5c5918bc16",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1234743592:cfigure-lumiverse-shutter",
+      "inputDigest": "f6e569a91c18fd06e13250aca945fdd1bcd1cf33328a1652e4903d680d4cfef1",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-27T00:45:07.209Z",
+    "nextEligibleAt": "2026-12-24T13:13:55.152Z",
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "configuration",
+        "reasonCode": "budget-exhausted"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-23T13:13:55.152Z",
+  "completedAt": null
+}
