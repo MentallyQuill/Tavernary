@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "stloft-sillytavern-custommodels",
+  "name": "SillyTavern-CustomModels",
+  "kind": "extension",
+  "summary": "Adds custom model names to SillyTavern's API model dropdowns, including Google AI Studio and Vertex AI, so users can select models that are not listed by default.",
+  "metadata_status": "curated",
+  "source_id": "github-1498969682",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": ["customize-the-interface"],
+  "cataloged_at": "2026-12-23T01:25:33.850Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}

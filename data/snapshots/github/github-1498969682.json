@@ -1,0 +1,60 @@
+{
+  "schema_version": 4,
+  "provider": "github",
+  "source_id": "github-1498969682",
+  "repository": {
+    "id": 1498969682,
+    "owner": "STLoft",
+    "name": "SillyTavern-CustomModels",
+    "url": "https://github.com/STLoft/SillyTavern-CustomModels",
+    "description": "Custom model names for SillyTavern, with Vertex AI dropdown and edit-button restoration.",
+    "default_branch": "master",
+    "head_sha": "bfc110f05b34f8c5e99fd1c57a7d0fcc388b086b",
+    "head_committed_at": "2026-12-16T08:54:42.000Z",
+    "archived": false,
+    "fork": true,
+    "parent": {
+      "id": 885667005,
+      "owner": "LenAnderson",
+      "name": "SillyTavern-CustomModels",
+      "url": "https://github.com/LenAnderson/SillyTavern-CustomModels"
+    },
+    "created_at": "2026-12-16T08:55:03.000Z",
+    "size_kb": 86
+  },
+  "source_health": "healthy",
+  "activity": {
+    "latest_source_activity_at": "2026-12-16T08:54:42.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-16T08:54:42.000Z",
+        "precision": "exact"
+      }
+    ],
+    "provisional_weeks": null,
+    "latest_release_at": null,
+    "evidence_status": "complete",
+    "baseline_completed_at": "2026-12-23T01:25:33.850Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "bfc110f05b34f8c5e99fd1c57a7d0fcc388b086b"
+  },
+  "community": {
+    "stars_count": 0,
+    "forks_count": 0,
+    "watchers_count": 0,
+    "aggregate": 0
+  },
+  "license": { "status": "missing", "spdx_id": null, "source_path": null },
+  "refreshed_at": "2026-12-23T01:25:33.850Z",
+  "stale_since": null,
+  "contributors": {
+    "accounts": [],
+    "method": "merged-pull-requests",
+    "baseline_completed_at": "2026-12-23T01:25:33.850Z",
+    "scan": null,
+    "refreshed_at": "2026-12-23T01:25:33.850Z",
+    "stale_since": null
+  },
+  "activity_scan": null
+}
