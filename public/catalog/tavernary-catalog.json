@@ -7883,6 +7883,150 @@
       }
     },
     {
+      "id": "ambasas2-sloth-memory-books",
+      "name": "sloth-memory-books",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "memory-retrieval",
+      "summary": "Memory Books (Sloth) is a SillyTavern extension that collects roleplay memories, maintains story context, and manages memory lorebooks, offering Sloth and Original modes with built-in guides.",
+      "canonicalUrl": "https://github.com/AmbasaS2/sloth-memory-books",
+      "catalogedAt": "2026-12-23T01:24:01.938Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "maintain-long-term-memory",
+          "label": "Maintain long-term memory",
+          "description": "Preserve and recall important information across long chats or separate sessions.",
+          "facet": "goal"
+        },
+        {
+          "id": "manage-lorebooks",
+          "label": "Manage lorebooks",
+          "description": "Organize, edit, inspect, activate, or synchronize lorebook and World Info entries.",
+          "facet": "goal"
+        },
+        {
+          "id": "preserve-story-continuity",
+          "label": "Preserve story continuity",
+          "description": "Keep facts, canon, timelines, and narrative details consistent over time.",
+          "facet": "goal"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "a7a44aceb758c8cff25e0a02a9f1d29a7392ccb7",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "AmbasaS2"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-22T23:43:41.000Z",
+        "activeWeeks12": 0,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 7591,
+      "license": {
+        "status": "osi-approved",
+        "label": "AGPL-3.0",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T01:24:01.938Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/AmbasaS2/sloth-memory-books.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "sloth-memory-books"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "sloth-memory-books"
+        ],
+        "aliases": [],
+        "source": [
+          "ambasas2-sloth-memory-books",
+          "github-1506856238",
+          "AmbasaS2/sloth-memory-books",
+          "https://github.com/AmbasaS2/sloth-memory-books"
+        ],
+        "summary": [
+          "Memory Books (Sloth) is a SillyTavern extension that collects roleplay memories, maintains story context, and manages memory lorebooks, offering Sloth and Original modes with built-in guides."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Memory and retrieval"
+        ],
+        "tags": [
+          "Maintain long-term memory",
+          "durable memory",
+          "persistent memory",
+          "remember across chats",
+          "Manage lorebooks",
+          "World Info management",
+          "worldbook organization",
+          "loredeck management",
+          "Preserve story continuity",
+          "continuity tracking",
+          "canon consistency",
+          "story coherence"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "AmbasaS2"
+        ],
+        "relationships": []
+      }
+    },
+    {
       "id": "amiantos-writers-guild",
       "name": "writers-guild",
       "kind": "frontend",
@@ -11675,6 +11819,238 @@
           "SirEdvin"
         ],
         "relationships": []
+      }
+    },
+    {
+      "id": "asdfghjklkjhgffdsa-switter",
+      "name": "Switter",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "character-worldbuilding",
+      "summary": "Switter is a SillyTavern extension that provides a character SNS experience for SillyTavern characters without requiring a server.",
+      "canonicalUrl": "https://github.com/asdfghjklkjhgffdsa/Switter",
+      "catalogedAt": "2026-12-23T01:25:43.142Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "74f15c5a083104d23675d3460489e1358b0f1eec",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "asdfghjklkjhgffdsa"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-21T16:46:27.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 1
+      },
+      "repositorySizeKb": 548,
+      "license": {
+        "status": "osi-approved",
+        "label": "AGPL-3.0",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T01:25:43.142Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/asdfghjklkjhgffdsa/Switter.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "Switter"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "Switter"
+        ],
+        "aliases": [],
+        "source": [
+          "asdfghjklkjhgffdsa-switter",
+          "github-1498524744",
+          "asdfghjklkjhgffdsa/Switter",
+          "https://github.com/asdfghjklkjhgffdsa/Switter"
+        ],
+        "summary": [
+          "Switter is a SillyTavern extension that provides a character SNS experience for SillyTavern characters without requiring a server."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Character and worldbuilding"
+        ],
+        "tags": [],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "asdfghjklkjhgffdsa"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "id": "atheistengineer-intiface-central-sillytavern-plugin",
+      "name": "Intiface_Central-Sillytavern-plugin",
+      "kind": "extension",
+      "metadataStatus": "provisional",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "A SillyTavern plugin that integrates Intiface Central and Buttplug.io for haptic device interactions during AI roleplay.",
+      "canonicalUrl": "https://github.com/atheistengineer/Intiface_Central-Sillytavern-plugin",
+      "catalogedAt": "2026-12-23T04:06:02.347Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "dd2681c13b5971ef2414819f2358bd6143888b9e",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "atheistengineer"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-23T03:31:55.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 469,
+      "license": {
+        "status": "osi-approved",
+        "label": "AGPL-3.0",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T04:06:02.347Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/atheistengineer/Intiface_Central-Sillytavern-plugin.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "Intiface_Central-Sillytavern-plugin"
+      },
+      "fork": {
+        "parentName": "Intiface Central SillyTavern Plugin",
+        "parentProjectId": "enclave0775-intiface-central-sillytavern-plugin",
+        "parentUrl": null,
+        "status": "published"
+      },
+      "search": {
+        "title": [
+          "Intiface_Central-Sillytavern-plugin"
+        ],
+        "aliases": [],
+        "source": [
+          "atheistengineer-intiface-central-sillytavern-plugin",
+          "github-1506118665",
+          "atheistengineer/Intiface_Central-Sillytavern-plugin",
+          "https://github.com/atheistengineer/Intiface_Central-Sillytavern-plugin"
+        ],
+        "summary": [
+          "A SillyTavern plugin that integrates Intiface Central and Buttplug.io for haptic device interactions during AI roleplay."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "atheistengineer"
+        ],
+        "relationships": [
+          "Intiface Central SillyTavern Plugin",
+          "enclave0775-intiface-central-sillytavern-plugin"
+        ]
       }
     },
     {
@@ -25868,6 +26244,126 @@
           "chatsi-svg"
         ],
         "relationships": []
+      }
+    },
+    {
+      "id": "chatsi-svg-st-superobjective-kr",
+      "name": "ST-SuperObjective-KR",
+      "kind": "extension",
+      "metadataStatus": "provisional",
+      "sourceStatus": "healthy",
+      "primaryFunction": "rpg-systems",
+      "summary": "A major enhancement and partial rewrite of the existing Objective extension for SillyTavern.",
+      "canonicalUrl": "https://github.com/chatsi-svg/ST-SuperObjective-KR",
+      "catalogedAt": "2026-12-23T03:22:58.925Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "df43c5664692f87916867c508380be4c43412c72",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "chatsi-svg"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-22T08:19:36.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 504,
+      "license": {
+        "status": "osi-approved",
+        "label": "AGPL-3.0",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T03:22:58.925Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/chatsi-svg/ST-SuperObjective-KR.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "ST-SuperObjective-KR"
+      },
+      "fork": {
+        "parentName": "ST SuperObjective",
+        "parentProjectId": "forgottenglory-st-superobjective",
+        "parentUrl": null,
+        "status": "published"
+      },
+      "search": {
+        "title": [
+          "ST-SuperObjective-KR"
+        ],
+        "aliases": [],
+        "source": [
+          "chatsi-svg-st-superobjective-kr",
+          "github-1504385463",
+          "chatsi-svg/ST-SuperObjective-KR",
+          "https://github.com/chatsi-svg/ST-SuperObjective-KR"
+        ],
+        "summary": [
+          "A major enhancement and partial rewrite of the existing Objective extension for SillyTavern."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "RPG systems and suites"
+        ],
+        "tags": [],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "chatsi-svg"
+        ],
+        "relationships": [
+          "ST SuperObjective",
+          "forgottenglory-st-superobjective"
+        ]
       }
     },
     {
@@ -45936,6 +46432,148 @@
       }
     },
     {
+      "id": "fruitshelf1-givememycache",
+      "name": "givememycache",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "developer-infrastructure",
+      "summary": "A SillyTavern extension that shows the cache hit rate for each reply, and helps identify what changed and why a response was cached anew when the number drops.",
+      "canonicalUrl": "https://github.com/fruitshelf1/givememycache",
+      "catalogedAt": "2026-12-23T01:26:35.953Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "inspect-prompts-and-generations",
+          "label": "Inspect prompts and generations",
+          "description": "View, diagnose, validate, or debug the exact inputs and outputs of model calls.",
+          "facet": "goal"
+        },
+        {
+          "id": "monitor-token-usage-and-cost",
+          "label": "Monitor token usage and cost",
+          "description": "Measure, visualize, budget, or report model token consumption and spending.",
+          "facet": "goal"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "afc6f694c2ed1140c7237cd486d6bc23285d28c8",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "fruitshelf1"
+        },
+        "contributors": [
+          {
+            "provider": "github",
+            "login": "claude",
+            "botOrAi": true
+          }
+        ],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-22T15:39:55.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 346,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T01:26:35.953Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/fruitshelf1/givememycache.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "givememycache"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "givememycache"
+        ],
+        "aliases": [],
+        "source": [
+          "fruitshelf1-givememycache",
+          "github-1501726341",
+          "fruitshelf1/givememycache",
+          "https://github.com/fruitshelf1/givememycache"
+        ],
+        "summary": [
+          "A SillyTavern extension that shows the cache hit rate for each reply, and helps identify what changed and why a response was cached anew when the number drops."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Developer infrastructure"
+        ],
+        "tags": [
+          "Inspect prompts and generations",
+          "prompt inspection",
+          "generation diagnostics",
+          "review validation",
+          "request debugging",
+          "Monitor token usage and cost",
+          "usage analytics",
+          "cost tracking",
+          "token statistics"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "fruitshelf1",
+          "claude"
+        ],
+        "relationships": []
+      }
+    },
+    {
       "id": "furitaocanon-sillytavern-personas",
       "name": "SillyTavern Personas",
       "kind": "extension",
@@ -56084,6 +56722,130 @@
       }
     },
     {
+      "id": "illililillliii-copilot-usage",
+      "name": "Copilot-Usage",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "Unofficial SillyTavern extension that reads GitHub Copilot usage from a running copilot-api without a server plugin, showing daily usage and monthly rate in one line above the chat input.",
+      "canonicalUrl": "https://github.com/IllIlIlIlllIII/Copilot-Usage",
+      "catalogedAt": "2026-12-23T01:26:34.699Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "monitor-token-usage-and-cost",
+          "label": "Monitor token usage and cost",
+          "description": "Measure, visualize, budget, or report model token consumption and spending.",
+          "facet": "goal"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "7c3b4c93197244ec4e0bdb5ba69cf53a676dbee1",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "IllIlIlIlllIII"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-19T00:22:09.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 194,
+      "license": {
+        "status": "osi-approved",
+        "label": "MIT",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T01:26:34.699Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/IllIlIlIlllIII/Copilot-Usage.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "Copilot-Usage"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "Copilot-Usage"
+        ],
+        "aliases": [],
+        "source": [
+          "illililillliii-copilot-usage",
+          "github-1500536386",
+          "IllIlIlIlllIII/Copilot-Usage",
+          "https://github.com/IllIlIlIlllIII/Copilot-Usage"
+        ],
+        "summary": [
+          "Unofficial SillyTavern extension that reads GitHub Copilot usage from a running copilot-api without a server plugin, showing daily usage and monthly rate in one line above the chat input."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [
+          "Monitor token usage and cost",
+          "usage analytics",
+          "cost tracking",
+          "token statistics"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "IllIlIlIlllIII"
+        ],
+        "relationships": []
+      }
+    },
+    {
       "id": "inspectorcaracal-sillytavern-rememory",
       "name": "SillyTavern ReMemory",
       "kind": "extension",
@@ -64563,7 +65325,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-26T17:53:34.615Z",
+      "refreshedAt": "2026-12-23T03:51:00.466Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -91580,6 +92342,125 @@
         "compatibility": [],
         "maintainers": [
           "p08dev"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "id": "pabicori-keyring",
+      "name": "Keyring",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "Keyring is a SillyTavern extension by pabicori, installed from its GitHub repository; after updating, users refresh and open Keyring in extension settings, running in an HTTPS or localhost environment.",
+      "canonicalUrl": "https://github.com/pabicori/Keyring",
+      "catalogedAt": "2026-12-23T03:22:45.876Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "718708479fd7f71b376b4dc5bdaa589cfd25abea",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "pabicori"
+        },
+        "contributors": [
+          {
+            "provider": "github",
+            "login": "IllIlIlIlllIII",
+            "botOrAi": false
+          }
+        ],
+        "humanContributorCount": 1,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-22T07:21:04.000Z",
+        "activeWeeks12": 0,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 146,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T03:22:45.876Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/pabicori/Keyring.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "Keyring"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "Keyring"
+        ],
+        "aliases": [],
+        "source": [
+          "pabicori-keyring",
+          "github-1504970332",
+          "pabicori/Keyring",
+          "https://github.com/pabicori/Keyring"
+        ],
+        "summary": [
+          "Keyring is a SillyTavern extension by pabicori, installed from its GitHub repository; after updating, users refresh and open Keyring in extension settings, running in an HTTPS or localhost environment."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "pabicori",
+          "IllIlIlIlllIII"
         ],
         "relationships": []
       }
@@ -126249,6 +127130,138 @@
       }
     },
     {
+      "id": "stloft-sillytavern-custommodels",
+      "name": "SillyTavern-CustomModels",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "Adds custom model names to SillyTavern's API model dropdowns, including Google AI Studio and Vertex AI, so users can select models that are not listed by default.",
+      "canonicalUrl": "https://github.com/STLoft/SillyTavern-CustomModels",
+      "catalogedAt": "2026-12-23T01:25:33.850Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "customize-the-interface",
+          "label": "Customize the interface",
+          "description": "Change themes, fonts, layouts, controls, panels, or other interface presentation.",
+          "facet": "goal"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "bfc110f05b34f8c5e99fd1c57a7d0fcc388b086b",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "STLoft"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-16T08:54:42.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 86,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T01:25:33.850Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/STLoft/SillyTavern-CustomModels.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "SillyTavern-CustomModels"
+      },
+      "fork": {
+        "parentName": "SillyTavern-CustomModels",
+        "parentProjectId": "lenanderson-sillytavern-custommodels",
+        "parentUrl": null,
+        "status": "published"
+      },
+      "search": {
+        "title": [
+          "SillyTavern-CustomModels"
+        ],
+        "aliases": [],
+        "source": [
+          "stloft-sillytavern-custommodels",
+          "github-1498969682",
+          "STLoft/SillyTavern-CustomModels",
+          "https://github.com/STLoft/SillyTavern-CustomModels"
+        ],
+        "summary": [
+          "Adds custom model names to SillyTavern's API model dropdowns, including Google AI Studio and Vertex AI, so users can select models that are not listed by default."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [
+          "Customize the interface",
+          "interface theming",
+          "layout customization",
+          "UI personalization"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "STLoft"
+        ],
+        "relationships": [
+          "SillyTavern-CustomModels",
+          "lenanderson-sillytavern-custommodels"
+        ]
+      }
+    },
+    {
       "id": "subzero5544-favorites-carousel",
       "name": "Favorites Carousel",
       "kind": "extension",
@@ -133949,6 +134962,118 @@
       }
     },
     {
+      "id": "vatip13-spec-nanogpt-quota",
+      "name": "NanoGPT-Quota",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "A SillyTavern extension for managing NanoGPT subscriptions, letting users track and control their NanoGPT service subscription and quota from within the frontend.",
+      "canonicalUrl": "https://github.com/vatip13-spec/NanoGPT-Quota",
+      "catalogedAt": "2026-12-23T03:23:32.754Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "782e769895ccec982590bf0f46f9e9dc1cf6d2fd",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "vatip13-spec"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-22T05:08:31.000Z",
+        "activeWeeks12": 0,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 12,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T03:23:32.754Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/vatip13-spec/NanoGPT-Quota.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "NanoGPT-Quota"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "NanoGPT-Quota"
+        ],
+        "aliases": [],
+        "source": [
+          "vatip13-spec-nanogpt-quota",
+          "github-1506565352",
+          "vatip13-spec/NanoGPT-Quota",
+          "https://github.com/vatip13-spec/NanoGPT-Quota"
+        ],
+        "summary": [
+          "A SillyTavern extension for managing NanoGPT subscriptions, letting users track and control their NanoGPT service subscription and quota from within the frontend."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "vatip13-spec"
+        ],
+        "relationships": []
+      }
+    },
+    {
       "id": "vatip13-spec-sillytavern-minesweeper",
       "name": "sillytavern-minesweeper",
       "kind": "extension",
@@ -134088,6 +135213,118 @@
         ],
         "summary": [
           "Classic Minesweeper for SillyTavern README states this standalone extension offers light play while waiting for generation responses, using no API and never touching chat, character, or RP content."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "vatip13-spec"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "id": "vatip13-spec-st-chat-guard",
+      "name": "st-chat-guard",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "Chat Guard (st-chat-guard) is a standalone extension for SillyTavern that works independently of themes, generation APIs, and server plugins.",
+      "canonicalUrl": "https://github.com/vatip13-spec/st-chat-guard",
+      "catalogedAt": "2026-12-23T03:22:21.518Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "9d502f025cab0d311d7c011cf1b4e6688b425f60",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "vatip13-spec"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-21T12:11:07.000Z",
+        "activeWeeks12": 2,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 36,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T03:22:21.518Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/vatip13-spec/st-chat-guard.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "st-chat-guard"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "st-chat-guard"
+        ],
+        "aliases": [],
+        "source": [
+          "vatip13-spec-st-chat-guard",
+          "github-1481793713",
+          "vatip13-spec/st-chat-guard",
+          "https://github.com/vatip13-spec/st-chat-guard"
+        ],
+        "summary": [
+          "Chat Guard (st-chat-guard) is a standalone extension for SillyTavern that works independently of themes, generation APIs, and server plugins."
         ],
         "kind": [
           "extension"
@@ -144312,6 +145549,520 @@
       }
     },
     {
+      "id": "zpdl2331-cyber-st-character-sommelier",
+      "name": "st-character-sommelier",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "character-worldbuilding",
+      "summary": "Character Sommelier is a SillyTavern extension that identifies a character's flavor at a glance, remodels character sheets and relationships with AI, pairs tailored personas, and translates greetings.",
+      "canonicalUrl": "https://github.com/zpdl2331-cyber/st-character-sommelier",
+      "catalogedAt": "2026-12-23T01:26:31.757Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "manage-characters-and-personas",
+          "label": "Manage characters and personas",
+          "description": "Edit, switch, organize, or evolve characters, personas, and their identity fields.",
+          "facet": "goal"
+        },
+        {
+          "id": "translate-roleplay-content",
+          "label": "Translate roleplay content",
+          "description": "Translate chats, cards, lore, prompts, or other roleplay material between languages.",
+          "facet": "goal"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "63e6a0dcfc9183f075a792215a3066c714fde1ad",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "zpdl2331-cyber"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-19T14:30:44.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 114,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T01:26:31.757Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/zpdl2331-cyber/st-character-sommelier.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "st-character-sommelier"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "st-character-sommelier"
+        ],
+        "aliases": [],
+        "source": [
+          "zpdl2331-cyber-st-character-sommelier",
+          "github-1503237033",
+          "zpdl2331-cyber/st-character-sommelier",
+          "https://github.com/zpdl2331-cyber/st-character-sommelier"
+        ],
+        "summary": [
+          "Character Sommelier is a SillyTavern extension that identifies a character's flavor at a glance, remodels character sheets and relationships with AI, pairs tailored personas, and translates greetings."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Character and worldbuilding"
+        ],
+        "tags": [
+          "Manage characters and personas",
+          "persona management",
+          "character management",
+          "identity management",
+          "Translate roleplay content",
+          "chat translation",
+          "AI translation",
+          "translate messages"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "zpdl2331-cyber"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "id": "zpdl2331-cyber-st-extension-manager",
+      "name": "st-extension-manager",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "An all-in-one extension manager for SillyTavern that opens in about a second, helping users stop wondering which extension did what by providing quick access to their installed extensions.",
+      "canonicalUrl": "https://github.com/zpdl2331-cyber/st-extension-manager",
+      "catalogedAt": "2026-12-23T03:23:28.644Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "5c50ba2aa758b0b6817d5539e4c19f308fab1410",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "zpdl2331-cyber"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-21T19:38:44.000Z",
+        "activeWeeks12": 0,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 139,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T03:23:28.644Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/zpdl2331-cyber/st-extension-manager.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "st-extension-manager"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "st-extension-manager"
+        ],
+        "aliases": [],
+        "source": [
+          "zpdl2331-cyber-st-extension-manager",
+          "github-1506028868",
+          "zpdl2331-cyber/st-extension-manager",
+          "https://github.com/zpdl2331-cyber/st-extension-manager"
+        ],
+        "summary": [
+          "An all-in-one extension manager for SillyTavern that opens in about a second, helping users stop wondering which extension did what by providing quick access to their installed extensions."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "zpdl2331-cyber"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "id": "zpdl2331-cyber-st-favorite-scrapbook",
+      "name": "st-favorite-scrapbook",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "memory-retrieval",
+      "summary": "A SillyTavern extension that saves favorite lines and memories with a character into a dated year-month-day chronicle, with a flashback viewer that recalls surrounding context from past chats and PC-to-phone auto sync.",
+      "canonicalUrl": "https://github.com/zpdl2331-cyber/st-favorite-scrapbook",
+      "catalogedAt": "2026-12-23T03:22:43.545Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "move-and-back-up-data",
+          "label": "Move and back up data",
+          "description": "Import, export, synchronize, migrate, restore, or back up roleplay data.",
+          "facet": "goal"
+        },
+        {
+          "id": "organize-chats-and-messages",
+          "label": "Organize chats and messages",
+          "description": "Search, group, bookmark, browse, archive, or navigate conversations and messages.",
+          "facet": "goal"
+        },
+        {
+          "id": "persistent-state",
+          "label": "Persistent state",
+          "description": "Stores structured state that survives turns, chats, sessions, or application restarts.",
+          "facet": "trait"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "662360e6e0b80ceb7f253f371253826cd312e368",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "zpdl2331-cyber"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-23T01:08:54.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 1164,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T03:22:43.545Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/zpdl2331-cyber/st-favorite-scrapbook.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "st-favorite-scrapbook"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "st-favorite-scrapbook"
+        ],
+        "aliases": [],
+        "source": [
+          "zpdl2331-cyber-st-favorite-scrapbook",
+          "github-1503372704",
+          "zpdl2331-cyber/st-favorite-scrapbook",
+          "https://github.com/zpdl2331-cyber/st-favorite-scrapbook"
+        ],
+        "summary": [
+          "A SillyTavern extension that saves favorite lines and memories with a character into a dated year-month-day chronicle, with a flashback viewer that recalls surrounding context from past chats and PC-to-phone auto sync."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Memory and retrieval"
+        ],
+        "tags": [
+          "Move and back up data",
+          "data portability",
+          "backup and restore",
+          "import and export",
+          "Organize chats and messages",
+          "chat organization",
+          "message bookmarks",
+          "conversation search",
+          "Persistent state",
+          "durable state",
+          "state persistence",
+          "cross-session state"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "zpdl2331-cyber"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "id": "zpdl2331-cyber-st-fresh-reroll",
+      "name": "st-fresh-reroll",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "generation-reasoning",
+      "summary": "Lightweight SillyTavern extension that breaks the AI server's prompt cache only when rerolling or swiping, so each attempt regenerates from a clean state and returns fresher, less repetitive replies.",
+      "canonicalUrl": "https://github.com/zpdl2331-cyber/st-fresh-reroll",
+      "catalogedAt": "2026-12-23T03:22:50.385Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "increase-narrative-variety",
+          "label": "Increase narrative variety",
+          "description": "Reduce repetition and introduce fresh actions, beats, twists, or response patterns.",
+          "facet": "goal"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "b5262eaba5a7a6d1adad7bde316cdf43321375e7",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "zpdl2331-cyber"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-20T18:19:05.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 26,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T03:22:50.385Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/zpdl2331-cyber/st-fresh-reroll.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "st-fresh-reroll"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "st-fresh-reroll"
+        ],
+        "aliases": [],
+        "source": [
+          "zpdl2331-cyber-st-fresh-reroll",
+          "github-1504569745",
+          "zpdl2331-cyber/st-fresh-reroll",
+          "https://github.com/zpdl2331-cyber/st-fresh-reroll"
+        ],
+        "summary": [
+          "Lightweight SillyTavern extension that breaks the AI server's prompt cache only when rerolling or swiping, so each attempt regenerates from a clean state and returns fresher, less repetitive replies."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Generation and reasoning"
+        ],
+        "tags": [
+          "Increase narrative variety",
+          "prevent repetition",
+          "plot variety",
+          "response diversity"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "zpdl2331-cyber"
+        ],
+        "relationships": []
+      }
+    },
+    {
       "id": "zpdl2331-cyber-st-keyboard-guard",
       "name": "st-keyboard-guard",
       "kind": "extension",
@@ -144411,6 +146162,118 @@
         ],
         "primaryFunction": [
           "Interface and workflow"
+        ],
+        "tags": [],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "zpdl2331-cyber"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "id": "zpdl2331-cyber-st-model-comparator",
+      "name": "st-model-comparator",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "generation-reasoning",
+      "summary": "A SillyTavern extension that sends the same scene to multiple AI models at once, then compares their replies side by side, breaking down differences in dialogue, style, and expression through tables and quote cards.",
+      "canonicalUrl": "https://github.com/zpdl2331-cyber/st-model-comparator",
+      "catalogedAt": "2026-12-23T01:26:12.391Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "73dbe407590fbd21c8ab9cabd7c504f9e04e2392",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "zpdl2331-cyber"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-19T14:30:44.000Z",
+        "activeWeeks12": 1,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 103,
+      "license": {
+        "status": "missing",
+        "label": "Missing",
+        "tooltip": "No license file was found in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-23T01:26:12.391Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/zpdl2331-cyber/st-model-comparator.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "st-model-comparator"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "st-model-comparator"
+        ],
+        "aliases": [],
+        "source": [
+          "zpdl2331-cyber-st-model-comparator",
+          "github-1503241672",
+          "zpdl2331-cyber/st-model-comparator",
+          "https://github.com/zpdl2331-cyber/st-model-comparator"
+        ],
+        "summary": [
+          "A SillyTavern extension that sends the same scene to multiple AI models at once, then compares their replies side by side, breaking down differences in dialogue, style, and expression through tables and quote cards."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Generation and reasoning"
         ],
         "tags": [],
         "frontends": [
@@ -202034,7 +203897,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-26T17:53:34.615Z",
+            "refreshedAt": "2026-12-23T03:51:00.466Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -216265,7 +218128,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-26T17:53:34.615Z",
+            "refreshedAt": "2026-12-23T03:51:00.466Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
