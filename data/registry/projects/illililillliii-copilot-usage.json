@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "illililillliii-copilot-usage",
+  "name": "Copilot-Usage",
+  "kind": "extension",
+  "summary": "Unofficial SillyTavern extension that reads GitHub Copilot usage from a running copilot-api without a server plugin, showing daily usage and monthly rate in one line above the chat input.",
+  "metadata_status": "curated",
+  "source_id": "github-1500536386",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": ["monitor-token-usage-and-cost"],
+  "cataloged_at": "2026-12-23T01:26:34.699Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
