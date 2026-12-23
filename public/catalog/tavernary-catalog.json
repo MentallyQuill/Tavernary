@@ -60781,7 +60781,7 @@
         "state": "teal",
         "riskLevel": "low",
         "freshness": "stale",
-        "currentSha": "abec8e73025282f050a2f2935ef33bc8ee9e418a",
+        "currentSha": "54e80d552c752a56c04e8f1ca3e0d3633727bedc",
         "report": {
           "reportId": "2bdf55c78d47dc8cff9f2037b981ed6d49f97f731a3cc089b27614af0e4e5ff7",
           "riskLevel": "low",
@@ -61253,40 +61253,40 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-24T02:14:52.000Z",
+        "latestSourceActivityAt": "2026-12-21T01:09:31.000Z",
         "activeWeeks12": 5,
         "weeklyActivity": [
-          true,
-          false,
-          true,
-          false,
           false,
           false,
           true,
-          true,
-          true,
           false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
           false,
           false
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
-      "latestReleaseAt": "2026-11-24T02:17:07.000Z",
+      "latestReleaseAt": "2026-12-21T01:09:59.000Z",
       "community": {
         "stars": 13,
-        "forks": 2,
+        "forks": 3,
         "watchers": 1,
-        "aggregate": 16
+        "aggregate": 17
       },
-      "repositorySizeKb": 594,
+      "repositorySizeKb": 714,
       "license": {
         "status": "missing",
         "label": "Missing",
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T02:12:21.451Z",
+      "refreshedAt": "2026-12-23T15:08:43.352Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -127401,7 +127401,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T06:00:40.213Z",
+      "refreshedAt": "2026-12-23T15:08:17.825Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -127985,7 +127985,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T02:11:50.475Z",
+      "refreshedAt": "2026-12-23T15:08:09.852Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -140423,7 +140423,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T02:39:33.134Z",
+      "refreshedAt": "2026-12-23T15:09:16.726Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -157898,7 +157898,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T06:00:40.213Z",
+            "refreshedAt": "2026-12-23T15:08:17.825Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -308185,7 +308185,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T02:39:33.134Z",
+            "refreshedAt": "2026-12-23T15:09:16.726Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -344150,7 +344150,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T02:39:33.134Z",
+            "refreshedAt": "2026-12-23T15:09:16.726Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
