@@ -24483,7 +24483,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T00:45:07.209Z",
+      "refreshedAt": "2026-12-23T15:07:24.978Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -46165,10 +46165,10 @@
       },
       "latestReleaseAt": "2025-03-17T21:06:29.000Z",
       "community": {
-        "stars": 38,
-        "forks": 7,
-        "watchers": 4,
-        "aggregate": 49
+        "stars": 40,
+        "forks": 8,
+        "watchers": 3,
+        "aggregate": 51
       },
       "repositorySizeKb": 225,
       "license": {
@@ -46177,7 +46177,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T02:08:51.056Z",
+      "refreshedAt": "2026-12-23T15:07:47.479Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -54077,7 +54077,7 @@
         "state": "teal",
         "riskLevel": "low",
         "freshness": "stale",
-        "currentSha": "821bdc0ee78436f99b64baa53ea024f05bdbdb5e",
+        "currentSha": "fe481d9572efdf62ae1a6bf4487a7011b8e6191d",
         "report": {
           "reportId": "4de50e2dfaedd32d653628919a6fbd2eed4936a0d8339b42bdf63e578efa6fd1",
           "riskLevel": "low",
@@ -54161,40 +54161,40 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-15T12:50:00.000Z",
-        "activeWeeks12": 5,
+        "latestSourceActivityAt": "2026-12-15T10:11:08.000Z",
+        "activeWeeks12": 6,
         "weeklyActivity": [
-          true,
-          true,
-          true,
           false,
+          true,
           true,
           false,
           true,
           false,
+          true,
           false,
           false,
           false,
-          false
+          true,
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 43,
+        "stars": 46,
         "forks": 7,
         "watchers": 0,
-        "aggregate": 50
+        "aggregate": 53
       },
-      "repositorySizeKb": 2913,
+      "repositorySizeKb": 3575,
       "license": {
         "status": "osi-approved",
         "label": "MIT",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T02:09:17.642Z",
+      "refreshedAt": "2026-12-23T15:08:17.593Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -104689,10 +104689,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 40,
-        "forks": 3,
-        "watchers": 2,
-        "aggregate": 45
+        "stars": 47,
+        "forks": 4,
+        "watchers": 1,
+        "aggregate": 52
       },
       "repositorySizeKb": 19367,
       "license": {
@@ -104701,7 +104701,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T00:44:18.608Z",
+      "refreshedAt": "2026-12-23T15:08:45.191Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -136151,8 +136151,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "28014af455de6c27e0d80e5e91bf529ea4397fc8",
+        "freshness": "stale",
+        "currentSha": "af4d6b5eba52f4a11d7d326ffe9410da26cddec9",
         "report": {
           "reportId": "b51b3d57e0b5fd72f73b991f7af6bf8dfd0c69995f617a90aa374e3c564f0591",
           "riskLevel": "low",
@@ -136407,13 +136407,19 @@
           "provider": "github",
           "login": "vevan"
         },
-        "contributors": [],
-        "humanContributorCount": 0,
+        "contributors": [
+          {
+            "provider": "github",
+            "login": "cursoragent",
+            "botOrAi": false
+          }
+        ],
+        "humanContributorCount": 1,
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-10-29T15:57:23.000Z",
-        "activeWeeks12": 2,
+        "latestSourceActivityAt": "2026-12-23T06:27:16.000Z",
+        "activeWeeks12": 4,
         "weeklyActivity": [
           false,
           false,
@@ -136425,8 +136431,8 @@
           false,
           false,
           false,
-          false,
-          false
+          true,
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
@@ -136438,14 +136444,14 @@
         "watchers": 0,
         "aggregate": 9
       },
-      "repositorySizeKb": 13640,
+      "repositorySizeKb": 12988,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T02:11:46.148Z",
+      "refreshedAt": "2026-12-23T15:08:41.628Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -136475,7 +136481,8 @@
         ],
         "compatibility": [],
         "maintainers": [
-          "vevan"
+          "vevan",
+          "cursoragent"
         ],
         "relationships": []
       }
@@ -241119,7 +241126,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T00:45:07.209Z",
+            "refreshedAt": "2026-12-23T15:07:24.978Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -264843,10 +264850,10 @@
             },
             "latestReleaseAt": "2025-03-17T21:06:29.000Z",
             "community": {
-              "stars": 38,
-              "forks": 7,
-              "watchers": 4,
-              "aggregate": 49
+              "stars": 40,
+              "forks": 8,
+              "watchers": 3,
+              "aggregate": 51
             },
             "repositorySizeKb": 225,
             "license": {
@@ -264855,7 +264862,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T02:08:51.056Z",
+            "refreshedAt": "2026-12-23T15:07:47.479Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -293790,10 +293797,10 @@
             },
             "latestReleaseAt": "2025-03-17T21:06:29.000Z",
             "community": {
-              "stars": 38,
-              "forks": 7,
-              "watchers": 4,
-              "aggregate": 49
+              "stars": 40,
+              "forks": 8,
+              "watchers": 3,
+              "aggregate": 51
             },
             "repositorySizeKb": 225,
             "license": {
@@ -293802,7 +293809,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T02:08:51.056Z",
+            "refreshedAt": "2026-12-23T15:07:47.479Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -347817,10 +347824,10 @@
             },
             "latestReleaseAt": "2025-03-17T21:06:29.000Z",
             "community": {
-              "stars": 38,
-              "forks": 7,
-              "watchers": 4,
-              "aggregate": 49
+              "stars": 40,
+              "forks": 8,
+              "watchers": 3,
+              "aggregate": 51
             },
             "repositorySizeKb": 225,
             "license": {
@@ -347829,7 +347836,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T02:08:51.056Z",
+            "refreshedAt": "2026-12-23T15:07:47.479Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
