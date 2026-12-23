@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "zpdl2331-cyber-st-model-comparator",
+  "name": "st-model-comparator",
+  "kind": "extension",
+  "summary": "A SillyTavern extension that sends the same scene to multiple AI models at once, then compares their replies side by side, breaking down differences in dialogue, style, and expression through tables and quote cards.",
+  "metadata_status": "curated",
+  "source_id": "github-1503241672",
+  "frontends": ["sillytavern"],
+  "primary_function": "generation-reasoning",
+  "tags": [],
+  "cataloged_at": "2026-12-23T01:26:12.391Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
