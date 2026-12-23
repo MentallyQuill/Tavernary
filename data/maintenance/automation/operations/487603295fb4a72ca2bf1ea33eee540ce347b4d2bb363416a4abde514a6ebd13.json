@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "487603295fb4a72ca2bf1ea33eee540ce347b4d2bb363416a4abde514a6ebd13",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1338469080:mentallyquill-tavernarycompanion",
+      "inputDigest": "47a86d223957f1969f264bc315c98b2fde377eede2f6e69ad6d10b3d8cb5fe88",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-26T22:37:49.418Z",
+    "nextEligibleAt": null,
+    "expectedSha": "4c268cbc20333cedc7107cfdfcc5987208b44840",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-23T01:14:57.609Z",
+  "completedAt": null
+}
