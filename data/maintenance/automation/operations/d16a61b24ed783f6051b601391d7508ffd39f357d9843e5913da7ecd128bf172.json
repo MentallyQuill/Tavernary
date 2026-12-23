@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "d16a61b24ed783f6051b601391d7508ffd39f357d9843e5913da7ecd128bf172",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1506565352:vatip13-spec-nanogpt-quota",
+      "inputDigest": "b92801ec9a5532a6514c3159b30132ff015e02ad6b25acca674e68c1a52d6d7d",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-23T03:23:32.754Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "superseded",
+        "reasonCode": "input-superseded"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-23T04:59:02.687Z",
+  "completedAt": null
+}
