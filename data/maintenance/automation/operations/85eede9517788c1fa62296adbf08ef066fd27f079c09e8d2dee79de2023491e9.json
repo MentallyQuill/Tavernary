@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "85eede9517788c1fa62296adbf08ef066fd27f079c09e8d2dee79de2023491e9",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1383252515:keepsanity-sillytavern-trace",
+      "inputDigest": "3959def3143790e9c114a5e1a8f11dc8f8cae97126751c44b413aa636cff6390",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-16T18:13:46.822Z",
+    "nextEligibleAt": null,
+    "expectedSha": "981d7bcbf6ed3e8faa6275f2f7fa8fba33fc0438",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-23T03:15:22.583Z",
+  "completedAt": null
+}
