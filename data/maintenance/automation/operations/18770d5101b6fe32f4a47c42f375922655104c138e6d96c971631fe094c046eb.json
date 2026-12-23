@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "18770d5101b6fe32f4a47c42f375922655104c138e6d96c971631fe094c046eb",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1382809106:dulgadurbit-sillycanvas",
+      "inputDigest": "9dcedb0f1b5a92764fd078098aa4f4067597b69adea9b07eaa0db3e860b6af8e",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-26T18:45:49.251Z",
+    "nextEligibleAt": null,
+    "expectedSha": "4c268cbc20333cedc7107cfdfcc5987208b44840",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-23T01:14:57.609Z",
+  "completedAt": null
+}
