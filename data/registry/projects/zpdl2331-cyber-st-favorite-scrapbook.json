@@ -1,0 +1,24 @@
+{
+  "schema_version": 6,
+  "id": "zpdl2331-cyber-st-favorite-scrapbook",
+  "name": "st-favorite-scrapbook",
+  "kind": "extension",
+  "summary": "A SillyTavern extension that saves favorite lines and memories with a character into a dated year-month-day chronicle, with a flashback viewer that recalls surrounding context from past chats and PC-to-phone auto sync.",
+  "metadata_status": "curated",
+  "source_id": "github-1503372704",
+  "frontends": ["sillytavern"],
+  "primary_function": "memory-retrieval",
+  "tags": [
+    "move-and-back-up-data",
+    "organize-chats-and-messages",
+    "persistent-state"
+  ],
+  "cataloged_at": "2026-12-23T03:22:43.545Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
