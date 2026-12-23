@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "68a71ce68b1bb50b8edacf38514b30af39e2ea70d67eda78af398ed3a8095a08",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1337984621:vatip13-spec-sillytavern-minesweeper",
+      "inputDigest": "5278745c21d3b6637778d6fda04fff41d1e9df1aea9c07702215adb2fa0d0480",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-16T03:08:16.250Z",
+    "nextEligibleAt": null,
+    "expectedSha": "1453ccf1bf975cc1a38fb0dcf8efd2f8c8cfe114",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-23T02:01:13.500Z",
+  "completedAt": null
+}
