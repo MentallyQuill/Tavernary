@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "zpdl2331-cyber-st-extension-manager",
+  "name": "st-extension-manager",
+  "kind": "extension",
+  "summary": "An all-in-one extension manager for SillyTavern that opens in about a second, helping users stop wondering which extension did what by providing quick access to their installed extensions.",
+  "metadata_status": "curated",
+  "source_id": "github-1506028868",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": [],
+  "cataloged_at": "2026-12-23T03:23:28.644Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
