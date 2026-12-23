@@ -1,0 +1,24 @@
+{
+  "schema_version": 6,
+  "id": "ambasas2-sloth-memory-books",
+  "name": "sloth-memory-books",
+  "kind": "extension",
+  "summary": "Memory Books (Sloth) is a SillyTavern extension that collects roleplay memories, maintains story context, and manages memory lorebooks, offering Sloth and Original modes with built-in guides.",
+  "metadata_status": "curated",
+  "source_id": "github-1506856238",
+  "frontends": ["sillytavern"],
+  "primary_function": "memory-retrieval",
+  "tags": [
+    "maintain-long-term-memory",
+    "manage-lorebooks",
+    "preserve-story-continuity"
+  ],
+  "cataloged_at": "2026-12-23T01:24:01.938Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
