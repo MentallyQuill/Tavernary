@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "asdfghjklkjhgffdsa-switter",
+  "name": "Switter",
+  "kind": "extension",
+  "summary": "Switter is a SillyTavern extension that provides a character SNS experience for SillyTavern characters without requiring a server.",
+  "metadata_status": "curated",
+  "source_id": "github-1498524744",
+  "frontends": ["sillytavern"],
+  "primary_function": "character-worldbuilding",
+  "tags": [],
+  "cataloged_at": "2026-12-23T01:25:43.142Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}

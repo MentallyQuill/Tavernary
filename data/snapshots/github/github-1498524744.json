@@ -1,0 +1,66 @@
+{
+  "schema_version": 4,
+  "provider": "github",
+  "source_id": "github-1498524744",
+  "repository": {
+    "id": 1498524744,
+    "owner": "asdfghjklkjhgffdsa",
+    "name": "Switter",
+    "url": "https://github.com/asdfghjklkjhgffdsa/Switter",
+    "description": "SillyTavern 캐릭터 SNS 확장 (서버 없음)",
+    "default_branch": "main",
+    "head_sha": "74f15c5a083104d23675d3460489e1358b0f1eec",
+    "head_committed_at": "2026-12-21T16:46:27.000Z",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "created_at": "2026-12-16T00:26:51.000Z",
+    "size_kb": 548
+  },
+  "source_health": "healthy",
+  "activity": {
+    "latest_source_activity_at": "2026-12-21T16:46:27.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-12-21",
+        "latest_at": "2026-12-21T16:46:27.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-19T00:23:51.000Z",
+        "precision": "exact"
+      }
+    ],
+    "provisional_weeks": null,
+    "latest_release_at": null,
+    "evidence_status": "complete",
+    "baseline_completed_at": "2026-12-23T01:25:43.142Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "74f15c5a083104d23675d3460489e1358b0f1eec"
+  },
+  "community": {
+    "stars_count": 1,
+    "forks_count": 0,
+    "watchers_count": 0,
+    "aggregate": 1
+  },
+  "license": {
+    "status": "osi-approved",
+    "spdx_id": "AGPL-3.0",
+    "source_path": "LICENSE"
+  },
+  "refreshed_at": "2026-12-23T01:25:43.142Z",
+  "stale_since": null,
+  "contributors": {
+    "accounts": [
+      { "login": "asdfghjklkjhgffdsa", "type": "User", "provider": "github" }
+    ],
+    "method": "repository-contributors",
+    "baseline_completed_at": null,
+    "scan": null,
+    "refreshed_at": "2026-12-23T01:25:43.142Z",
+    "stale_since": null
+  },
+  "activity_scan": null
+}
