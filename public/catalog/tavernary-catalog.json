@@ -7085,138 +7085,6 @@
       }
     },
     {
-      "id": "ambasas2-lore-manager",
-      "name": "lore-manager",
-      "kind": "extension",
-      "metadataStatus": "curated",
-      "sourceStatus": "healthy",
-      "primaryFunction": "character-worldbuilding",
-      "summary": "A lightweight SillyTavern fork of Lorebook Manager that reads, searches, edits, and translates lorebooks in a standalone library or the integrated World Info editor, with per-entry injection modes and memory translation.",
-      "canonicalUrl": "https://github.com/AmbasaS2/lore-manager",
-      "catalogedAt": "2026-12-14T03:53:10.122Z",
-      "catalogCohort": "standard",
-      "frontends": [
-        {
-          "id": "sillytavern",
-          "label": "SillyTavern",
-          "description": "Works with the SillyTavern roleplay frontend."
-        }
-      ],
-      "tags": [
-        {
-          "id": "manage-lorebooks",
-          "label": "Manage lorebooks",
-          "description": "Organize, edit, inspect, activate, or synchronize lorebook and World Info entries.",
-          "facet": "goal"
-        }
-      ],
-      "tavernKeeper": {
-        "state": "gray",
-        "riskLevel": null,
-        "freshness": "unassessed",
-        "currentSha": "4a16faff6952a82ca17879fb49ddca31b4d9eb25",
-        "report": null,
-        "history": [],
-        "historyUrl": null
-      },
-      "attribution": {
-        "owner": {
-          "provider": "github",
-          "login": "AmbasaS2"
-        },
-        "contributors": [],
-        "humanContributorCount": 0,
-        "status": "current"
-      },
-      "activity": {
-        "latestSourceActivityAt": "2026-12-14T03:45:10.000Z",
-        "activeWeeks12": 9,
-        "weeklyActivity": [
-          true,
-          true,
-          false,
-          false,
-          true,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true
-        ],
-        "evidenceStatus": "complete",
-        "dormant": false
-      },
-      "latestReleaseAt": null,
-      "community": {
-        "stars": 0,
-        "forks": 0,
-        "watchers": 0,
-        "aggregate": 0
-      },
-      "repositorySizeKb": 21028,
-      "license": {
-        "status": "osi-approved",
-        "label": "AGPL-3.0",
-        "tooltip": "OSI-approved license detected in the repository root."
-      },
-      "preset": null,
-      "refreshedAt": "2026-12-14T03:53:10.122Z",
-      "staleSince": null,
-      "install": {
-        "kind": "sillytavern-extension-git",
-        "repositoryUrl": "https://github.com/AmbasaS2/lore-manager.git",
-        "branch": null,
-        "manifestPath": "manifest.json",
-        "folderName": "lore-manager"
-      },
-      "fork": {
-        "parentName": "lore-manager",
-        "parentProjectId": "foreverharibo-boop-lore-manager",
-        "parentUrl": null,
-        "status": "published"
-      },
-      "search": {
-        "title": [
-          "lore-manager"
-        ],
-        "aliases": [],
-        "source": [
-          "ambasas2-lore-manager",
-          "github-1463563324",
-          "AmbasaS2/lore-manager",
-          "https://github.com/AmbasaS2/lore-manager"
-        ],
-        "summary": [
-          "A lightweight SillyTavern fork of Lorebook Manager that reads, searches, edits, and translates lorebooks in a standalone library or the integrated World Info editor, with per-entry injection modes and memory translation."
-        ],
-        "kind": [
-          "extension"
-        ],
-        "primaryFunction": [
-          "Character and worldbuilding"
-        ],
-        "tags": [
-          "Manage lorebooks",
-          "World Info management",
-          "worldbook organization",
-          "loredeck management"
-        ],
-        "frontends": [
-          "SillyTavern"
-        ],
-        "compatibility": [],
-        "maintainers": [
-          "AmbasaS2"
-        ],
-        "relationships": [
-          "lore-manager",
-          "foreverharibo-boop-lore-manager"
-        ]
-      }
-    },
-    {
       "id": "ambasas2-map",
       "name": "map",
       "kind": "extension",
@@ -7598,15 +7466,15 @@
       }
     },
     {
-      "id": "ambasas2-sillytavern-lorebookordering",
-      "name": "SillyTavern-LorebookOrdering",
+      "id": "ambasas2-sloth-lore-manager",
+      "name": "Lorebook Manager (Sloth)",
       "kind": "extension",
       "metadataStatus": "curated",
       "sourceStatus": "healthy",
-      "primaryFunction": "memory-retrieval",
-      "summary": "SillyTavern extension that manages lorebook priorities, token budgets, and character-specific settings, with optional Jev recall and recommended budgets applied once to unconfigured Memory or Nexus books.",
-      "canonicalUrl": "https://github.com/AmbasaS2/SillyTavern-LorebookOrdering",
-      "catalogedAt": "2026-12-14T03:53:13.242Z",
+      "primaryFunction": "character-worldbuilding",
+      "summary": "Lightweight SillyTavern extension to read, search, edit and translate lorebooks in a standalone library or the integrated World Info editor, with activation settings, tags, favorites and automatic memory translation.",
+      "canonicalUrl": "https://github.com/AmbasaS2/sloth-lore-manager",
+      "catalogedAt": "2026-12-24T01:28:46.182Z",
       "catalogCohort": "standard",
       "frontends": [
         {
@@ -7616,6 +7484,156 @@
         }
       ],
       "tags": [
+        {
+          "id": "manage-lorebooks",
+          "label": "Manage lorebooks",
+          "description": "Organize, edit, inspect, activate, or synchronize lorebook and World Info entries.",
+          "facet": "goal"
+        },
+        {
+          "id": "multilingual",
+          "label": "Multilingual",
+          "description": "Explicitly supports use, authoring, or interfaces in multiple languages.",
+          "facet": "trait"
+        },
+        {
+          "id": "translate-roleplay-content",
+          "label": "Translate roleplay content",
+          "description": "Translate chats, cards, lore, prompts, or other roleplay material between languages.",
+          "facet": "goal"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "2e3e0faeed9c9f63f6565fe5f47065a57a4dc63b",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "AmbasaS2"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-23T06:47:59.000Z",
+        "activeWeeks12": 0,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 1687,
+      "license": {
+        "status": "osi-approved",
+        "label": "AGPL-3.0",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-24T01:28:46.182Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/AmbasaS2/sloth-lore-manager.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "sloth-lore-manager"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "Lorebook Manager (Sloth)"
+        ],
+        "aliases": [],
+        "source": [
+          "ambasas2-sloth-lore-manager",
+          "github-1506856234",
+          "AmbasaS2/sloth-lore-manager",
+          "https://github.com/AmbasaS2/sloth-lore-manager"
+        ],
+        "summary": [
+          "Lightweight SillyTavern extension to read, search, edit and translate lorebooks in a standalone library or the integrated World Info editor, with activation settings, tags, favorites and automatic memory translation."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Character and worldbuilding"
+        ],
+        "tags": [
+          "Manage lorebooks",
+          "World Info management",
+          "worldbook organization",
+          "loredeck management",
+          "Multilingual",
+          "multiple languages",
+          "internationalized",
+          "cross-language support",
+          "Translate roleplay content",
+          "chat translation",
+          "AI translation",
+          "translate messages"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "AmbasaS2"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "id": "ambasas2-sloth-lorebook-ordering",
+      "name": "Lorebook Ordering (Sloth)",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "memory-retrieval",
+      "summary": "SillyTavern extension for managing lorebook priorities, token budgets, and character-specific settings, with optional Jev recall and auto-applied recommended budgets for memory books.",
+      "canonicalUrl": "https://github.com/AmbasaS2/sloth-lorebook-ordering",
+      "catalogedAt": "2026-12-24T01:29:04.940Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "maintain-long-term-memory",
+          "label": "Maintain long-term memory",
+          "description": "Preserve and recall important information across long chats or separate sessions.",
+          "facet": "goal"
+        },
         {
           "id": "manage-context-limits",
           "label": "Manage context limits",
@@ -7633,7 +7651,7 @@
         "state": "gray",
         "riskLevel": null,
         "freshness": "unassessed",
-        "currentSha": "d3dad75d4b681d1b17f6c3c7c91c0e9826f8a411",
+        "currentSha": "1968295916acfb41c7c987b42e17d09ed961dffb",
         "report": null,
         "history": [],
         "historyUrl": null
@@ -7648,8 +7666,8 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-12-14T01:07:30.000Z",
-        "activeWeeks12": 5,
+        "latestSourceActivityAt": "2026-12-24T00:33:13.000Z",
+        "activeWeeks12": 0,
         "weeklyActivity": [
           false,
           false,
@@ -7658,11 +7676,11 @@
           false,
           false,
           false,
-          true,
-          true,
-          true,
-          true,
-          true
+          false,
+          false,
+          false,
+          false,
+          false
         ],
         "evidenceStatus": "complete",
         "dormant": false
@@ -7674,41 +7692,36 @@
         "watchers": 0,
         "aggregate": 0
       },
-      "repositorySizeKb": 5378,
+      "repositorySizeKb": 1213,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-14T03:53:13.242Z",
+      "refreshedAt": "2026-12-24T01:29:04.940Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
-        "repositoryUrl": "https://github.com/AmbasaS2/SillyTavern-LorebookOrdering.git",
+        "repositoryUrl": "https://github.com/AmbasaS2/sloth-lorebook-ordering.git",
         "branch": null,
         "manifestPath": "manifest.json",
-        "folderName": "SillyTavern-LorebookOrdering"
+        "folderName": "sloth-lorebook-ordering"
       },
-      "fork": {
-        "parentName": "SillyTavern-LorebookOrdering",
-        "parentProjectId": "aikohanasaki-sillytavern-lorebookordering",
-        "parentUrl": null,
-        "status": "published"
-      },
+      "fork": null,
       "search": {
         "title": [
-          "SillyTavern-LorebookOrdering"
+          "Lorebook Ordering (Sloth)"
         ],
         "aliases": [],
         "source": [
-          "ambasas2-sillytavern-lorebookordering",
-          "github-1463701493",
-          "AmbasaS2/SillyTavern-LorebookOrdering",
-          "https://github.com/AmbasaS2/SillyTavern-LorebookOrdering"
+          "ambasas2-sloth-lorebook-ordering",
+          "github-1506856225",
+          "AmbasaS2/sloth-lorebook-ordering",
+          "https://github.com/AmbasaS2/sloth-lorebook-ordering"
         ],
         "summary": [
-          "SillyTavern extension that manages lorebook priorities, token budgets, and character-specific settings, with optional Jev recall and recommended budgets applied once to unconfigured Memory or Nexus books."
+          "SillyTavern extension for managing lorebook priorities, token budgets, and character-specific settings, with optional Jev recall and auto-applied recommended budgets for memory books."
         ],
         "kind": [
           "extension"
@@ -7717,6 +7730,10 @@
           "Memory and retrieval"
         ],
         "tags": [
+          "Maintain long-term memory",
+          "durable memory",
+          "persistent memory",
+          "remember across chats",
           "Manage context limits",
           "context compression",
           "context window management",
@@ -7733,153 +7750,7 @@
         "maintainers": [
           "AmbasaS2"
         ],
-        "relationships": [
-          "SillyTavern-LorebookOrdering",
-          "aikohanasaki-sillytavern-lorebookordering"
-        ]
-      }
-    },
-    {
-      "id": "ambasas2-sillytavern-worldinfoinfo",
-      "name": "SillyTavern-WorldInfoInfo",
-      "kind": "extension",
-      "metadataStatus": "curated",
-      "sourceStatus": "healthy",
-      "primaryFunction": "character-worldbuilding",
-      "summary": "A SillyTavern extension that shows which lorebook entries were verified as inserted into the latest roleplay request, why they activated, and what they contain, plus activation reasons and estimated lore token usage.",
-      "canonicalUrl": "https://github.com/AmbasaS2/SillyTavern-WorldInfoInfo",
-      "catalogedAt": "2026-12-14T03:52:58.720Z",
-      "catalogCohort": "standard",
-      "frontends": [
-        {
-          "id": "sillytavern",
-          "label": "SillyTavern",
-          "description": "Works with the SillyTavern roleplay frontend."
-        }
-      ],
-      "tags": [
-        {
-          "id": "inspect-prompts-and-generations",
-          "label": "Inspect prompts and generations",
-          "description": "View, diagnose, validate, or debug the exact inputs and outputs of model calls.",
-          "facet": "goal"
-        },
-        {
-          "id": "manage-lorebooks",
-          "label": "Manage lorebooks",
-          "description": "Organize, edit, inspect, activate, or synchronize lorebook and World Info entries.",
-          "facet": "goal"
-        }
-      ],
-      "tavernKeeper": {
-        "state": "gray",
-        "riskLevel": null,
-        "freshness": "unassessed",
-        "currentSha": "9c6645f1e5b79df84e20ba6c783b51b23e157ff7",
-        "report": null,
-        "history": [],
-        "historyUrl": null
-      },
-      "attribution": {
-        "owner": {
-          "provider": "github",
-          "login": "AmbasaS2"
-        },
-        "contributors": [],
-        "humanContributorCount": 0,
-        "status": "current"
-      },
-      "activity": {
-        "latestSourceActivityAt": "2026-12-14T03:45:05.000Z",
-        "activeWeeks12": 6,
-        "weeklyActivity": [
-          false,
-          false,
-          false,
-          true,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true
-        ],
-        "evidenceStatus": "complete",
-        "dormant": false
-      },
-      "latestReleaseAt": null,
-      "community": {
-        "stars": 0,
-        "forks": 0,
-        "watchers": 0,
-        "aggregate": 0
-      },
-      "repositorySizeKb": 1268,
-      "license": {
-        "status": "osi-approved",
-        "label": "AGPL-3.0",
-        "tooltip": "OSI-approved license detected in the repository root."
-      },
-      "preset": null,
-      "refreshedAt": "2026-12-14T03:52:58.720Z",
-      "staleSince": null,
-      "install": {
-        "kind": "sillytavern-extension-git",
-        "repositoryUrl": "https://github.com/AmbasaS2/SillyTavern-WorldInfoInfo.git",
-        "branch": null,
-        "manifestPath": "manifest.json",
-        "folderName": "SillyTavern-WorldInfoInfo"
-      },
-      "fork": {
-        "parentName": "SillyTavern WorldInfoInfo",
-        "parentProjectId": "aikohanasaki-sillytavern-worldinfoinfo",
-        "parentUrl": null,
-        "status": "published"
-      },
-      "search": {
-        "title": [
-          "SillyTavern-WorldInfoInfo"
-        ],
-        "aliases": [],
-        "source": [
-          "ambasas2-sillytavern-worldinfoinfo",
-          "github-1462896505",
-          "AmbasaS2/SillyTavern-WorldInfoInfo",
-          "https://github.com/AmbasaS2/SillyTavern-WorldInfoInfo"
-        ],
-        "summary": [
-          "A SillyTavern extension that shows which lorebook entries were verified as inserted into the latest roleplay request, why they activated, and what they contain, plus activation reasons and estimated lore token usage."
-        ],
-        "kind": [
-          "extension"
-        ],
-        "primaryFunction": [
-          "Character and worldbuilding"
-        ],
-        "tags": [
-          "Inspect prompts and generations",
-          "prompt inspection",
-          "generation diagnostics",
-          "review validation",
-          "request debugging",
-          "Manage lorebooks",
-          "World Info management",
-          "worldbook organization",
-          "loredeck management"
-        ],
-        "frontends": [
-          "SillyTavern"
-        ],
-        "compatibility": [],
-        "maintainers": [
-          "AmbasaS2"
-        ],
-        "relationships": [
-          "SillyTavern WorldInfoInfo",
-          "aikohanasaki-sillytavern-worldinfoinfo"
-        ]
+        "relationships": []
       }
     },
     {
@@ -8016,6 +7887,118 @@
           "canon consistency",
           "story coherence"
         ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "AmbasaS2"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "id": "ambasas2-sloth-worldinfo-info",
+      "name": "World Info Info (Sloth)",
+      "kind": "extension",
+      "metadataStatus": "provisional",
+      "sourceStatus": "healthy",
+      "primaryFunction": "character-worldbuilding",
+      "summary": "World Info Info (Sloth) for SillyTavern",
+      "canonicalUrl": "https://github.com/AmbasaS2/sloth-worldinfo-info",
+      "catalogedAt": "2026-12-24T01:28:16.101Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "5f5ee4726762b99a07315dc9a13239f6bcb05fb2",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "AmbasaS2"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-23T08:10:58.000Z",
+        "activeWeeks12": 0,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 512,
+      "license": {
+        "status": "osi-approved",
+        "label": "AGPL-3.0",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-24T01:28:16.101Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/AmbasaS2/sloth-worldinfo-info.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "sloth-worldinfo-info"
+      },
+      "fork": null,
+      "search": {
+        "title": [
+          "World Info Info (Sloth)"
+        ],
+        "aliases": [],
+        "source": [
+          "ambasas2-sloth-worldinfo-info",
+          "github-1506856228",
+          "AmbasaS2/sloth-worldinfo-info",
+          "https://github.com/AmbasaS2/sloth-worldinfo-info"
+        ],
+        "summary": [
+          "World Info Info (Sloth) for SillyTavern"
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Character and worldbuilding"
+        ],
+        "tags": [],
         "frontends": [
           "SillyTavern"
         ],
@@ -70465,7 +70448,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T07:29:46.880Z",
+      "refreshedAt": "2026-12-23T15:08:58.990Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -95508,9 +95491,9 @@
       "latestReleaseAt": null,
       "community": {
         "stars": 8,
-        "forks": 2,
+        "forks": 3,
         "watchers": 0,
-        "aggregate": 10
+        "aggregate": 11
       },
       "repositorySizeKb": 165,
       "license": {
@@ -95519,7 +95502,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T06:02:27.084Z",
+      "refreshedAt": "2026-12-23T15:08:25.071Z",
       "staleSince": null,
       "install": null,
       "fork": null,
