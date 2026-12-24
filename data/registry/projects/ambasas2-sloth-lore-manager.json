@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "ambasas2-sloth-lore-manager",
+  "name": "sloth-lore-manager",
+  "kind": "extension",
+  "summary": "Lightweight SillyTavern extension to read, search, edit and translate lorebooks in a standalone library or the integrated World Info editor, with activation settings, tags, favorites and automatic memory translation.",
+  "metadata_status": "curated",
+  "source_id": "github-1506856234",
+  "frontends": ["sillytavern"],
+  "primary_function": "character-worldbuilding",
+  "tags": ["manage-lorebooks", "multilingual", "translate-roleplay-content"],
+  "cataloged_at": "2026-12-24T01:28:46.182Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
