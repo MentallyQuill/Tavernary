@@ -3,18 +3,26 @@
   "id": "ganon3264-focus",
   "name": "Focus",
   "kind": "frontend",
-  "summary": "My spin on sillytavern. Less cluttered and more streamlined. Work in progress, but usable overall. I made it mostly for personal use, but maybe someone else would like to give it a try.",
-  "metadata_status": "provisional",
+  "summary": "Lightweight 3-pane RP frontend with a clean, cohesive, themable UI. Supports ST card & preset import, sidebar preset variables, multimodal prompts, reasoning prefill and tool calling.",
+  "metadata_status": "curated",
   "frontends": ["focus"],
   "primary_function": "frontend",
   "cataloged_at": "2026-07-28T17:41:57.321Z",
   "catalog_cohort": "standard",
   "source_id": "github-1305306157",
-  "tags": ["customize-the-interface"],
+  "tags": [
+    "customize-the-interface",
+    "agentic-tool-use",
+    "model-agnostic",
+    "modular-and-extensible"
+  ],
   "listing_status": "active",
   "listing_status_reason": null,
   "metadata_policy": {
-    "summary": { "mode": "automatic" },
-    "tags": { "mode": "automatic" }
+    "summary": {
+      "mode": "manual",
+      "note": "Verified repository owner selection."
+    },
+    "tags": { "mode": "manual", "note": "Verified repository owner selection." }
   }
 }
