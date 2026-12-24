@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "ambasas2-sloth-worldinfo-info",
+  "name": "sloth-worldinfo-info",
+  "kind": "extension",
+  "summary": "World Info Info (Sloth) for SillyTavern",
+  "metadata_status": "provisional",
+  "source_id": "github-1506856228",
+  "frontends": ["sillytavern"],
+  "primary_function": "character-worldbuilding",
+  "tags": [],
+  "cataloged_at": "2026-12-24T01:28:16.101Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
