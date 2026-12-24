@@ -7,53 +7,58 @@
     "owner": "dempfi",
     "name": "redpen",
     "url": "https://github.com/dempfi/redpen",
-    "description": "A linter for LLM prose, as a SillyTavern extension. Cuts the slop out of model replies, in your browser.",
+    "description": "SillyTavern extension that deletes slop from model replies. A small classifier runs in your browser; it only cuts and never rewrites.",
     "default_branch": "main",
-    "head_sha": "e639cd6cf9663c960f201552ae6bf4cdedac3e21",
-    "head_committed_at": "2026-11-27T07:54:00.000Z",
+    "head_sha": "b7f7a79cfefee2dd1b8fe1a422e6420e22609450",
+    "head_committed_at": "2026-12-20T21:41:51.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-11-27T13:35:57.000Z",
-    "size_kb": 9673
+    "size_kb": 13834
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-27T07:54:00.000Z",
+    "latest_source_activity_at": "2026-12-20T21:41:51.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-20T21:41:51.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-23",
-        "latest_at": "2026-11-27T07:54:00.000Z",
+        "latest_at": "2026-11-28T01:12:50.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-27T17:02:13.508Z",
+    "baseline_completed_at": "2026-12-24T15:02:19.172Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "e639cd6cf9663c960f201552ae6bf4cdedac3e21"
+    "evidence_head_sha": "b7f7a79cfefee2dd1b8fe1a422e6420e22609450"
   },
   "community": {
-    "stars_count": 0,
-    "forks_count": 0,
+    "stars_count": 12,
+    "forks_count": 1,
     "watchers_count": 0,
-    "aggregate": 0
+    "aggregate": 13
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-27T17:02:13.508Z",
+  "refreshed_at": "2026-12-24T15:04:51.266Z",
   "stale_since": null,
+  "activity_scan": null,
   "contributors": {
     "accounts": [{ "login": "dempfi", "type": "User", "provider": "github" }],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-27T17:02:13.508Z",
+    "refreshed_at": "2026-12-24T15:02:19.172Z",
     "stale_since": null
-  },
-  "activity_scan": null
+  }
 }
