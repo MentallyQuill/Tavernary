@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f5a14c934fecdc3b3a28bbd93ea25417c12575c81941952a02b1ac1b10137aff",
+    "identity": {
+      "kind": "kit",
+      "subject": "issue:1339",
+      "inputDigest": "b570f6ffdfd820f48c21b7f0c5110bfea7e316a51deeb9cf0a1a0adafe3d9a63",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "finalized",
+    "createdAt": "2026-12-24T06:52:02.000Z",
+    "nextEligibleAt": null,
+    "expectedSha": "e4b4381b60c7232acfce52cf93f5f722db5a6b91",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-24T07:23:10.996Z",
+  "completedAt": "2026-12-24T07:23:10.996Z"
+}
