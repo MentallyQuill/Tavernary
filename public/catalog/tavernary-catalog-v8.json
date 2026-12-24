@@ -16395,10 +16395,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 17,
+        "stars": 19,
         "forks": 3,
-        "watchers": 1,
-        "aggregate": 21
+        "watchers": 0,
+        "aggregate": 22
       },
       "repositorySizeKb": 234,
       "license": {
@@ -16407,7 +16407,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T17:38:04.345Z",
+      "refreshedAt": "2026-12-24T15:04:10.182Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -47292,10 +47292,10 @@
       "id": "ganon3264-focus",
       "name": "Focus",
       "kind": "frontend",
-      "metadataStatus": "provisional",
+      "metadataStatus": "curated",
       "sourceStatus": "healthy",
       "primaryFunction": "frontend",
-      "summary": "My spin on sillytavern. Less cluttered and more streamlined. Work in progress, but usable overall. I made it mostly for personal use, but maybe someone else would like to give it a try.",
+      "summary": "Lightweight 3-pane RP frontend with a clean, cohesive, themable UI. Supports ST card & preset import, sidebar preset variables, multimodal prompts, reasoning prefill and tool calling.",
       "canonicalUrl": "https://github.com/ganon3264/focus",
       "catalogedAt": "2026-07-28T17:41:57.321Z",
       "catalogCohort": "standard",
@@ -47312,6 +47312,24 @@
           "label": "Customize the interface",
           "description": "Change themes, fonts, layouts, controls, panels, or other interface presentation.",
           "facet": "goal"
+        },
+        {
+          "id": "agentic-tool-use",
+          "label": "Agentic tool use",
+          "description": "Lets an AI plan actions, call tools, or actively inspect and manipulate resources.",
+          "facet": "trait"
+        },
+        {
+          "id": "model-agnostic",
+          "label": "Model-agnostic",
+          "description": "Works across a broad range of model providers rather than requiring one model family.",
+          "facet": "trait"
+        },
+        {
+          "id": "modular-and-extensible",
+          "label": "Modular and extensible",
+          "description": "Supports optional modules, plugins, replaceable components, or user-defined extensions.",
+          "facet": "trait"
         }
       ],
       "tavernKeeper": {
@@ -47543,7 +47561,7 @@
           "https://github.com/ganon3264/focus"
         ],
         "summary": [
-          "My spin on sillytavern. Less cluttered and more streamlined. Work in progress, but usable overall. I made it mostly for personal use, but maybe someone else would like to give it a try."
+          "Lightweight 3-pane RP frontend with a clean, cohesive, themable UI. Supports ST card & preset import, sidebar preset variables, multimodal prompts, reasoning prefill and tool calling."
         ],
         "kind": [
           "frontend"
@@ -47555,7 +47573,19 @@
           "Customize the interface",
           "interface theming",
           "layout customization",
-          "UI personalization"
+          "UI personalization",
+          "Agentic tool use",
+          "tool calling",
+          "AI agents",
+          "agent mode",
+          "Model-agnostic",
+          "bring your own model",
+          "BYOM",
+          "provider independent",
+          "Modular and extensible",
+          "plugin architecture",
+          "modular design",
+          "extensible system"
         ],
         "frontends": [
           "Focus"
@@ -186256,10 +186286,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 17,
+              "stars": 19,
               "forks": 3,
-              "watchers": 1,
-              "aggregate": 21
+              "watchers": 0,
+              "aggregate": 22
             },
             "repositorySizeKb": 234,
             "license": {
@@ -186268,7 +186298,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T17:38:04.345Z",
+            "refreshedAt": "2026-12-24T15:04:10.182Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -209333,10 +209363,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 17,
+              "stars": 19,
               "forks": 3,
-              "watchers": 1,
-              "aggregate": 21
+              "watchers": 0,
+              "aggregate": 22
             },
             "repositorySizeKb": 234,
             "license": {
@@ -209345,7 +209375,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T17:38:04.345Z",
+            "refreshedAt": "2026-12-24T15:04:10.182Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -223731,10 +223761,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 17,
+              "stars": 19,
               "forks": 3,
-              "watchers": 1,
-              "aggregate": 21
+              "watchers": 0,
+              "aggregate": 22
             },
             "repositorySizeKb": 234,
             "license": {
@@ -223743,7 +223773,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T17:38:04.345Z",
+            "refreshedAt": "2026-12-24T15:04:10.182Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -288431,10 +288461,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 17,
+              "stars": 19,
               "forks": 3,
-              "watchers": 1,
-              "aggregate": 21
+              "watchers": 0,
+              "aggregate": 22
             },
             "repositorySizeKb": 234,
             "license": {
@@ -288443,7 +288473,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T17:38:04.345Z",
+            "refreshedAt": "2026-12-24T15:04:10.182Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -310957,10 +310987,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 17,
+              "stars": 19,
               "forks": 3,
-              "watchers": 1,
-              "aggregate": 21
+              "watchers": 0,
+              "aggregate": 22
             },
             "repositorySizeKb": 234,
             "license": {
@@ -310969,7 +310999,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T17:38:04.345Z",
+            "refreshedAt": "2026-12-24T15:04:10.182Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
