@@ -10549,7 +10549,7 @@
       "name": "SillyTavern Character Visuals",
       "kind": "extension",
       "metadataStatus": "curated",
-      "sourceStatus": "healthy",
+      "sourceStatus": "stale",
       "primaryFunction": "interface-workflow",
       "summary": "This SillyTavern extension enhances the Character Expressions add-on by automatically managing costume changes during chat sessions. It switches the active costume in realtime to match the conversation context.",
       "canonicalUrl": "https://github.com/Archkr/SillyTavern-CharacterVisuals",
@@ -10579,8 +10579,8 @@
       "tavernKeeper": {
         "state": "gray",
         "riskLevel": null,
-        "freshness": "unassessed",
-        "currentSha": "6b390a294af977451d75877a6781d142023ba321",
+        "freshness": "unavailable",
+        "currentSha": null,
         "report": null,
         "history": [],
         "historyUrl": null
@@ -10629,14 +10629,8 @@
       },
       "preset": null,
       "refreshedAt": "2026-11-27T06:01:05.517Z",
-      "staleSince": null,
-      "install": {
-        "kind": "sillytavern-extension-git",
-        "repositoryUrl": "https://github.com/Archkr/SillyTavern-CharacterVisuals.git",
-        "branch": null,
-        "manifestPath": "manifest.json",
-        "folderName": "SillyTavern-CharacterVisuals"
-      },
+      "staleSince": "2026-12-23T15:05:53.268Z",
+      "install": null,
       "fork": null,
       "search": {
         "title": [
@@ -184578,7 +184572,7 @@
             "name": "SillyTavern Character Visuals",
             "kind": "extension",
             "metadataStatus": "curated",
-            "sourceStatus": "healthy",
+            "sourceStatus": "stale",
             "primaryFunction": "interface-workflow",
             "summary": "This SillyTavern extension enhances the Character Expressions add-on by automatically managing costume changes during chat sessions. It switches the active costume in realtime to match the conversation context.",
             "canonicalUrl": "https://github.com/Archkr/SillyTavern-CharacterVisuals",
@@ -184608,8 +184602,8 @@
             "tavernKeeper": {
               "state": "gray",
               "riskLevel": null,
-              "freshness": "unassessed",
-              "currentSha": "6b390a294af977451d75877a6781d142023ba321",
+              "freshness": "unavailable",
+              "currentSha": null,
               "report": null,
               "history": [],
               "historyUrl": null
@@ -184658,14 +184652,8 @@
             },
             "preset": null,
             "refreshedAt": "2026-11-27T06:01:05.517Z",
-            "staleSince": null,
-            "install": {
-              "kind": "sillytavern-extension-git",
-              "repositoryUrl": "https://github.com/Archkr/SillyTavern-CharacterVisuals.git",
-              "branch": null,
-              "manifestPath": "manifest.json",
-              "folderName": "SillyTavern-CharacterVisuals"
-            },
+            "staleSince": "2026-12-23T15:05:53.268Z",
+            "install": null,
             "fork": null,
             "search": {
               "title": [
