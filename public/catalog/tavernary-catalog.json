@@ -20482,10 +20482,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 51,
-        "forks": 3,
+        "stars": 52,
+        "forks": 4,
         "watchers": 1,
-        "aggregate": 55
+        "aggregate": 57
       },
       "repositorySizeKb": 2671,
       "license": {
@@ -20494,7 +20494,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T07:34:30.428Z",
+      "refreshedAt": "2026-12-24T15:03:57.267Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -92727,7 +92727,7 @@
         "state": "gray",
         "riskLevel": null,
         "freshness": "unassessed",
-        "currentSha": "f76a3843323a1500949d668832a4a885a00f2d9d",
+        "currentSha": "c917bd8653ed01df9e81df85887298d7895f4736",
         "report": null,
         "history": [],
         "historyUrl": null
@@ -92755,13 +92755,13 @@
           },
           {
             "provider": "github",
-            "login": "claude",
-            "botOrAi": true
+            "login": "ylli-selmani",
+            "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "ylli-selmani",
-            "botOrAi": false
+            "login": "claude",
+            "botOrAi": true
           },
           {
             "provider": "github",
@@ -92775,12 +92775,17 @@
           },
           {
             "provider": "github",
-            "login": "Romuromylus",
+            "login": "Xelvanis",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Xelvanis",
+            "login": "Promansis",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Romuromylus",
             "botOrAi": false
           },
           {
@@ -92790,7 +92795,7 @@
           },
           {
             "provider": "github",
-            "login": "Promansis",
+            "login": "stonebystone",
             "botOrAi": false
           },
           {
@@ -92815,17 +92820,12 @@
           },
           {
             "provider": "github",
-            "login": "SonaGat3",
+            "login": "DSBwizzard",
             "botOrAi": false
           },
           {
             "provider": "github",
             "login": "minikkeuen",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "stonebystone",
             "botOrAi": false
           },
           {
@@ -92845,7 +92845,7 @@
           },
           {
             "provider": "github",
-            "login": "NeoKazuya",
+            "login": "JurijPietrowicz",
             "botOrAi": false
           },
           {
@@ -92855,12 +92855,17 @@
           },
           {
             "provider": "github",
-            "login": "JurijPietrowicz",
+            "login": "NeoKazuya",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "DSBwizzard",
+            "login": "etareduction",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "bakatrouble",
             "botOrAi": false
           },
           {
@@ -92900,6 +92905,11 @@
           },
           {
             "provider": "github",
+            "login": "HavocK-1",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "menemorofaan",
             "botOrAi": false
           },
@@ -92925,6 +92935,11 @@
           },
           {
             "provider": "github",
+            "login": "nomadflamingo",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "mm14141",
             "botOrAi": false
           },
@@ -92945,12 +92960,27 @@
           },
           {
             "provider": "github",
+            "login": "mallang0723",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "dependabot[bot]",
+            "botOrAi": true
+          },
+          {
+            "provider": "github",
             "login": "marysia",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "mallang0723",
+            "login": "Ejmathewp",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "myaiexp",
             "botOrAi": false
           },
           {
@@ -92965,47 +92995,7 @@
           },
           {
             "provider": "github",
-            "login": "dependabot[bot]",
-            "botOrAi": true
-          },
-          {
-            "provider": "github",
-            "login": "myaiexp",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Ejmathewp",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "MetzeVanDeus",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Lochalan",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Lamboozled",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "fendorix",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "coderabbitai[bot]",
-            "botOrAi": true
-          },
-          {
-            "provider": "github",
-            "login": "ailthrim",
+            "login": "Trade-Mottoes",
             "botOrAi": false
           },
           {
@@ -93015,42 +93005,42 @@
           },
           {
             "provider": "github",
-            "login": "Trade-Mottoes",
+            "login": "ailthrim",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "RaynoldVanHeyningen",
+            "login": "coderabbitai[bot]",
+            "botOrAi": true
+          },
+          {
+            "provider": "github",
+            "login": "fendorix",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "OnlyJimmy",
+            "login": "luma-inibitor",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "mayhair",
+            "login": "Alucarddvd",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "MagicGoddess",
+            "login": "Lamboozled",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Kranael",
+            "login": "Lochalan",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Javedz678",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Nelathan",
+            "login": "MetzeVanDeus",
             "botOrAi": false
           },
           {
@@ -93070,37 +93060,47 @@
           },
           {
             "provider": "github",
-            "login": "pwildani",
+            "login": "Nelathan",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "vanta-jack",
+            "login": "jack5github",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Yasyasyasvil",
+            "login": "Javedz678",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "abhi-0203",
+            "login": "Kranael",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "gcyrus",
+            "login": "MagicGoddess",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "luma-inibitor",
+            "login": "mayhair",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "mikemikimike",
+            "login": "OnlyJimmy",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "RaynoldVanHeyningen",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "smurfboyyessir",
             "botOrAi": false
           },
           {
@@ -93110,7 +93110,37 @@
           },
           {
             "provider": "github",
-            "login": "smurfboyyessir",
+            "login": "mikemikimike",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "gcyrus",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "abhi-0203",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Yasyasyasvil",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "vanta-jack",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Teashrock",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "pwildani",
             "botOrAi": false
           },
           {
@@ -93154,20 +93184,20 @@
             "botOrAi": false
           }
         ],
-        "humanContributorCount": 79,
+        "humanContributorCount": 85,
         "status": "current"
       },
       "activity": {
         "latestSourceActivityAt": "2026-10-23T20:44:27.000Z",
-        "activeWeeks12": 7,
+        "activeWeeks12": 3,
         "weeklyActivity": [
           true,
           true,
           true,
-          true,
-          true,
-          true,
-          true,
+          false,
+          false,
+          false,
+          false,
           false,
           false,
           false,
@@ -93177,21 +93207,21 @@
         "evidenceStatus": "provisional",
         "dormant": false
       },
-      "latestReleaseAt": "2026-11-05T23:33:19.000Z",
+      "latestReleaseAt": "2026-12-20T22:51:50.000Z",
       "community": {
-        "stars": 797,
-        "forks": 220,
+        "stars": 842,
+        "forks": 234,
         "watchers": 11,
-        "aggregate": 1028
+        "aggregate": 1087
       },
-      "repositorySizeKb": 643574,
+      "repositorySizeKb": 777179,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T08:08:32.660Z",
+      "refreshedAt": "2026-12-24T15:04:49.085Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -93252,28 +93282,29 @@
           "SpicyMarinara",
           "kolacheee",
           "Gunterlie",
-          "claude",
           "ylli-selmani",
+          "claude",
           "thetopham",
           "cha1latte",
-          "Romuromylus",
           "Xelvanis",
-          "JamesMowery",
           "Promansis",
+          "Romuromylus",
+          "JamesMowery",
+          "stonebystone",
           "SirAdoni",
           "LukaTheHero",
           "TheLonelyDevil9",
           "coxde",
-          "SonaGat3",
+          "DSBwizzard",
           "minikkeuen",
-          "stonebystone",
           "Minsklatte",
           "aeriondyseti",
           "GetBeholder",
-          "NeoKazuya",
-          "Copilot",
           "JurijPietrowicz",
-          "DSBwizzard",
+          "Copilot",
+          "NeoKazuya",
+          "etareduction",
+          "bakatrouble",
           "codex",
           "JorgeLTE",
           "kentarofujiy",
@@ -93281,49 +93312,54 @@
           "kaldigo",
           "olegpro171",
           "loungemeister",
+          "HavocK-1",
           "menemorofaan",
           "bignast",
           "Nero10578",
           "felorhik",
           "amauragis",
+          "nomadflamingo",
           "mm14141",
           "BiBoBaBe",
           "kh0p",
           "jake9000",
-          "marysia",
           "mallang0723",
+          "dependabot[bot]",
+          "marysia",
+          "Ejmathewp",
+          "myaiexp",
           "augusteo",
           "LightD31",
-          "dependabot[bot]",
-          "myaiexp",
-          "Ejmathewp",
-          "MetzeVanDeus",
-          "Lochalan",
-          "Lamboozled",
-          "fendorix",
-          "coderabbitai[bot]",
-          "ailthrim",
-          "adunato",
           "Trade-Mottoes",
-          "RaynoldVanHeyningen",
-          "OnlyJimmy",
-          "mayhair",
-          "MagicGoddess",
-          "Kranael",
-          "Javedz678",
-          "Nelathan",
+          "adunato",
+          "ailthrim",
+          "coderabbitai[bot]",
+          "fendorix",
+          "luma-inibitor",
+          "Alucarddvd",
+          "Lamboozled",
+          "Lochalan",
+          "MetzeVanDeus",
           "BahamutRU",
           "chungchandev",
           "Morgul",
-          "pwildani",
-          "vanta-jack",
-          "Yasyasyasvil",
-          "abhi-0203",
-          "gcyrus",
-          "luma-inibitor",
-          "mikemikimike",
-          "taiman724",
+          "Nelathan",
+          "jack5github",
+          "Javedz678",
+          "Kranael",
+          "MagicGoddess",
+          "mayhair",
+          "OnlyJimmy",
+          "RaynoldVanHeyningen",
           "smurfboyyessir",
+          "taiman724",
+          "mikemikimike",
+          "gcyrus",
+          "abhi-0203",
+          "Yasyasyasvil",
+          "vanta-jack",
+          "Teashrock",
+          "pwildani",
           "Leruca",
           "Lemon-will",
           "kevin-ho",
@@ -104542,7 +104578,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T08:09:39.860Z",
+      "refreshedAt": "2026-12-24T15:04:34.941Z",
       "staleSince": null,
       "install": null,
       "fork": {
@@ -178275,10 +178311,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 51,
-              "forks": 3,
+              "stars": 52,
+              "forks": 4,
               "watchers": 1,
-              "aggregate": 55
+              "aggregate": 57
             },
             "repositorySizeKb": 2671,
             "license": {
@@ -178287,7 +178323,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T07:34:30.428Z",
+            "refreshedAt": "2026-12-24T15:03:57.267Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
