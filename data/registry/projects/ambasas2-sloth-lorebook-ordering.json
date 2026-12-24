@@ -1,0 +1,24 @@
+{
+  "schema_version": 6,
+  "id": "ambasas2-sloth-lorebook-ordering",
+  "name": "sloth-lorebook-ordering",
+  "kind": "extension",
+  "summary": "SillyTavern extension for managing lorebook priorities, token budgets, and character-specific settings, with optional Jev recall and auto-applied recommended budgets for memory books.",
+  "metadata_status": "curated",
+  "source_id": "github-1506856225",
+  "frontends": ["sillytavern"],
+  "primary_function": "memory-retrieval",
+  "tags": [
+    "maintain-long-term-memory",
+    "manage-context-limits",
+    "manage-lorebooks"
+  ],
+  "cataloged_at": "2026-12-24T01:29:04.940Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
