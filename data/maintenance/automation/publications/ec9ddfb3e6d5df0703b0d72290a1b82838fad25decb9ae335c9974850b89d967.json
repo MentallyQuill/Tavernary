@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "ec9ddfb3e6d5df0703b0d72290a1b82838fad25decb9ae335c9974850b89d967",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1305306157:ganon3264-focus",
+      "inputDigest": "875ea9603a64738489cd4239ecca9c5de85c83c608d76c261e3c5c2c18eccaa2",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-16T18:15:00.171Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1305306157",
+    "identity": "github:1305306157"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51630170238,
+    "sourceSha": "b703a997041bf366735ffcba677c016ed04b4450"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/ganon3264-focus.json",
+      "sha256": "308b7456ab70aa04376cb1d2f9f30d882fea09be81bf5e04555d189e1d83f817",
+      "gitBlobSha": "4c462cf11432e80b5f78015bcc79aa17d456c44e"
+    }
+  ]
+}
