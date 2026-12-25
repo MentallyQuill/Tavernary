@@ -1,0 +1,57 @@
+{
+  "schema_version": 4,
+  "provider": "github",
+  "source_id": "github-1509491068",
+  "repository": {
+    "id": 1509491068,
+    "owner": "foreverharibo-boop",
+    "name": "theme-manager",
+    "url": "https://github.com/foreverharibo-boop/theme-manager",
+    "description": null,
+    "default_branch": "main",
+    "head_sha": "030686b6d8353aa0fef4b0675314ba48f46370f9",
+    "head_committed_at": "2026-12-24T08:13:20.000Z",
+    "archived": false,
+    "fork": false,
+    "parent": null,
+    "created_at": "2026-12-24T02:13:09.000Z",
+    "size_kb": 226
+  },
+  "source_health": "healthy",
+  "activity": {
+    "latest_source_activity_at": "2026-12-24T08:13:20.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-12-21",
+        "latest_at": "2026-12-24T08:13:20.000Z",
+        "precision": "exact"
+      }
+    ],
+    "provisional_weeks": null,
+    "latest_release_at": null,
+    "evidence_status": "complete",
+    "baseline_completed_at": "2026-12-25T06:25:17.769Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "030686b6d8353aa0fef4b0675314ba48f46370f9"
+  },
+  "community": {
+    "stars_count": 0,
+    "forks_count": 0,
+    "watchers_count": 0,
+    "aggregate": 0
+  },
+  "license": { "status": "missing", "spdx_id": null, "source_path": null },
+  "refreshed_at": "2026-12-25T06:25:17.769Z",
+  "stale_since": null,
+  "contributors": {
+    "accounts": [
+      { "login": "foreverharibo-boop", "type": "User", "provider": "github" }
+    ],
+    "method": "repository-contributors",
+    "baseline_completed_at": null,
+    "scan": null,
+    "refreshed_at": "2026-12-25T06:25:17.769Z",
+    "stale_since": null
+  },
+  "activity_scan": null
+}
