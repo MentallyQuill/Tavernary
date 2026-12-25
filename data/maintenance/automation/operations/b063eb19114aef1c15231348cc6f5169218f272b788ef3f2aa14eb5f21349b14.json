@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b063eb19114aef1c15231348cc6f5169218f272b788ef3f2aa14eb5f21349b14",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-925891884:sillytavern-extension-typingindicator",
+      "inputDigest": "78590309b6817d14d03fc71c1fb6a0dca6cdb27c969c6a1eff12092f98c7db61",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-27T23:58:55.658Z",
+    "nextEligibleAt": null,
+    "expectedSha": "0e13ee71845f78c7975d3a47215d61638ae5a336",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-25T14:32:50.255Z",
+  "completedAt": null
+}
