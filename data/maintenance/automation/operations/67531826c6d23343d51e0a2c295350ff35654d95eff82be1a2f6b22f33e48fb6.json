@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "67531826c6d23343d51e0a2c295350ff35654d95eff82be1a2f6b22f33e48fb6",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1507900651:zpdl2331-cyber-st-turnside",
+      "inputDigest": "36f163a39d732079afa6c51b98847c4477b2fb43f610df92e001207b62a506ab",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-25T06:25:57.758Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "superseded",
+        "reasonCode": "input-superseded"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-25T07:56:29.922Z",
+  "completedAt": null
+}
