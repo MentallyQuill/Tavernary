@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "zpdl2331-cyber-st-turnside",
+  "name": "st-turnside",
+  "kind": "extension",
+  "summary": "A SillyTavern extension that turns reply wait times into playful drops of character trivia, gazes, and worldbuilding tidbits above the input box, letting users pick favorites to weave into the next roleplay turn.",
+  "metadata_status": "curated",
+  "source_id": "github-1507900651",
+  "frontends": ["sillytavern"],
+  "primary_function": "character-worldbuilding",
+  "tags": ["increase-narrative-variety", "preserve-story-continuity"],
+  "cataloged_at": "2026-12-25T06:25:57.758Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
