@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "343f4ee4f1ecc54c67c89231da21c9f86f213ea882f796a6182091d8621c66ac",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1300808393:enchantedrobot-sillytavern-character-tools",
+      "inputDigest": "d42f2b157be4960b32e486f471563155bedb01e8f063b1d0ae743b5ac9f69791",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-28T05:34:14.090Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1300808393",
+    "identity": "github:1300808393"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51788680469,
+    "sourceSha": "20529af8fc7cb249b73ce4d2b2410add5885b36f"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/enchantedrobot-sillytavern-character-tools.json",
+      "sha256": "f17adc3ed99586aca78caebc503adc060d7d7c62fa25ec91400a12ebc1678ae0",
+      "gitBlobSha": "6cd50af36510c55c52ec265efcd223857b217631"
+    }
+  ]
+}

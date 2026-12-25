@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b063eb19114aef1c15231348cc6f5169218f272b788ef3f2aa14eb5f21349b14",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-925891884:sillytavern-extension-typingindicator",
+      "inputDigest": "78590309b6817d14d03fc71c1fb6a0dca6cdb27c969c6a1eff12092f98c7db61",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-27T23:58:55.658Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-925891884",
+    "identity": "github:925891884"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51787606253,
+    "sourceSha": "6c371133275550ba02ebeda8b4de4570f054970b"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/sillytavern-extension-typingindicator.json",
+      "sha256": "11859d2adb659f4f3abbdc96eace88df1c7f9c5ffba7d0d367d7ca0522dcefa8",
+      "gitBlobSha": "2b8a4ff185d142987222e4be33170c1fbe02425e"
+    }
+  ]
+}
