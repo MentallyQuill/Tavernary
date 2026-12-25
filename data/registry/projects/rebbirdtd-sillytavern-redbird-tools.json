@@ -1,0 +1,26 @@
+{
+  "schema_version": 6,
+  "id": "rebbirdtd-sillytavern-redbird-tools",
+  "name": "SillyTavern-RedBird-Tools",
+  "kind": "extension",
+  "summary": "红鸟工具箱是一个 SillyTavern（酒馆）扩展，方便边玩边看懂角色卡、预设、世界书和变量：查看每轮实际发给 AI 的提示词来源与上下文占用，追踪 MVU 变量的值与楼层变化，为卡组记录作者、来源、版本等元数据，并可按卡绑定预设、模型、人设与美化，进卡自动切换。",
+  "metadata_status": "curated",
+  "source_id": "github-1448311562",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": [
+    "inspect-prompts-and-generations",
+    "manage-characters-and-personas",
+    "manage-lorebooks",
+    "manage-prompts-and-presets",
+    "track-characters-and-world-state"
+  ],
+  "cataloged_at": "2026-12-25T06:28:04.277Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
