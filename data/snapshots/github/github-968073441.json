@@ -9,26 +9,51 @@
     "url": "https://github.com/Darkatse/TauriTavern",
     "description": "The classic Sillytavern, now has been rewritten in Tauri/Rust.",
     "default_branch": "main",
-    "head_sha": "85dc99089e3fcc9d3a0aafc085564bd642895261",
-    "head_committed_at": "2026-11-09T08:23:33.000Z",
+    "head_sha": "9e19cdfae3044ec95ca99b84e220abb5d3ca37d7",
+    "head_committed_at": "2026-11-30T09:36:38.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2025-04-17T13:13:08.000Z",
-    "size_kb": 103425
+    "size_kb": 109369
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-09T08:23:33.000Z",
+    "latest_source_activity_at": "2026-11-30T09:36:17.000Z",
     "source_weeks": [
       {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-11-30T09:36:17.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T21:25:09.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-16",
+        "latest_at": "2026-11-22T16:28:54.000Z",
+        "precision": "exact"
+      },
+      {
         "week_start": "2026-11-09",
-        "latest_at": "2026-11-09T08:23:33.000Z",
+        "latest_at": "2026-11-15T23:51:27.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-02",
+        "latest_at": "2026-11-08T22:17:42.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-10-26",
+        "latest_at": "2026-10-28T01:13:03.000Z",
         "precision": "exact"
       },
       {
         "week_start": "2026-10-19",
-        "latest_at": "2026-10-22T21:19:54.000Z",
+        "latest_at": "2026-10-25T12:59:58.000Z",
         "precision": "exact"
       },
       {
@@ -40,84 +65,70 @@
         "week_start": "2026-10-05",
         "latest_at": "2026-10-11T01:48:45.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-28",
-        "latest_at": "2026-10-04T22:00:15.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-21",
-        "latest_at": "2026-09-27T23:06:16.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-20T23:59:25.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-07",
-        "latest_at": "2026-09-13T14:51:10.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-10-22T10:27:21.000Z",
+    "latest_release_at": "2026-11-30T09:36:57.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-27T17:36:23.087Z",
+    "baseline_completed_at": "2026-12-25T07:09:09.289Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "85dc99089e3fcc9d3a0aafc085564bd642895261"
+    "evidence_head_sha": "9e19cdfae3044ec95ca99b84e220abb5d3ca37d7"
   },
   "community": {
-    "stars_count": 2450,
-    "forks_count": 209,
+    "stars_count": 2722,
+    "forks_count": 239,
     "watchers_count": 10,
-    "aggregate": 2669
+    "aggregate": 2971
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-27T17:38:12.707Z",
+  "refreshed_at": "2026-12-25T07:11:34.438Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "Darkatse", "type": "User", "provider": "github" },
+      { "login": "dependabot[bot]", "type": "Bot", "provider": "github" },
       { "login": "yhny1001", "type": "User", "provider": "github" },
       { "login": "exynos967", "type": "User", "provider": "github" },
-      { "login": "dependabot[bot]", "type": "Bot", "provider": "github" },
+      { "login": "github-actions[bot]", "type": "Bot", "provider": "github" },
       { "login": "lovewormcn", "type": "User", "provider": "github" },
       { "login": "kazumaawawa", "type": "User", "provider": "github" },
-      { "login": "gaogao-gao", "type": "User", "provider": "github" },
-      { "login": "1756141021", "type": "User", "provider": "github" },
-      { "login": "YoKONCy", "type": "User", "provider": "github" },
       { "login": "sun19970908", "type": "User", "provider": "github" },
+      { "login": "1756141021", "type": "User", "provider": "github" },
+      { "login": "gaogao-gao", "type": "User", "provider": "github" },
+      { "login": "alksdesu", "type": "User", "provider": "github" },
       { "login": "qwen-intl", "type": "User", "provider": "github" },
+      { "login": "YoKONCy", "type": "User", "provider": "github" },
       { "login": "restartxx", "type": "User", "provider": "github" },
       { "login": "LeenHawk", "type": "User", "provider": "github" },
       { "login": "MatrixNeoKozak", "type": "User", "provider": "github" },
       { "login": "Moeblack", "type": "User", "provider": "github" },
-      { "login": "github-actions[bot]", "type": "Bot", "provider": "github" },
       { "login": "gilgamesh1124", "type": "User", "provider": "github" },
       { "login": "ftttank", "type": "User", "provider": "github" },
       { "login": "cwy433-png", "type": "User", "provider": "github" },
       { "login": "Copilot", "type": "Bot", "provider": "github" },
       { "login": "RAMU324E", "type": "User", "provider": "github" },
       { "login": "makerlinck", "type": "User", "provider": "github" },
+      { "login": "07001ec010shnk-svg", "type": "User", "provider": "github" },
+      { "login": "AkaneIwasa", "type": "User", "provider": "github" },
+      { "login": "AndreiFlau", "type": "User", "provider": "github" },
       { "login": "Illustar0", "type": "User", "provider": "github" },
       { "login": "wynx1123", "type": "User", "provider": "github" },
       { "login": "Theater-ahyeon", "type": "User", "provider": "github" },
       { "login": "RebootFlume", "type": "User", "provider": "github" },
+      { "login": "anupamme", "type": "User", "provider": "github" },
       { "login": "calm-prussian", "type": "User", "provider": "github" },
+      { "login": "makoto1995", "type": "User", "provider": "github" },
       { "login": "xnshf", "type": "User", "provider": "github" }
     ],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-27T17:36:23.087Z",
+    "refreshed_at": "2026-12-25T07:09:09.289Z",
     "stale_since": null
   }
 }
