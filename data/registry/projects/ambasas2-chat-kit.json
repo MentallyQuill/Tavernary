@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "ambasas2-chat-kit",
+  "name": "chat-kit",
+  "kind": "extension",
+  "summary": "Chat Kit is a personal utility extension for the SillyTavern frontend created by AmbasaS2, offered under the GPL-3.0-or-later license.",
+  "metadata_status": "curated",
+  "source_id": "github-1507978763",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": [],
+  "cataloged_at": "2026-12-25T06:24:53.620Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
