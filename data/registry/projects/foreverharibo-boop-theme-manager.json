@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "foreverharibo-boop-theme-manager",
+  "name": "theme-manager",
+  "kind": "extension",
+  "summary": "SillyTavern extension that lets users search stored themes in one place, load multiple theme JSON files at once, and delete selected themes together without having to apply each one first.",
+  "metadata_status": "curated",
+  "source_id": "github-1509491068",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": ["customize-the-interface"],
+  "cataloged_at": "2026-12-25T06:25:17.769Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
