@@ -3714,7 +3714,7 @@
         "state": "gray",
         "riskLevel": null,
         "freshness": "unassessed",
-        "currentSha": "e52083cda5d4c48b37bbf026fa659106cc8670a5",
+        "currentSha": "e9c77af13e733b1e14f44e72b89961927a64ebbb",
         "report": null,
         "history": [],
         "historyUrl": null
@@ -3735,10 +3735,10 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-27T08:10:29.000Z",
-        "activeWeeks12": 9,
+        "latestSourceActivityAt": "2026-12-23T04:01:19.000Z",
+        "activeWeeks12": 10,
         "weeklyActivity": [
-          true,
+          false,
           true,
           true,
           true,
@@ -3748,8 +3748,8 @@
           true,
           true,
           false,
-          false,
-          false
+          true,
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
@@ -3761,14 +3761,14 @@
         "watchers": 0,
         "aggregate": 25
       },
-      "repositorySizeKb": 260065,
+      "repositorySizeKb": 267022,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T17:38:30.714Z",
+      "refreshedAt": "2026-12-24T15:07:24.051Z",
       "staleSince": null,
       "install": null,
       "fork": {
@@ -3956,10 +3956,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 19,
-        "forks": 1,
+        "stars": 20,
+        "forks": 2,
         "watchers": 0,
-        "aggregate": 20
+        "aggregate": 22
       },
       "repositorySizeKb": 10,
       "license": {
@@ -3968,7 +3968,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T17:38:27.398Z",
+      "refreshedAt": "2026-12-24T15:04:57.341Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -71460,14 +71460,14 @@
         "watchers": 0,
         "aggregate": 11
       },
-      "repositorySizeKb": 246694,
+      "repositorySizeKb": 257039,
       "license": {
         "status": "missing",
         "label": "Missing",
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T17:38:51.420Z",
+      "refreshedAt": "2026-12-24T15:09:52.399Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -125572,7 +125572,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T17:38:28.956Z",
+      "refreshedAt": "2026-12-24T15:07:16.715Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -132243,7 +132243,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-27T17:38:42.000Z",
+      "refreshedAt": "2026-12-24T15:09:06.303Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -158132,10 +158132,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 19,
-              "forks": 1,
+              "stars": 20,
+              "forks": 2,
               "watchers": 0,
-              "aggregate": 20
+              "aggregate": 22
             },
             "repositorySizeKb": 10,
             "license": {
@@ -158144,7 +158144,7 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T17:38:27.398Z",
+            "refreshedAt": "2026-12-24T15:04:57.341Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -233897,7 +233897,7 @@
               "state": "gray",
               "riskLevel": null,
               "freshness": "unassessed",
-              "currentSha": "e52083cda5d4c48b37bbf026fa659106cc8670a5",
+              "currentSha": "e9c77af13e733b1e14f44e72b89961927a64ebbb",
               "report": null,
               "history": [],
               "historyUrl": null
@@ -233918,10 +233918,10 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-11-27T08:10:29.000Z",
-              "activeWeeks12": 9,
+              "latestSourceActivityAt": "2026-12-23T04:01:19.000Z",
+              "activeWeeks12": 10,
               "weeklyActivity": [
-                true,
+                false,
                 true,
                 true,
                 true,
@@ -233931,8 +233931,8 @@
                 true,
                 true,
                 false,
-                false,
-                false
+                true,
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
@@ -233944,14 +233944,14 @@
               "watchers": 0,
               "aggregate": 25
             },
-            "repositorySizeKb": 260065,
+            "repositorySizeKb": 267022,
             "license": {
               "status": "osi-approved",
               "label": "AGPL-3.0",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T17:38:30.714Z",
+            "refreshedAt": "2026-12-24T15:07:24.051Z",
             "staleSince": null,
             "install": null,
             "fork": {
@@ -270576,7 +270576,7 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T17:38:42.000Z",
+            "refreshedAt": "2026-12-24T15:09:06.303Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -279662,7 +279662,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T17:38:28.956Z",
+            "refreshedAt": "2026-12-24T15:07:16.715Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -301020,7 +301020,7 @@
               "state": "gray",
               "riskLevel": null,
               "freshness": "unassessed",
-              "currentSha": "e52083cda5d4c48b37bbf026fa659106cc8670a5",
+              "currentSha": "e9c77af13e733b1e14f44e72b89961927a64ebbb",
               "report": null,
               "history": [],
               "historyUrl": null
@@ -301041,10 +301041,10 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-11-27T08:10:29.000Z",
-              "activeWeeks12": 9,
+              "latestSourceActivityAt": "2026-12-23T04:01:19.000Z",
+              "activeWeeks12": 10,
               "weeklyActivity": [
-                true,
+                false,
                 true,
                 true,
                 true,
@@ -301054,8 +301054,8 @@
                 true,
                 true,
                 false,
-                false,
-                false
+                true,
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
@@ -301067,14 +301067,14 @@
               "watchers": 0,
               "aggregate": 25
             },
-            "repositorySizeKb": 260065,
+            "repositorySizeKb": 267022,
             "license": {
               "status": "osi-approved",
               "label": "AGPL-3.0",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-27T17:38:30.714Z",
+            "refreshedAt": "2026-12-24T15:07:24.051Z",
             "staleSince": null,
             "install": null,
             "fork": {
