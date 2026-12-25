@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "019d346a45a387ff4bc2b60e41874a61ab97a3fbb76dd30be979e252589802db",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-968073441:darkatse-tauritavern",
+      "inputDigest": "f7f3be6277e345cf579662cafbc38a1e23fb52736d4584954ea3965768bd2bf9",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-27T17:38:12.707Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-968073441",
+    "identity": "github:968073441"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51606094998,
+    "sourceSha": "85e0704645bcb984c52b50454e715c6baf60f78b"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/darkatse-tauritavern.json",
+      "sha256": "da96bbf60fbef946ecc0c5fdd163a56254519eb4acb5790530592103682d3563",
+      "gitBlobSha": "4e83732ce9dfcfe54c95b622006df80607e97a15"
+    }
+  ]
+}
