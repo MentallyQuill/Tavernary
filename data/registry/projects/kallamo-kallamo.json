@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "kallamo-kallamo",
+  "name": "Kallamo",
+  "kind": "frontend",
+  "summary": "A local-first studio for roleplay and long-form writing: a roleplay chat with a living Narrative State, a Worldbuild that keeps your canon, and a Writing Desk for your chapters. Bring your own key or run local models.",
+  "metadata_status": "provisional",
+  "source_id": "github-1265441951",
+  "frontends": ["kallamo"],
+  "primary_function": "frontend",
+  "tags": [],
+  "cataloged_at": "2026-12-26T18:33:24.147Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
