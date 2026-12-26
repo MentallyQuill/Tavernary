@@ -56,16 +56,36 @@ async function catalogCostSnapshot(
   page: Page,
   { removeScanIndicators = false }: { removeScanIndicators?: boolean } = {},
 ) {
+  // The static catalog is visible before React hydrates it. Removing its
+  // server-rendered controls before hydration can cause React to recreate them.
+  // Measure every view from the same hydrated state.
+  await expect(page.locator(".catalog-shell")).toHaveAttribute(
+    "data-hydrated",
+    "true",
+    { timeout: 15_000 },
+  );
   return page.evaluate(
     async ({ removeScanIndicators }) => {
       await new Promise<void>((resolve) =>
         requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
       );
       await new Promise<void>((resolve) => setTimeout(resolve, 250));
+      const scanCounts = () => ({
+        triggers: document.querySelectorAll(
+          ".tavernkeeper-scan-indicator-trigger",
+        ).length,
+        glyphs: document.querySelectorAll('svg[data-icon="scan-fill"]').length,
+      });
+      let scanRemoval: {
+        before: ReturnType<typeof scanCounts>;
+        after: ReturnType<typeof scanCounts>;
+      } | null = null;
       if (removeScanIndicators) {
+        const before = scanCounts();
         document
           .querySelectorAll(".tavernkeeper-scan-indicator-trigger")
           .forEach((element) => element.remove());
+        scanRemoval = { before, after: scanCounts() };
       }
       await new Promise<void>((resolve) =>
         requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
@@ -130,6 +150,7 @@ async function catalogCostSnapshot(
           0,
         ),
         openPopovers: document.querySelectorAll(".tavernkeeper-popover").length,
+        scanRemoval,
         scanGlyphs: document.querySelectorAll('svg[data-icon="scan-fill"]')
           .length,
         svgs: document.querySelectorAll("svg").length,
@@ -242,6 +263,12 @@ test.describe("TavernKeeper catalog performance budget", () => {
       );
 
       expect(featureOff.cards).toBe(full.cards);
+      // Confirm the baseline started from the same complete catalog and
+      // actually removed the controls, before measuring any scroll work.
+      expect(featureOff.scanRemoval).toEqual({
+        before: { triggers: full.cards, glyphs: full.cards },
+        after: { triggers: 0, glyphs: 0 },
+      });
       expect(featureOff.scanGlyphs).toBe(0);
       expect(full.cards).toBeGreaterThan(filtered.cards);
       expect(full.scanGlyphs).toBe(full.cards);
