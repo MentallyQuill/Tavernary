@@ -50434,9 +50434,9 @@
       "latestReleaseAt": null,
       "community": {
         "stars": 30,
-        "forks": 6,
+        "forks": 7,
         "watchers": 1,
-        "aggregate": 37
+        "aggregate": 38
       },
       "repositorySizeKb": 16469,
       "license": {
@@ -50445,7 +50445,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-28T14:41:12.889Z",
+      "refreshedAt": "2026-12-25T15:14:41.593Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -55204,7 +55204,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-28T14:38:48.396Z",
+      "refreshedAt": "2026-12-25T15:07:38.006Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -76020,7 +76020,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-28T14:40:28.800Z",
+      "refreshedAt": "2026-12-25T15:09:03.309Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -127717,6 +127717,138 @@
           "STLoft"
         ],
         "relationships": []
+      }
+    },
+    {
+      "id": "stloft-redbird-tools-ko",
+      "name": "RedBird-Tools-KO",
+      "kind": "extension",
+      "metadataStatus": "curated",
+      "sourceStatus": "healthy",
+      "primaryFunction": "interface-workflow",
+      "summary": "Unofficial Korean edition of the RedBird Tools SillyTavern extension by RedBird, translating all of its menus and help text into Korean and adding a few extra features, maintained separately from the original project.",
+      "canonicalUrl": "https://github.com/STLoft/RedBird-Tools-KO",
+      "catalogedAt": "2026-12-26T06:56:44.260Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "sillytavern",
+          "label": "SillyTavern",
+          "description": "Works with the SillyTavern roleplay frontend."
+        }
+      ],
+      "tags": [
+        {
+          "id": "multilingual",
+          "label": "Multilingual",
+          "description": "Explicitly supports use, authoring, or interfaces in multiple languages.",
+          "facet": "trait"
+        }
+      ],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "540bc3065b30143e534cba4321528d2d47bd786b",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "STLoft"
+        },
+        "contributors": [],
+        "humanContributorCount": 0,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-24T23:51:15.000Z",
+        "activeWeeks12": 7,
+        "weeklyActivity": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": null,
+      "community": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "aggregate": 0
+      },
+      "repositorySizeKb": 21676,
+      "license": {
+        "status": "osi-approved",
+        "label": "AGPL-3.0",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-26T06:56:44.260Z",
+      "staleSince": null,
+      "install": {
+        "kind": "sillytavern-extension-git",
+        "repositoryUrl": "https://github.com/STLoft/RedBird-Tools-KO.git",
+        "branch": null,
+        "manifestPath": "manifest.json",
+        "folderName": "RedBird-Tools-KO"
+      },
+      "fork": {
+        "parentName": "SillyTavern-RedBird-Tools",
+        "parentProjectId": "rebbirdtd-sillytavern-redbird-tools",
+        "parentUrl": null,
+        "status": "published"
+      },
+      "search": {
+        "title": [
+          "RedBird-Tools-KO"
+        ],
+        "aliases": [],
+        "source": [
+          "stloft-redbird-tools-ko",
+          "github-1509577118",
+          "STLoft/RedBird-Tools-KO",
+          "https://github.com/STLoft/RedBird-Tools-KO"
+        ],
+        "summary": [
+          "Unofficial Korean edition of the RedBird Tools SillyTavern extension by RedBird, translating all of its menus and help text into Korean and adding a few extra features, maintained separately from the original project."
+        ],
+        "kind": [
+          "extension"
+        ],
+        "primaryFunction": [
+          "Interface and workflow"
+        ],
+        "tags": [
+          "Multilingual",
+          "multiple languages",
+          "internationalized",
+          "cross-language support"
+        ],
+        "frontends": [
+          "SillyTavern"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "STLoft"
+        ],
+        "relationships": [
+          "SillyTavern-RedBird-Tools",
+          "rebbirdtd-sillytavern-redbird-tools"
+        ]
       }
     },
     {
@@ -230624,7 +230756,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-28T14:40:28.800Z",
+            "refreshedAt": "2026-12-25T15:09:03.309Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -288546,7 +288678,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-28T14:40:28.800Z",
+            "refreshedAt": "2026-12-25T15:09:03.309Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -327544,7 +327676,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-28T14:40:28.800Z",
+            "refreshedAt": "2026-12-25T15:09:03.309Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
