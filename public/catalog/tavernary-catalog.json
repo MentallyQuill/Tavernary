@@ -35779,7 +35779,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-28T16:23:20.008Z",
+      "refreshedAt": "2026-12-26T14:24:57.666Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -46639,7 +46639,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-28T16:23:45.806Z",
+      "refreshedAt": "2026-12-26T14:25:50.876Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -50874,7 +50874,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-28T16:23:49.042Z",
+      "refreshedAt": "2026-12-26T14:25:43.396Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -81538,8 +81538,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "13a1ec9f1155437830f831664b3b3be2f4e72de5",
+        "freshness": "stale",
+        "currentSha": "caa89cf9bfe3bb59664caa18e571b27bcc52d117",
         "report": {
           "reportId": "f82b7c39d8a17039aafd5a97733512a5b55996333963bc581fc8222341fbb956",
           "riskLevel": "low",
@@ -81715,19 +81715,19 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-10-25T21:25:41.000Z",
+        "latestSourceActivityAt": "2026-12-06T16:37:09.000Z",
         "activeWeeks12": 3,
         "weeklyActivity": [
+          false,
+          false,
+          true,
           true,
           false,
+          false,
+          false,
+          false,
+          false,
           true,
-          true,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
           false,
           false
         ],
@@ -81741,7 +81741,7 @@
         "watchers": 0,
         "aggregate": 10
       },
-      "repositorySizeKb": 4346,
+      "repositorySizeKb": 34287,
       "license": {
         "status": "proprietary",
         "label": "Proprietary",
@@ -81786,7 +81786,7 @@
           }
         ]
       },
-      "refreshedAt": "2026-11-28T16:23:18.288Z",
+      "refreshedAt": "2026-12-26T14:24:59.076Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -178806,7 +178806,7 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-28T16:23:49.042Z",
+            "refreshedAt": "2026-12-26T14:25:43.396Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -200221,8 +200221,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "13a1ec9f1155437830f831664b3b3be2f4e72de5",
+              "freshness": "stale",
+              "currentSha": "caa89cf9bfe3bb59664caa18e571b27bcc52d117",
               "report": {
                 "reportId": "f82b7c39d8a17039aafd5a97733512a5b55996333963bc581fc8222341fbb956",
                 "riskLevel": "low",
@@ -200398,19 +200398,19 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-25T21:25:41.000Z",
+              "latestSourceActivityAt": "2026-12-06T16:37:09.000Z",
               "activeWeeks12": 3,
               "weeklyActivity": [
+                false,
+                false,
+                true,
                 true,
                 false,
+                false,
+                false,
+                false,
+                false,
                 true,
-                true,
-                false,
-                false,
-                false,
-                false,
-                false,
-                false,
                 false,
                 false
               ],
@@ -200424,7 +200424,7 @@
               "watchers": 0,
               "aggregate": 10
             },
-            "repositorySizeKb": 4346,
+            "repositorySizeKb": 34287,
             "license": {
               "status": "proprietary",
               "label": "Proprietary",
@@ -200469,7 +200469,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-28T16:23:18.288Z",
+            "refreshedAt": "2026-12-26T14:24:59.076Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -203325,7 +203325,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-28T16:23:20.008Z",
+            "refreshedAt": "2026-12-26T14:24:57.666Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -213684,8 +213684,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "13a1ec9f1155437830f831664b3b3be2f4e72de5",
+              "freshness": "stale",
+              "currentSha": "caa89cf9bfe3bb59664caa18e571b27bcc52d117",
               "report": {
                 "reportId": "f82b7c39d8a17039aafd5a97733512a5b55996333963bc581fc8222341fbb956",
                 "riskLevel": "low",
@@ -213861,19 +213861,19 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-25T21:25:41.000Z",
+              "latestSourceActivityAt": "2026-12-06T16:37:09.000Z",
               "activeWeeks12": 3,
               "weeklyActivity": [
+                false,
+                false,
+                true,
                 true,
                 false,
+                false,
+                false,
+                false,
+                false,
                 true,
-                true,
-                false,
-                false,
-                false,
-                false,
-                false,
-                false,
                 false,
                 false
               ],
@@ -213887,7 +213887,7 @@
               "watchers": 0,
               "aggregate": 10
             },
-            "repositorySizeKb": 4346,
+            "repositorySizeKb": 34287,
             "license": {
               "status": "proprietary",
               "label": "Proprietary",
@@ -213932,7 +213932,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-28T16:23:18.288Z",
+            "refreshedAt": "2026-12-26T14:24:59.076Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -216973,7 +216973,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-28T16:23:20.008Z",
+            "refreshedAt": "2026-12-26T14:24:57.666Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -237012,8 +237012,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "13a1ec9f1155437830f831664b3b3be2f4e72de5",
+              "freshness": "stale",
+              "currentSha": "caa89cf9bfe3bb59664caa18e571b27bcc52d117",
               "report": {
                 "reportId": "f82b7c39d8a17039aafd5a97733512a5b55996333963bc581fc8222341fbb956",
                 "riskLevel": "low",
@@ -237189,19 +237189,19 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-25T21:25:41.000Z",
+              "latestSourceActivityAt": "2026-12-06T16:37:09.000Z",
               "activeWeeks12": 3,
               "weeklyActivity": [
+                false,
+                false,
+                true,
                 true,
                 false,
+                false,
+                false,
+                false,
+                false,
                 true,
-                true,
-                false,
-                false,
-                false,
-                false,
-                false,
-                false,
                 false,
                 false
               ],
@@ -237215,7 +237215,7 @@
               "watchers": 0,
               "aggregate": 10
             },
-            "repositorySizeKb": 4346,
+            "repositorySizeKb": 34287,
             "license": {
               "status": "proprietary",
               "label": "Proprietary",
@@ -237260,7 +237260,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-28T16:23:18.288Z",
+            "refreshedAt": "2026-12-26T14:24:59.076Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -288461,7 +288461,7 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-28T16:23:45.806Z",
+            "refreshedAt": "2026-12-26T14:25:50.876Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -316070,7 +316070,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-28T16:23:20.008Z",
+            "refreshedAt": "2026-12-26T14:24:57.666Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -323659,8 +323659,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "13a1ec9f1155437830f831664b3b3be2f4e72de5",
+              "freshness": "stale",
+              "currentSha": "caa89cf9bfe3bb59664caa18e571b27bcc52d117",
               "report": {
                 "reportId": "f82b7c39d8a17039aafd5a97733512a5b55996333963bc581fc8222341fbb956",
                 "riskLevel": "low",
@@ -323836,19 +323836,19 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-25T21:25:41.000Z",
+              "latestSourceActivityAt": "2026-12-06T16:37:09.000Z",
               "activeWeeks12": 3,
               "weeklyActivity": [
+                false,
+                false,
+                true,
                 true,
                 false,
+                false,
+                false,
+                false,
+                false,
                 true,
-                true,
-                false,
-                false,
-                false,
-                false,
-                false,
-                false,
                 false,
                 false
               ],
@@ -323862,7 +323862,7 @@
               "watchers": 0,
               "aggregate": 10
             },
-            "repositorySizeKb": 4346,
+            "repositorySizeKb": 34287,
             "license": {
               "status": "proprietary",
               "label": "Proprietary",
@@ -323907,7 +323907,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-28T16:23:18.288Z",
+            "refreshedAt": "2026-12-26T14:24:59.076Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -348732,7 +348732,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-28T16:23:20.008Z",
+            "refreshedAt": "2026-12-26T14:24:57.666Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -367991,8 +367991,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "13a1ec9f1155437830f831664b3b3be2f4e72de5",
+              "freshness": "stale",
+              "currentSha": "caa89cf9bfe3bb59664caa18e571b27bcc52d117",
               "report": {
                 "reportId": "f82b7c39d8a17039aafd5a97733512a5b55996333963bc581fc8222341fbb956",
                 "riskLevel": "low",
@@ -368168,19 +368168,19 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-25T21:25:41.000Z",
+              "latestSourceActivityAt": "2026-12-06T16:37:09.000Z",
               "activeWeeks12": 3,
               "weeklyActivity": [
+                false,
+                false,
+                true,
                 true,
                 false,
+                false,
+                false,
+                false,
+                false,
                 true,
-                true,
-                false,
-                false,
-                false,
-                false,
-                false,
-                false,
                 false,
                 false
               ],
@@ -368194,7 +368194,7 @@
               "watchers": 0,
               "aggregate": 10
             },
-            "repositorySizeKb": 4346,
+            "repositorySizeKb": 34287,
             "license": {
               "status": "proprietary",
               "label": "Proprietary",
@@ -368239,7 +368239,7 @@
                 }
               ]
             },
-            "refreshedAt": "2026-11-28T16:23:18.288Z",
+            "refreshedAt": "2026-12-26T14:24:59.076Z",
             "staleSince": null,
             "install": null,
             "fork": null,
