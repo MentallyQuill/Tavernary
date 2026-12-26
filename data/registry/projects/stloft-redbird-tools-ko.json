@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "stloft-redbird-tools-ko",
+  "name": "RedBird-Tools-KO",
+  "kind": "extension",
+  "summary": "Unofficial Korean edition of the RedBird Tools SillyTavern extension by RedBird, translating all of its menus and help text into Korean and adding a few extra features, maintained separately from the original project.",
+  "metadata_status": "curated",
+  "source_id": "github-1509577118",
+  "frontends": ["sillytavern"],
+  "primary_function": "interface-workflow",
+  "tags": ["multilingual"],
+  "cataloged_at": "2026-12-26T06:56:44.260Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
