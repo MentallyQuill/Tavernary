@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "5f5e72bbe59dada141c42874128189aff65dbd73e9997b3ee649dcfad3556fc7",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1292493965:extensionmuncher-thelibrarian",
+      "inputDigest": "1c126a469a673a38746c84f24ea0a048a46dcffa52d0d3714c7bc0439a3c1fcc",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-28T16:26:18.396Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1292493965",
+    "identity": "github:1292493965"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51951130798,
+    "sourceSha": "f4bf896a4ba31b6fd04db6c72549123495a65b9f"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/extensionmuncher-thelibrarian.json",
+      "sha256": "e76efd278a141ec9a5406e803489752905d13957e242b48b7c7dfdde5cf7e411",
+      "gitBlobSha": "69c4be9d09d0bce36cf1b0edb5bd44c267d7b84a"
+    }
+  ]
+}
