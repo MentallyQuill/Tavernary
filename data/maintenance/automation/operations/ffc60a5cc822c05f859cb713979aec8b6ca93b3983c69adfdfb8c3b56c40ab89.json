@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "ffc60a5cc822c05f859cb713979aec8b6ca93b3983c69adfdfb8c3b56c40ab89",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1344136924:siliconlotus-st-worldsapart",
+      "inputDigest": "995c1d8b497671b88669b048365d68d016328dadccf36f8a4f34887148f9427a",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-29T02:55:07.192Z",
+    "nextEligibleAt": null,
+    "expectedSha": "d82369c2e3dd5a6d78bfa82dbd4ce979cee038d2",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-27T14:20:51.421Z",
+  "completedAt": null
+}
