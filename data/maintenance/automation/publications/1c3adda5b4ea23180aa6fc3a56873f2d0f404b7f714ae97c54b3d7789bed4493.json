@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "1c3adda5b4ea23180aa6fc3a56873f2d0f404b7f714ae97c54b3d7789bed4493",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1028124712:chew1976-dynamic-vars",
+      "inputDigest": "191b5e767ad73690847a98534203d0e4e13d7e869cde6e3736278384e2c3c1ee",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T02:04:54.704Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1028124712",
+    "identity": "github:1028124712"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 52111124357,
+    "sourceSha": "bfc695b29fbdd6f183d9643c2070b972f801c4e0"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/chew1976-dynamic-vars.json",
+      "sha256": "519c2ace35f5cf6953e94e38d5d0ee6b378eff4fb601b687eb94290a90d38f4f",
+      "gitBlobSha": "ca9c70b10d98c13e64ca64ec301b08448b28093d"
+    }
+  ]
+}

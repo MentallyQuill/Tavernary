@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "ffc60a5cc822c05f859cb713979aec8b6ca93b3983c69adfdfb8c3b56c40ab89",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1344136924:siliconlotus-st-worldsapart",
+      "inputDigest": "995c1d8b497671b88669b048365d68d016328dadccf36f8a4f34887148f9427a",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T02:55:07.192Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1344136924",
+    "identity": "github:1344136924"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 52112333252,
+    "sourceSha": "efb0e95bf085fdeb77c46a6c985a815d3a7b2465"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/siliconlotus-st-worldsapart.json",
+      "sha256": "c760bb41e2684d25964a41ea6f739e47e1d78cb6f83431254d8cd864d752aa43",
+      "gitBlobSha": "e059dfba201685a4748e9a37846a55189d98d978"
+    }
+  ]
+}
