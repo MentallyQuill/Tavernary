@@ -1,0 +1,20 @@
+{
+  "schema_version": 6,
+  "id": "multihogaurelius-multihogdndframework-standalone",
+  "name": "MultihogDnDFramework-Standalone",
+  "kind": "frontend",
+  "summary": "An AI RPG engine/frontend focused on systemic simulation features and anti-sycophancy. Forked from SillyTavern but trims a lot of outdated bloat from it while adding modern features, such as support for the responses/v1",
+  "metadata_status": "provisional",
+  "source_id": "github-1347886693",
+  "frontends": ["multihogdndframework-standalone"],
+  "primary_function": "frontend",
+  "tags": [],
+  "cataloged_at": "2026-12-27T11:59:07.913Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": { "mode": "automatic" },
+    "tags": { "mode": "automatic" }
+  }
+}
