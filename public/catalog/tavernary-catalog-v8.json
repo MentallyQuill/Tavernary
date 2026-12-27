@@ -51212,7 +51212,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-29T00:50:20.903Z",
+      "refreshedAt": "2026-12-27T11:45:19.909Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -106629,9 +106629,9 @@
       "latestReleaseAt": null,
       "community": {
         "stars": 19,
-        "forks": 1,
+        "forks": 0,
         "watchers": 0,
-        "aggregate": 20
+        "aggregate": 19
       },
       "repositorySizeKb": 362,
       "license": {
@@ -106640,7 +106640,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-29T00:49:13.527Z",
+      "refreshedAt": "2026-12-27T11:34:39.473Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -114856,7 +114856,7 @@
         "state": "gray",
         "riskLevel": null,
         "freshness": "unassessed",
-        "currentSha": "bb32c79a7ad2a4488b152f0fd69f1204589f19b4",
+        "currentSha": "5753a6b43dc8c1a5f37a68b6178acc45e1911abd",
         "report": null,
         "history": [],
         "historyUrl": null
@@ -114870,6 +114870,16 @@
           {
             "provider": "github",
             "login": "Cohee1207",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Geechan",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "TheLonelyDevil9",
             "botOrAi": false
           },
           {
@@ -114889,22 +114899,12 @@
           },
           {
             "provider": "github",
-            "login": "TheLonelyDevil9",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
             "login": "github-actions[bot]",
             "botOrAi": true
           },
           {
             "provider": "github",
             "login": "RossAscends",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Geechan",
             "botOrAi": false
           },
           {
@@ -114920,6 +114920,11 @@
           {
             "provider": "github",
             "login": "WolframRavenwolf",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "voldomero",
             "botOrAi": false
           },
           {
@@ -114964,12 +114969,12 @@
           },
           {
             "provider": "github",
-            "login": "Technologicat",
+            "login": "cloak1505",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "cloak1505",
+            "login": "Technologicat",
             "botOrAi": false
           },
           {
@@ -114999,12 +115004,12 @@
           },
           {
             "provider": "github",
-            "login": "Succubyss",
+            "login": "qvink",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "qvink",
+            "login": "Succubyss",
             "botOrAi": false
           },
           {
@@ -115054,17 +115059,12 @@
           },
           {
             "provider": "github",
-            "login": "HiroseKoichi",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
             "login": "M0ch0",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "AAbushady",
+            "login": "HiroseKoichi",
             "botOrAi": false
           },
           {
@@ -115079,12 +115079,12 @@
           },
           {
             "provider": "github",
-            "login": "mweldon",
+            "login": "AAbushady",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "AlpinDale",
+            "login": "mweldon",
             "botOrAi": false
           },
           {
@@ -115094,12 +115094,22 @@
           },
           {
             "provider": "github",
-            "login": "aisu-wata0",
+            "login": "AlpinDale",
             "botOrAi": false
           },
           {
             "provider": "github",
+            "login": "dependabot[bot]",
+            "botOrAi": true
+          },
+          {
+            "provider": "github",
             "login": "AotianNeo",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "aisu-wata0",
             "botOrAi": false
           },
           {
@@ -115109,17 +115119,22 @@
           },
           {
             "provider": "github",
+            "login": "leandrojofre",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "claude",
+            "botOrAi": true
+          },
+          {
+            "provider": "github",
             "login": "d-ber",
             "botOrAi": false
           },
           {
             "provider": "github",
             "login": "splitclover",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "leandrojofre",
             "botOrAi": false
           },
           {
@@ -115159,7 +115174,17 @@
           },
           {
             "provider": "github",
-            "login": "ThisIsPIRI",
+            "login": "cspiritsong",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "berbant",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "tandede",
             "botOrAi": false
           },
           {
@@ -115169,7 +115194,12 @@
           },
           {
             "provider": "github",
-            "login": "berbant",
+            "login": "ThisIsPIRI",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "AhmerJamilKhan",
             "botOrAi": false
           },
           {
@@ -115180,6 +115210,11 @@
           {
             "provider": "github",
             "login": "Eradev",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Christoph-D",
             "botOrAi": false
           },
           {
@@ -115204,12 +115239,7 @@
           },
           {
             "provider": "github",
-            "login": "Spappz",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Reithan",
+            "login": "DeathStalker471",
             "botOrAi": false
           },
           {
@@ -115219,27 +115249,7 @@
           },
           {
             "provider": "github",
-            "login": "underscorex86",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "sasha0552",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "kwaroran",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "dependabot[bot]",
-            "botOrAi": true
-          },
-          {
-            "provider": "github",
-            "login": "StageDog",
+            "login": "Spappz",
             "botOrAi": false
           },
           {
@@ -115249,12 +115259,7 @@
           },
           {
             "provider": "github",
-            "login": "timerender",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "DeathStalker471",
+            "login": "Reithan",
             "botOrAi": false
           },
           {
@@ -115264,37 +115269,32 @@
           },
           {
             "provider": "github",
+            "login": "timerender",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "StageDog",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "kwaroran",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "sasha0552",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "underscorex86",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "daswer123",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "edk208",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "IceFog72",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "cspiritsong",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "pcpthm",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Christoph-D",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Zhen-Bo",
             "botOrAi": false
           },
           {
@@ -115304,22 +115304,37 @@
           },
           {
             "provider": "github",
-            "login": "vitorfdl",
+            "login": "Zhen-Bo",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "XXpE3",
+            "login": "pcpthm",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Beinsezii",
+            "login": "qwe795138426",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "imesha10",
+            "login": "IceFog72",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "m98bw",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "edk208",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Touch-Night",
             "botOrAi": false
           },
           {
@@ -115329,7 +115344,22 @@
           },
           {
             "provider": "github",
-            "login": "Touch-Night",
+            "login": "imesha10",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Beinsezii",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "XXpE3",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "vitorfdl",
             "botOrAi": false
           },
           {
@@ -115344,11 +115374,6 @@
           },
           {
             "provider": "github",
-            "login": "invisietch",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
             "login": "ayancey",
             "botOrAi": false
           },
@@ -115359,22 +115384,32 @@
           },
           {
             "provider": "github",
-            "login": "valden80",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
             "login": "zgce",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Xrystallized",
+            "login": "CasualAutopsy",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "h-a-s-k",
+            "login": "invisietch",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "valden80",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "octo-patch",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Xrystallized",
             "botOrAi": false
           },
           {
@@ -115394,6 +115429,11 @@
           },
           {
             "provider": "github",
+            "login": "h-a-s-k",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "Memerlin",
             "botOrAi": false
           },
@@ -115404,57 +115444,7 @@
           },
           {
             "provider": "github",
-            "login": "Esalarc",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Ph0rk0z",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "isaac-mcfadyen",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "m-petra-fn",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "snowby666",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "sakhavhyand",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "SolidSnacke",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "CasualAutopsy",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "johnbenac",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "lucyknada",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "ptm0000",
+            "login": "tincansimagine",
             "botOrAi": false
           },
           {
@@ -115464,23 +115454,58 @@
           },
           {
             "provider": "github",
-            "login": "tincansimagine",
+            "login": "ptm0000",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "zerofata",
+            "login": "lucyknada",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "wrvsrx",
+            "login": "johnbenac",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "fizzAI",
+            "login": "SolidSnacke",
             "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "sakhavhyand",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "snowby666",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "m-petra-fn",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "isaac-mcfadyen",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Ph0rk0z",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Esalarc",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "reisen-bot[bot]",
+            "botOrAi": true
           },
           {
             "provider": "github",
@@ -115494,12 +115519,37 @@
           },
           {
             "provider": "github",
-            "login": "blueswolf",
+            "login": "Deathspike",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "YunZLu",
+            "login": "wrvsrx",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "zerofata",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "fizzAI",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "MoonlightByte",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "SenatusSPQR1",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Hydroerotic",
             "botOrAi": false
           },
           {
@@ -115509,7 +115559,7 @@
           },
           {
             "provider": "github",
-            "login": "Deathspike",
+            "login": "GregW6",
             "botOrAi": false
           },
           {
@@ -115534,22 +115584,12 @@
           },
           {
             "provider": "github",
-            "login": "GregW6",
+            "login": "LenAnderson",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "yar3333",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "voldomero",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Therosin",
+            "login": "Max-Gomez",
             "botOrAi": false
           },
           {
@@ -115559,52 +115599,37 @@
           },
           {
             "provider": "github",
-            "login": "octo-patch",
+            "login": "Therosin",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "LenAnderson",
+            "login": "yar3333",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Hydroerotic",
+            "login": "YunZLu",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "augusteo",
+            "login": "blueswolf",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "X00LA",
+            "login": "bal-spec",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "ZhenyaPav",
+            "login": "error-usernotavailable",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "anmelus",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "buzz",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "caesarw",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "cloudskytian",
+            "login": "drake1138",
             "botOrAi": false
           },
           {
@@ -115614,7 +115639,42 @@
           },
           {
             "provider": "github",
-            "login": "drake1138",
+            "login": "cloudskytian",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "caesarw",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "buzz",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "anmelus",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "ZhenyaPav",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "X00LA",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "b84330808",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "augusteo",
             "botOrAi": false
           },
           {
@@ -115629,22 +115689,17 @@
           },
           {
             "provider": "github",
-            "login": "error-usernotavailable",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "iarna",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "bal-spec",
+            "login": "KhreedAI",
             "botOrAi": false
           },
           {
             "provider": "github",
             "login": "P3il4",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "KeFan-J",
             "botOrAi": false
           },
           {
@@ -115655,11 +115710,6 @@
           {
             "provider": "github",
             "login": "Ivruix",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "henk717",
             "botOrAi": false
           },
           {
@@ -115680,6 +115730,16 @@
           {
             "provider": "github",
             "login": "uberubert",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "sarankumar1325",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "realyxl",
             "botOrAi": false
           },
           {
@@ -115710,6 +115770,11 @@
           {
             "provider": "github",
             "login": "my-alt-acct",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "kings9527",
             "botOrAi": false
           },
           {
@@ -115749,6 +115814,11 @@
           },
           {
             "provider": "github",
+            "login": "Destroyer140",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "dvejmz",
             "botOrAi": false
           },
@@ -115779,17 +115849,7 @@
           },
           {
             "provider": "github",
-            "login": "andrempiva",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
             "login": "BooleanWhale",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "bubfix",
             "botOrAi": false
           },
           {
@@ -115799,17 +115859,22 @@
           },
           {
             "provider": "github",
+            "login": "andrempiva",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "bubfix",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "cxmplex",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "rsxdalv",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "PeterDaveHello",
+            "login": "AzureKarasuba",
             "botOrAi": false
           },
           {
@@ -115819,7 +115884,22 @@
           },
           {
             "provider": "github",
-            "login": "AzureKarasuba",
+            "login": "rsxdalv",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "iarna",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Teashrock",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "PeterDaveHello",
             "botOrAi": false
           },
           {
@@ -115839,42 +115919,7 @@
           },
           {
             "provider": "github",
-            "login": "KhreedAI",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Kristyku",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "racinmat",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "toby3d",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Meus-Artis",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Miiiikachu",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
             "login": "Ni-co-la-s",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "mooki000",
             "botOrAi": false
           },
           {
@@ -115884,117 +115929,37 @@
           },
           {
             "provider": "github",
-            "login": "yarathenomad",
+            "login": "mooki000",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "CodeBoy2006",
+            "login": "Miiiikachu",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "tandede",
+            "login": "Meus-Artis",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Zhongyi-Lu",
+            "login": "toby3d",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "aalizelau",
+            "login": "racinmat",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "adventchilde",
+            "login": "Lockyer228",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "aikitoria",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "axAilotl",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "allen9441",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "allo-",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "anachronous",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "ashishch432",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "bbastex",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "blackmesataiwan",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "bumprat",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "ceruleandeep",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "cierru",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "crsp6447",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "closuretxt",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "coffeegrind123",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "rdeforest",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Rojikku",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Roland4396",
+            "login": "Kristyku",
             "botOrAi": false
           },
           {
@@ -116004,7 +115969,42 @@
           },
           {
             "provider": "github",
-            "login": "SenatusSPQR1",
+            "login": "sdesalcala",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Roland4396",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Rojikku",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "rdeforest",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "rigbyb",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "rwflan",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "manthanawgan",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "saurabh2413001",
             "botOrAi": false
           },
           {
@@ -116019,12 +116019,22 @@
           },
           {
             "provider": "github",
+            "login": "SilenceLurker",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "chansey97",
             "botOrAi": false
           },
           {
             "provider": "github",
             "login": "egirlmilkers",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "CodeBySonu95",
             "botOrAi": false
           },
           {
@@ -116054,172 +116064,177 @@
           },
           {
             "provider": "github",
-            "login": "stevelittlefish",
+            "login": "mtibke",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "TanJeeSchuan",
+            "login": "myagizmaktav",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Tantoofaaz777",
+            "login": "Mijyuoon",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Teashrock",
+            "login": "Moli13337",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "tensornull",
+            "login": "Archeb",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "unnaturaldeveloper",
+            "login": "NicodeSS",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Surye",
+            "login": "nbrown725",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "wbruna",
+            "login": "ransxd",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "WanderingMouse",
+            "login": "NodudeWasTaken",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "YKDZ",
+            "login": "oslatt",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "mekineer-com",
+            "login": "ofri-peretz",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "mrguymiah",
+            "login": "sakalond",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "nfuller286",
+            "login": "LazyPeterGriffin",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "nonenothingnada",
+            "login": "xavisavvy",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "omahs",
+            "login": "QiuLsG",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "pandora-s-git",
+            "login": "qychen2001",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "poipoi300",
+            "login": "Quairon-Nailo",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "primorLee",
+            "login": "Radovenchyk",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "realyxl",
+            "login": "digiwombat",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "saitewasreset",
+            "login": "Rawi1005",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "san-tian",
+            "login": "allen9441",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "shanmaocc",
+            "login": "allo-",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "shifusen329",
+            "login": "anachronous",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "sirius422",
+            "login": "arigoru",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "megagarf",
+            "login": "ashishch432",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "test157t",
+            "login": "bbastex",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "thecaptain789",
+            "login": "blackmesataiwan",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "theo77186",
+            "login": "bluekeyboards",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "theunstableman",
+            "login": "bumprat",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "toastli",
+            "login": "Swingrotten",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "voodoohop",
+            "login": "ceruleandeep",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "tsukiyakami",
+            "login": "cierru",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "zeroDtree",
+            "login": "closuretxt",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "zhongerxll",
+            "login": "coffeegrind123",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "crsp6447",
             "botOrAi": false
           },
           {
@@ -116259,92 +116274,137 @@
           },
           {
             "provider": "github",
-            "login": "f-eg",
+            "login": "stevelittlefish",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "felger1115",
+            "login": "TanJeeSchuan",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "guozi-lab",
+            "login": "tanishqbaweja",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "guoql666",
+            "login": "Tantoofaaz777",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "gwentman",
+            "login": "tensornull",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "hexa4ce",
+            "login": "RealThanhNguyxn",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "huisman",
+            "login": "tkabala",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "issues-opener",
+            "login": "unnaturaldeveloper",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "kashmirmydon",
+            "login": "Surye",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "kilonova1832",
+            "login": "wbruna",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "kings9527",
+            "login": "WanderingMouse",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "kir-gadjello",
+            "login": "YKDZ",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "kokansei",
+            "login": "yarathenomad",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "leopardracer",
+            "login": "CodeBoy2006",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "dylenyedc",
+            "login": "Yueliup",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "mashwell",
+            "login": "czainzaheer-png",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "maxime-fleury",
+            "login": "rightgenius",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Zhongyi-Lu",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "aalizelau",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "adventchilde",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "aikitoria",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "axAilotl",
             "botOrAi": false
           },
           {
             "provider": "github",
             "login": "02loka",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "CaseyHaralson",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "hermanrous",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "chrisbennight",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "kaiser-chris",
             "botOrAi": false
           },
           {
@@ -116355,6 +116415,11 @@
           {
             "provider": "github",
             "login": "DN2331",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "DaDarlian-Warna",
             "botOrAi": false
           },
           {
@@ -116399,6 +116464,11 @@
           },
           {
             "provider": "github",
+            "login": "TheLocalDrummer",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "EX3-0",
             "botOrAi": false
           },
@@ -116409,57 +116479,12 @@
           },
           {
             "provider": "github",
-            "login": "m98bw",
+            "login": "eduard93",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Enerccio",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "EugeoSynthesisThirtyTwo",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "fishBone000",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Feldherren",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "frankschubert",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Fensterbank",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Fyphen1223",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "GERNOMA",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "GentleBurr",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "GhostXia",
+            "login": "Elowen42",
             "botOrAi": false
           },
           {
@@ -116529,6 +116554,11 @@
           },
           {
             "provider": "github",
+            "login": "aniketkrs",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "AphidGit",
             "botOrAi": false
           },
@@ -116554,177 +116584,17 @@
           },
           {
             "provider": "github",
+            "login": "Bruce-Yii",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "CloudCompile",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "CaseyHaralson",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "chrisbennight",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "kaiser-chris",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Claude",
-            "botOrAi": true
-          },
-          {
-            "provider": "github",
-            "login": "plumface-gcc",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "MakksSh",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "malformed-c",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "manthanawgan",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "mtibke",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Max-Gomez",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Mijyuoon",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Moli13337",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "NicodeSS",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "nbrown725",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "ransxd",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "NodudeWasTaken",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "sakalond",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "LazyPeterGriffin",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "xavisavvy",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "QiuLsG",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "qychen2001",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Quairon-Nailo",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Radovenchyk",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "digiwombat",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Rawi1005",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "rwflan",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "rigbyb",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "GoldenglowMeow",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Goshe-nite",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Halsey1006",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "hcsum",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Hime-Hina",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "Huge",
-            "botOrAi": false
-          },
-          {
-            "provider": "github",
-            "login": "dopp1e",
+            "login": "Enerccio",
             "botOrAi": false
           },
           {
@@ -116784,12 +116654,12 @@
           },
           {
             "provider": "github",
-            "login": "pi6am",
+            "login": "Llhhy1",
             "botOrAi": false
           },
           {
             "provider": "github",
-            "login": "Lockyer228",
+            "login": "pi6am",
             "botOrAi": false
           },
           {
@@ -116806,17 +116676,146 @@
             "provider": "github",
             "login": "maeeeeee",
             "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "mahfuz-rahman007",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "plumface-gcc",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "MakksSh",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "malformed-c",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Manoj7ar",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "EugeoSynthesisThirtyTwo",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "fishBone000",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "FallenWolfstar",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Feldherren",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "frankschubert",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Fensterbank",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "fyne4247",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Fyphen1223",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "GERNOMA",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "GentleBurr",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "GhostXia",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "GlacierCifer",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "GoldenglowMeow",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Goshe-nite",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Halsey1006",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "hcsum",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "henk717",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Hime-Hina",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "Huge",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "IMJoyJ",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "dopp1e",
+            "botOrAi": false
           }
         ],
-        "humanContributorCount": 384,
+        "humanContributorCount": 383,
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-25T19:33:59.000Z",
-        "activeWeeks12": 5,
+        "latestSourceActivityAt": "2026-12-25T07:34:07.000Z",
+        "activeWeeks12": 7,
         "weeklyActivity": [
           true,
-          true,
           false,
           true,
           true,
@@ -116825,27 +116824,28 @@
           false,
           true,
           false,
-          false,
-          false
+          true,
+          true,
+          true
         ],
-        "evidenceStatus": "complete",
+        "evidenceStatus": "provisional",
         "dormant": false
       },
-      "latestReleaseAt": "2026-11-25T21:26:39.000Z",
+      "latestReleaseAt": "2026-12-25T14:24:34.000Z",
       "community": {
-        "stars": 164,
-        "forks": 25,
-        "watchers": 5,
-        "aggregate": 194
+        "stars": 171,
+        "forks": 27,
+        "watchers": 6,
+        "aggregate": 204
       },
-      "repositorySizeKb": 484854,
+      "repositorySizeKb": 562317,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-29T00:02:25.100Z",
+      "refreshedAt": "2026-12-27T11:30:55.674Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -116899,16 +116899,17 @@
         "maintainers": [
           "SillyBunnyTeam",
           "Cohee1207",
+          "Geechan",
+          "TheLonelyDevil9",
           "Wolfsblvt",
           "web-flow",
           "platberlitz",
-          "TheLonelyDevil9",
           "github-actions[bot]",
           "RossAscends",
-          "Geechan",
           "valadaptive",
           "Tony-sama",
           "WolframRavenwolf",
+          "voldomero",
           "cunnymessiah",
           "kingbri1",
           "city-unit",
@@ -116917,15 +116918,15 @@
           "RealBeepMcJeep",
           "bmen25124",
           "BPplays",
-          "Technologicat",
           "cloak1505",
+          "Technologicat",
           "Dakraid",
           "steve02081504",
           "DonMoralez",
           "artisticMink",
           "Bronya-Rand",
-          "Succubyss",
           "qvink",
+          "Succubyss",
           "deffcolony",
           "Yokayo",
           "DeclineThyself",
@@ -116935,20 +116936,22 @@
           "PasserDreamer",
           "Tosd0",
           "Copilot",
-          "HiroseKoichi",
           "M0ch0",
-          "AAbushady",
+          "HiroseKoichi",
           "Erquint",
           "kalomaze",
+          "AAbushady",
           "mweldon",
-          "AlpinDale",
           "Vibecoder9000",
-          "aisu-wata0",
+          "AlpinDale",
+          "dependabot[bot]",
           "AotianNeo",
+          "aisu-wata0",
           "equal-l2",
+          "leandrojofre",
+          "claude",
           "d-ber",
           "splitclover",
-          "leandrojofre",
           "Risenafis",
           "DreamGenX",
           "majick",
@@ -116956,117 +116959,127 @@
           "QuantumEntangledAndy",
           "NiklasWilson",
           "DarokCx",
-          "ThisIsPIRI",
-          "tgies",
+          "cspiritsong",
           "berbant",
+          "tandede",
+          "tgies",
+          "ThisIsPIRI",
+          "AhmerJamilKhan",
           "erew123",
           "Eradev",
+          "Christoph-D",
           "awaae001",
           "InspectorCaracal",
           "v3ucn",
           "pyrater",
-          "Spappz",
-          "Reithan",
-          "deciare",
-          "underscorex86",
-          "sasha0552",
-          "kwaroran",
-          "dependabot[bot]",
-          "StageDog",
-          "Samueras",
-          "timerender",
           "DeathStalker471",
+          "deciare",
+          "Spappz",
+          "Samueras",
+          "Reithan",
           "DAurielS",
+          "timerender",
+          "StageDog",
+          "kwaroran",
+          "sasha0552",
+          "underscorex86",
           "daswer123",
-          "edk208",
-          "IceFog72",
-          "cspiritsong",
-          "pcpthm",
-          "Christoph-D",
-          "Zhen-Bo",
           "nyxkrage",
-          "vitorfdl",
-          "XXpE3",
-          "Beinsezii",
-          "imesha10",
-          "Jasonnor",
+          "Zhen-Bo",
+          "pcpthm",
+          "qwe795138426",
+          "IceFog72",
+          "m98bw",
+          "edk208",
           "Touch-Night",
+          "Jasonnor",
+          "imesha10",
+          "Beinsezii",
+          "XXpE3",
+          "vitorfdl",
           "DocShotgun",
           "xz-dev",
-          "invisietch",
           "ayancey",
           "AlexVeeBee",
-          "valden80",
           "zgce",
+          "CasualAutopsy",
+          "invisietch",
+          "valden80",
+          "octo-patch",
           "Xrystallized",
-          "h-a-s-k",
           "IkariDevGIT",
           "khanonnie",
           "LumiWasTaken",
+          "h-a-s-k",
           "Memerlin",
           "subzero5544",
-          "Esalarc",
-          "Ph0rk0z",
-          "isaac-mcfadyen",
-          "m-petra-fn",
-          "snowby666",
-          "sakhavhyand",
-          "SolidSnacke",
-          "CasualAutopsy",
-          "johnbenac",
-          "lucyknada",
-          "ptm0000",
-          "smirgol",
           "tincansimagine",
-          "zerofata",
-          "wrvsrx",
-          "fizzAI",
+          "smirgol",
+          "ptm0000",
+          "lucyknada",
+          "johnbenac",
+          "SolidSnacke",
+          "sakhavhyand",
+          "snowby666",
+          "m-petra-fn",
+          "isaac-mcfadyen",
+          "Ph0rk0z",
+          "Esalarc",
+          "reisen-bot[bot]",
           "mightytribble",
           "docfail",
-          "blueswolf",
-          "YunZLu",
-          "eugencowie",
           "Deathspike",
+          "wrvsrx",
+          "zerofata",
+          "fizzAI",
+          "MoonlightByte",
+          "SenatusSPQR1",
+          "Hydroerotic",
+          "eugencowie",
+          "GregW6",
           "FriedCaper",
           "Boof2015",
           "SSJGabraham",
           "BahamutRU",
-          "GregW6",
-          "yar3333",
-          "voldomero",
-          "Therosin",
-          "SpicyMarinara",
-          "octo-patch",
           "LenAnderson",
-          "Hydroerotic",
-          "augusteo",
-          "X00LA",
-          "ZhenyaPav",
-          "anmelus",
-          "buzz",
-          "caesarw",
-          "cloudskytian",
-          "dllt98",
+          "Max-Gomez",
+          "SpicyMarinara",
+          "Therosin",
+          "yar3333",
+          "YunZLu",
+          "blueswolf",
+          "bal-spec",
+          "error-usernotavailable",
           "drake1138",
+          "dllt98",
+          "cloudskytian",
+          "caesarw",
+          "buzz",
+          "anmelus",
+          "ZhenyaPav",
+          "X00LA",
+          "b84330808",
+          "augusteo",
           "Vhallo",
           "Trahloc",
-          "error-usernotavailable",
-          "iarna",
-          "bal-spec",
+          "KhreedAI",
           "P3il4",
+          "KeFan-J",
           "Kas1o",
           "Ivruix",
-          "henk717",
           "A1KESH1",
           "junshanxu",
           "wickedcode01",
           "uberubert",
+          "sarankumar1325",
+          "realyxl",
           "Pardeshx",
           "powercaller",
           "parsedone",
           "ouoertheo",
           "oobabooga",
           "my-alt-acct",
+          "kings9527",
           "gakada",
           "gd1551",
           "KTibow",
@@ -117074,101 +117087,91 @@
           "eltociear",
           "Finadil",
           "Hakirus",
+          "Destroyer140",
           "dvejmz",
           "Cyberes",
           "CoryG89",
           "AliceRabbit",
           "chungchandev",
           "Brioch",
-          "andrempiva",
           "BooleanWhale",
-          "bubfix",
           "AyeeMinerva",
+          "andrempiva",
+          "bubfix",
           "cxmplex",
-          "rsxdalv",
-          "PeterDaveHello",
-          "SammCheese",
           "AzureKarasuba",
+          "SammCheese",
+          "rsxdalv",
+          "iarna",
+          "Teashrock",
+          "PeterDaveHello",
           "Pavdig",
           "paniphons",
           "NijikaMyWaifu",
-          "KhreedAI",
-          "Kristyku",
-          "racinmat",
-          "toby3d",
-          "Meus-Artis",
-          "Miiiikachu",
           "Ni-co-la-s",
-          "mooki000",
           "NearEDGE",
-          "yarathenomad",
-          "CodeBoy2006",
-          "tandede",
-          "Zhongyi-Lu",
-          "aalizelau",
-          "adventchilde",
-          "aikitoria",
-          "axAilotl",
-          "allen9441",
-          "allo-",
-          "anachronous",
-          "ashishch432",
-          "bbastex",
-          "blackmesataiwan",
-          "bumprat",
-          "ceruleandeep",
-          "cierru",
-          "crsp6447",
-          "closuretxt",
-          "coffeegrind123",
-          "rdeforest",
-          "Rojikku",
-          "Roland4396",
+          "mooki000",
+          "Miiiikachu",
+          "Meus-Artis",
+          "toby3d",
+          "racinmat",
+          "Lockyer228",
+          "Kristyku",
           "Sanitised",
-          "SenatusSPQR1",
+          "sdesalcala",
+          "Roland4396",
+          "Rojikku",
+          "rdeforest",
+          "rigbyb",
+          "rwflan",
+          "manthanawgan",
+          "saurabh2413001",
           "annoawesome",
           "Ristellise",
+          "SilenceLurker",
           "chansey97",
           "egirlmilkers",
+          "CodeBySonu95",
           "UrBoiTom",
           "Spacellary",
           "SrJuggernaut",
           "Stagnating",
           "Reisenbug",
-          "stevelittlefish",
-          "TanJeeSchuan",
-          "Tantoofaaz777",
-          "Teashrock",
-          "tensornull",
-          "unnaturaldeveloper",
-          "Surye",
-          "wbruna",
-          "WanderingMouse",
-          "YKDZ",
-          "mekineer-com",
-          "mrguymiah",
-          "nfuller286",
-          "nonenothingnada",
-          "omahs",
-          "pandora-s-git",
-          "poipoi300",
-          "primorLee",
-          "realyxl",
-          "saitewasreset",
-          "san-tian",
-          "shanmaocc",
-          "shifusen329",
-          "sirius422",
-          "megagarf",
-          "test157t",
-          "thecaptain789",
-          "theo77186",
-          "theunstableman",
-          "toastli",
-          "voodoohop",
-          "tsukiyakami",
-          "zeroDtree",
-          "zhongerxll",
+          "mtibke",
+          "myagizmaktav",
+          "Mijyuoon",
+          "Moli13337",
+          "Archeb",
+          "NicodeSS",
+          "nbrown725",
+          "ransxd",
+          "NodudeWasTaken",
+          "oslatt",
+          "ofri-peretz",
+          "sakalond",
+          "LazyPeterGriffin",
+          "xavisavvy",
+          "QiuLsG",
+          "qychen2001",
+          "Quairon-Nailo",
+          "Radovenchyk",
+          "digiwombat",
+          "Rawi1005",
+          "allen9441",
+          "allo-",
+          "anachronous",
+          "arigoru",
+          "ashishch432",
+          "bbastex",
+          "blackmesataiwan",
+          "bluekeyboards",
+          "bumprat",
+          "Swingrotten",
+          "ceruleandeep",
+          "cierru",
+          "closuretxt",
+          "coffeegrind123",
+          "crsp6447",
           "daiaji",
           "duncannah",
           "epyllia",
@@ -117176,26 +117179,36 @@
           "ershang-fireworks",
           "evpeople",
           "fathom0324",
-          "f-eg",
-          "felger1115",
-          "guozi-lab",
-          "guoql666",
-          "gwentman",
-          "hexa4ce",
-          "huisman",
-          "issues-opener",
-          "kashmirmydon",
-          "kilonova1832",
-          "kings9527",
-          "kir-gadjello",
-          "kokansei",
-          "leopardracer",
-          "dylenyedc",
-          "mashwell",
-          "maxime-fleury",
+          "stevelittlefish",
+          "TanJeeSchuan",
+          "tanishqbaweja",
+          "Tantoofaaz777",
+          "tensornull",
+          "RealThanhNguyxn",
+          "tkabala",
+          "unnaturaldeveloper",
+          "Surye",
+          "wbruna",
+          "WanderingMouse",
+          "YKDZ",
+          "yarathenomad",
+          "CodeBoy2006",
+          "Yueliup",
+          "czainzaheer-png",
+          "rightgenius",
+          "Zhongyi-Lu",
+          "aalizelau",
+          "adventchilde",
+          "aikitoria",
+          "axAilotl",
           "02loka",
+          "CaseyHaralson",
+          "hermanrous",
+          "chrisbennight",
+          "kaiser-chris",
           "Crush0",
           "DN2331",
+          "DaDarlian-Warna",
           "Dalethium",
           "witten",
           "Dclef",
@@ -117204,19 +117217,11 @@
           "D1m7asis",
           "Doa86",
           "DragonFSKY",
+          "TheLocalDrummer",
           "EX3-0",
           "Ecalose",
-          "m98bw",
-          "Enerccio",
-          "EugeoSynthesisThirtyTwo",
-          "fishBone000",
-          "Feldherren",
-          "frankschubert",
-          "Fensterbank",
-          "Fyphen1223",
-          "GERNOMA",
-          "GentleBurr",
-          "GhostXia",
+          "eduard93",
+          "Elowen42",
           "0x4kgi",
           "9nbf7c4q6b-lgtm",
           "AeonBlack",
@@ -117230,46 +117235,15 @@
           "AndSi-327",
           "soyangel",
           "pAnhTri",
+          "aniketkrs",
           "AphidGit",
           "Autumnlight02",
           "blueberrys",
           "BlueprintCoding",
           "BrendanMcCauley",
+          "Bruce-Yii",
           "CloudCompile",
-          "CaseyHaralson",
-          "chrisbennight",
-          "kaiser-chris",
-          "Claude",
-          "plumface-gcc",
-          "MakksSh",
-          "malformed-c",
-          "manthanawgan",
-          "mtibke",
-          "Max-Gomez",
-          "Mijyuoon",
-          "Moli13337",
-          "NicodeSS",
-          "nbrown725",
-          "ransxd",
-          "NodudeWasTaken",
-          "sakalond",
-          "LazyPeterGriffin",
-          "xavisavvy",
-          "QiuLsG",
-          "qychen2001",
-          "Quairon-Nailo",
-          "Radovenchyk",
-          "digiwombat",
-          "Rawi1005",
-          "rwflan",
-          "rigbyb",
-          "GoldenglowMeow",
-          "Goshe-nite",
-          "Halsey1006",
-          "hcsum",
-          "Hime-Hina",
-          "Huge",
-          "dopp1e",
+          "Enerccio",
           "Jay4242",
           "paradox460",
           "jenrzzz",
@@ -117281,11 +117255,37 @@
           "KegaPlayer",
           "Kexus",
           "LammyShark",
+          "Llhhy1",
           "pi6am",
-          "Lockyer228",
           "lukasstraub2",
           "madobeichika",
-          "maeeeeee"
+          "maeeeeee",
+          "mahfuz-rahman007",
+          "plumface-gcc",
+          "MakksSh",
+          "malformed-c",
+          "Manoj7ar",
+          "EugeoSynthesisThirtyTwo",
+          "fishBone000",
+          "FallenWolfstar",
+          "Feldherren",
+          "frankschubert",
+          "Fensterbank",
+          "fyne4247",
+          "Fyphen1223",
+          "GERNOMA",
+          "GentleBurr",
+          "GhostXia",
+          "GlacierCifer",
+          "GoldenglowMeow",
+          "Goshe-nite",
+          "Halsey1006",
+          "hcsum",
+          "henk717",
+          "Hime-Hina",
+          "Huge",
+          "IMJoyJ",
+          "dopp1e"
         ],
         "relationships": []
       }
@@ -165772,7 +165772,7 @@
               "state": "gray",
               "riskLevel": null,
               "freshness": "unassessed",
-              "currentSha": "bb32c79a7ad2a4488b152f0fd69f1204589f19b4",
+              "currentSha": "5753a6b43dc8c1a5f37a68b6178acc45e1911abd",
               "report": null,
               "history": [],
               "historyUrl": null
@@ -165786,6 +165786,16 @@
                 {
                   "provider": "github",
                   "login": "Cohee1207",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Geechan",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "TheLonelyDevil9",
                   "botOrAi": false
                 },
                 {
@@ -165805,22 +165815,12 @@
                 },
                 {
                   "provider": "github",
-                  "login": "TheLonelyDevil9",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
                   "login": "github-actions[bot]",
                   "botOrAi": true
                 },
                 {
                   "provider": "github",
                   "login": "RossAscends",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Geechan",
                   "botOrAi": false
                 },
                 {
@@ -165836,6 +165836,11 @@
                 {
                   "provider": "github",
                   "login": "WolframRavenwolf",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "voldomero",
                   "botOrAi": false
                 },
                 {
@@ -165880,12 +165885,12 @@
                 },
                 {
                   "provider": "github",
-                  "login": "Technologicat",
+                  "login": "cloak1505",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "cloak1505",
+                  "login": "Technologicat",
                   "botOrAi": false
                 },
                 {
@@ -165915,12 +165920,12 @@
                 },
                 {
                   "provider": "github",
-                  "login": "Succubyss",
+                  "login": "qvink",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "qvink",
+                  "login": "Succubyss",
                   "botOrAi": false
                 },
                 {
@@ -165970,17 +165975,12 @@
                 },
                 {
                   "provider": "github",
-                  "login": "HiroseKoichi",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
                   "login": "M0ch0",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "AAbushady",
+                  "login": "HiroseKoichi",
                   "botOrAi": false
                 },
                 {
@@ -165995,12 +165995,12 @@
                 },
                 {
                   "provider": "github",
-                  "login": "mweldon",
+                  "login": "AAbushady",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "AlpinDale",
+                  "login": "mweldon",
                   "botOrAi": false
                 },
                 {
@@ -166010,12 +166010,22 @@
                 },
                 {
                   "provider": "github",
-                  "login": "aisu-wata0",
+                  "login": "AlpinDale",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
+                  "login": "dependabot[bot]",
+                  "botOrAi": true
+                },
+                {
+                  "provider": "github",
                   "login": "AotianNeo",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "aisu-wata0",
                   "botOrAi": false
                 },
                 {
@@ -166025,17 +166035,22 @@
                 },
                 {
                   "provider": "github",
+                  "login": "leandrojofre",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "claude",
+                  "botOrAi": true
+                },
+                {
+                  "provider": "github",
                   "login": "d-ber",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
                   "login": "splitclover",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "leandrojofre",
                   "botOrAi": false
                 },
                 {
@@ -166075,7 +166090,17 @@
                 },
                 {
                   "provider": "github",
-                  "login": "ThisIsPIRI",
+                  "login": "cspiritsong",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "berbant",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "tandede",
                   "botOrAi": false
                 },
                 {
@@ -166085,7 +166110,12 @@
                 },
                 {
                   "provider": "github",
-                  "login": "berbant",
+                  "login": "ThisIsPIRI",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "AhmerJamilKhan",
                   "botOrAi": false
                 },
                 {
@@ -166096,6 +166126,11 @@
                 {
                   "provider": "github",
                   "login": "Eradev",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Christoph-D",
                   "botOrAi": false
                 },
                 {
@@ -166120,12 +166155,7 @@
                 },
                 {
                   "provider": "github",
-                  "login": "Spappz",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Reithan",
+                  "login": "DeathStalker471",
                   "botOrAi": false
                 },
                 {
@@ -166135,27 +166165,7 @@
                 },
                 {
                   "provider": "github",
-                  "login": "underscorex86",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "sasha0552",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "kwaroran",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "dependabot[bot]",
-                  "botOrAi": true
-                },
-                {
-                  "provider": "github",
-                  "login": "StageDog",
+                  "login": "Spappz",
                   "botOrAi": false
                 },
                 {
@@ -166165,12 +166175,7 @@
                 },
                 {
                   "provider": "github",
-                  "login": "timerender",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "DeathStalker471",
+                  "login": "Reithan",
                   "botOrAi": false
                 },
                 {
@@ -166180,37 +166185,32 @@
                 },
                 {
                   "provider": "github",
+                  "login": "timerender",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "StageDog",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "kwaroran",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "sasha0552",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "underscorex86",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "daswer123",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "edk208",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "IceFog72",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "cspiritsong",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "pcpthm",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Christoph-D",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Zhen-Bo",
                   "botOrAi": false
                 },
                 {
@@ -166220,22 +166220,37 @@
                 },
                 {
                   "provider": "github",
-                  "login": "vitorfdl",
+                  "login": "Zhen-Bo",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "XXpE3",
+                  "login": "pcpthm",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "Beinsezii",
+                  "login": "qwe795138426",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "imesha10",
+                  "login": "IceFog72",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "m98bw",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "edk208",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Touch-Night",
                   "botOrAi": false
                 },
                 {
@@ -166245,7 +166260,22 @@
                 },
                 {
                   "provider": "github",
-                  "login": "Touch-Night",
+                  "login": "imesha10",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Beinsezii",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "XXpE3",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "vitorfdl",
                   "botOrAi": false
                 },
                 {
@@ -166260,11 +166290,6 @@
                 },
                 {
                   "provider": "github",
-                  "login": "invisietch",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
                   "login": "ayancey",
                   "botOrAi": false
                 },
@@ -166275,22 +166300,32 @@
                 },
                 {
                   "provider": "github",
-                  "login": "valden80",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
                   "login": "zgce",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "Xrystallized",
+                  "login": "CasualAutopsy",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "h-a-s-k",
+                  "login": "invisietch",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "valden80",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "octo-patch",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Xrystallized",
                   "botOrAi": false
                 },
                 {
@@ -166310,6 +166345,11 @@
                 },
                 {
                   "provider": "github",
+                  "login": "h-a-s-k",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "Memerlin",
                   "botOrAi": false
                 },
@@ -166320,57 +166360,7 @@
                 },
                 {
                   "provider": "github",
-                  "login": "Esalarc",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Ph0rk0z",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "isaac-mcfadyen",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "m-petra-fn",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "snowby666",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "sakhavhyand",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "SolidSnacke",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "CasualAutopsy",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "johnbenac",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "lucyknada",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "ptm0000",
+                  "login": "tincansimagine",
                   "botOrAi": false
                 },
                 {
@@ -166380,23 +166370,58 @@
                 },
                 {
                   "provider": "github",
-                  "login": "tincansimagine",
+                  "login": "ptm0000",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "zerofata",
+                  "login": "lucyknada",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "wrvsrx",
+                  "login": "johnbenac",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "fizzAI",
+                  "login": "SolidSnacke",
                   "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "sakhavhyand",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "snowby666",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "m-petra-fn",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "isaac-mcfadyen",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Ph0rk0z",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Esalarc",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "reisen-bot[bot]",
+                  "botOrAi": true
                 },
                 {
                   "provider": "github",
@@ -166410,12 +166435,37 @@
                 },
                 {
                   "provider": "github",
-                  "login": "blueswolf",
+                  "login": "Deathspike",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "YunZLu",
+                  "login": "wrvsrx",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "zerofata",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "fizzAI",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "MoonlightByte",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "SenatusSPQR1",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Hydroerotic",
                   "botOrAi": false
                 },
                 {
@@ -166425,7 +166475,7 @@
                 },
                 {
                   "provider": "github",
-                  "login": "Deathspike",
+                  "login": "GregW6",
                   "botOrAi": false
                 },
                 {
@@ -166450,22 +166500,12 @@
                 },
                 {
                   "provider": "github",
-                  "login": "GregW6",
+                  "login": "LenAnderson",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "yar3333",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "voldomero",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Therosin",
+                  "login": "Max-Gomez",
                   "botOrAi": false
                 },
                 {
@@ -166475,52 +166515,37 @@
                 },
                 {
                   "provider": "github",
-                  "login": "octo-patch",
+                  "login": "Therosin",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "LenAnderson",
+                  "login": "yar3333",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "Hydroerotic",
+                  "login": "YunZLu",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "augusteo",
+                  "login": "blueswolf",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "X00LA",
+                  "login": "bal-spec",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "ZhenyaPav",
+                  "login": "error-usernotavailable",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "anmelus",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "buzz",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "caesarw",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "cloudskytian",
+                  "login": "drake1138",
                   "botOrAi": false
                 },
                 {
@@ -166530,7 +166555,42 @@
                 },
                 {
                   "provider": "github",
-                  "login": "drake1138",
+                  "login": "cloudskytian",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "caesarw",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "buzz",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "anmelus",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "ZhenyaPav",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "X00LA",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "b84330808",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "augusteo",
                   "botOrAi": false
                 },
                 {
@@ -166545,22 +166605,17 @@
                 },
                 {
                   "provider": "github",
-                  "login": "error-usernotavailable",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "iarna",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "bal-spec",
+                  "login": "KhreedAI",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
                   "login": "P3il4",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "KeFan-J",
                   "botOrAi": false
                 },
                 {
@@ -166571,11 +166626,6 @@
                 {
                   "provider": "github",
                   "login": "Ivruix",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "henk717",
                   "botOrAi": false
                 },
                 {
@@ -166596,6 +166646,16 @@
                 {
                   "provider": "github",
                   "login": "uberubert",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "sarankumar1325",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "realyxl",
                   "botOrAi": false
                 },
                 {
@@ -166626,6 +166686,11 @@
                 {
                   "provider": "github",
                   "login": "my-alt-acct",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "kings9527",
                   "botOrAi": false
                 },
                 {
@@ -166665,6 +166730,11 @@
                 },
                 {
                   "provider": "github",
+                  "login": "Destroyer140",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "dvejmz",
                   "botOrAi": false
                 },
@@ -166695,17 +166765,7 @@
                 },
                 {
                   "provider": "github",
-                  "login": "andrempiva",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
                   "login": "BooleanWhale",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "bubfix",
                   "botOrAi": false
                 },
                 {
@@ -166715,17 +166775,22 @@
                 },
                 {
                   "provider": "github",
+                  "login": "andrempiva",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "bubfix",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "cxmplex",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "rsxdalv",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "PeterDaveHello",
+                  "login": "AzureKarasuba",
                   "botOrAi": false
                 },
                 {
@@ -166735,7 +166800,22 @@
                 },
                 {
                   "provider": "github",
-                  "login": "AzureKarasuba",
+                  "login": "rsxdalv",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "iarna",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Teashrock",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "PeterDaveHello",
                   "botOrAi": false
                 },
                 {
@@ -166755,42 +166835,7 @@
                 },
                 {
                   "provider": "github",
-                  "login": "KhreedAI",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Kristyku",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "racinmat",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "toby3d",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Meus-Artis",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Miiiikachu",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
                   "login": "Ni-co-la-s",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "mooki000",
                   "botOrAi": false
                 },
                 {
@@ -166800,117 +166845,37 @@
                 },
                 {
                   "provider": "github",
-                  "login": "yarathenomad",
+                  "login": "mooki000",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "CodeBoy2006",
+                  "login": "Miiiikachu",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "tandede",
+                  "login": "Meus-Artis",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "Zhongyi-Lu",
+                  "login": "toby3d",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "aalizelau",
+                  "login": "racinmat",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "adventchilde",
+                  "login": "Lockyer228",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "aikitoria",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "axAilotl",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "allen9441",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "allo-",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "anachronous",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "ashishch432",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "bbastex",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "blackmesataiwan",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "bumprat",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "ceruleandeep",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "cierru",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "crsp6447",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "closuretxt",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "coffeegrind123",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "rdeforest",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Rojikku",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Roland4396",
+                  "login": "Kristyku",
                   "botOrAi": false
                 },
                 {
@@ -166920,7 +166885,42 @@
                 },
                 {
                   "provider": "github",
-                  "login": "SenatusSPQR1",
+                  "login": "sdesalcala",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Roland4396",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Rojikku",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "rdeforest",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "rigbyb",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "rwflan",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "manthanawgan",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "saurabh2413001",
                   "botOrAi": false
                 },
                 {
@@ -166935,12 +166935,22 @@
                 },
                 {
                   "provider": "github",
+                  "login": "SilenceLurker",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "chansey97",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
                   "login": "egirlmilkers",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "CodeBySonu95",
                   "botOrAi": false
                 },
                 {
@@ -166970,172 +166980,177 @@
                 },
                 {
                   "provider": "github",
-                  "login": "stevelittlefish",
+                  "login": "mtibke",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "TanJeeSchuan",
+                  "login": "myagizmaktav",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "Tantoofaaz777",
+                  "login": "Mijyuoon",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "Teashrock",
+                  "login": "Moli13337",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "tensornull",
+                  "login": "Archeb",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "unnaturaldeveloper",
+                  "login": "NicodeSS",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "Surye",
+                  "login": "nbrown725",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "wbruna",
+                  "login": "ransxd",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "WanderingMouse",
+                  "login": "NodudeWasTaken",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "YKDZ",
+                  "login": "oslatt",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "mekineer-com",
+                  "login": "ofri-peretz",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "mrguymiah",
+                  "login": "sakalond",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "nfuller286",
+                  "login": "LazyPeterGriffin",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "nonenothingnada",
+                  "login": "xavisavvy",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "omahs",
+                  "login": "QiuLsG",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "pandora-s-git",
+                  "login": "qychen2001",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "poipoi300",
+                  "login": "Quairon-Nailo",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "primorLee",
+                  "login": "Radovenchyk",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "realyxl",
+                  "login": "digiwombat",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "saitewasreset",
+                  "login": "Rawi1005",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "san-tian",
+                  "login": "allen9441",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "shanmaocc",
+                  "login": "allo-",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "shifusen329",
+                  "login": "anachronous",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "sirius422",
+                  "login": "arigoru",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "megagarf",
+                  "login": "ashishch432",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "test157t",
+                  "login": "bbastex",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "thecaptain789",
+                  "login": "blackmesataiwan",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "theo77186",
+                  "login": "bluekeyboards",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "theunstableman",
+                  "login": "bumprat",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "toastli",
+                  "login": "Swingrotten",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "voodoohop",
+                  "login": "ceruleandeep",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "tsukiyakami",
+                  "login": "cierru",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "zeroDtree",
+                  "login": "closuretxt",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "zhongerxll",
+                  "login": "coffeegrind123",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "crsp6447",
                   "botOrAi": false
                 },
                 {
@@ -167175,92 +167190,137 @@
                 },
                 {
                   "provider": "github",
-                  "login": "f-eg",
+                  "login": "stevelittlefish",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "felger1115",
+                  "login": "TanJeeSchuan",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "guozi-lab",
+                  "login": "tanishqbaweja",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "guoql666",
+                  "login": "Tantoofaaz777",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "gwentman",
+                  "login": "tensornull",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "hexa4ce",
+                  "login": "RealThanhNguyxn",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "huisman",
+                  "login": "tkabala",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "issues-opener",
+                  "login": "unnaturaldeveloper",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "kashmirmydon",
+                  "login": "Surye",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "kilonova1832",
+                  "login": "wbruna",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "kings9527",
+                  "login": "WanderingMouse",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "kir-gadjello",
+                  "login": "YKDZ",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "kokansei",
+                  "login": "yarathenomad",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "leopardracer",
+                  "login": "CodeBoy2006",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "dylenyedc",
+                  "login": "Yueliup",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "mashwell",
+                  "login": "czainzaheer-png",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "maxime-fleury",
+                  "login": "rightgenius",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Zhongyi-Lu",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "aalizelau",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "adventchilde",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "aikitoria",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "axAilotl",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
                   "login": "02loka",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "CaseyHaralson",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "hermanrous",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "chrisbennight",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "kaiser-chris",
                   "botOrAi": false
                 },
                 {
@@ -167271,6 +167331,11 @@
                 {
                   "provider": "github",
                   "login": "DN2331",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "DaDarlian-Warna",
                   "botOrAi": false
                 },
                 {
@@ -167315,6 +167380,11 @@
                 },
                 {
                   "provider": "github",
+                  "login": "TheLocalDrummer",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "EX3-0",
                   "botOrAi": false
                 },
@@ -167325,57 +167395,12 @@
                 },
                 {
                   "provider": "github",
-                  "login": "m98bw",
+                  "login": "eduard93",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "Enerccio",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "EugeoSynthesisThirtyTwo",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "fishBone000",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Feldherren",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "frankschubert",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Fensterbank",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Fyphen1223",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "GERNOMA",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "GentleBurr",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "GhostXia",
+                  "login": "Elowen42",
                   "botOrAi": false
                 },
                 {
@@ -167445,6 +167470,11 @@
                 },
                 {
                   "provider": "github",
+                  "login": "aniketkrs",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "AphidGit",
                   "botOrAi": false
                 },
@@ -167470,177 +167500,17 @@
                 },
                 {
                   "provider": "github",
+                  "login": "Bruce-Yii",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "CloudCompile",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "CaseyHaralson",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "chrisbennight",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "kaiser-chris",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Claude",
-                  "botOrAi": true
-                },
-                {
-                  "provider": "github",
-                  "login": "plumface-gcc",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "MakksSh",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "malformed-c",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "manthanawgan",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "mtibke",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Max-Gomez",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Mijyuoon",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Moli13337",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "NicodeSS",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "nbrown725",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "ransxd",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "NodudeWasTaken",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "sakalond",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "LazyPeterGriffin",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "xavisavvy",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "QiuLsG",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "qychen2001",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Quairon-Nailo",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Radovenchyk",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "digiwombat",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Rawi1005",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "rwflan",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "rigbyb",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "GoldenglowMeow",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Goshe-nite",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Halsey1006",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "hcsum",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Hime-Hina",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "Huge",
-                  "botOrAi": false
-                },
-                {
-                  "provider": "github",
-                  "login": "dopp1e",
+                  "login": "Enerccio",
                   "botOrAi": false
                 },
                 {
@@ -167700,12 +167570,12 @@
                 },
                 {
                   "provider": "github",
-                  "login": "pi6am",
+                  "login": "Llhhy1",
                   "botOrAi": false
                 },
                 {
                   "provider": "github",
-                  "login": "Lockyer228",
+                  "login": "pi6am",
                   "botOrAi": false
                 },
                 {
@@ -167722,17 +167592,146 @@
                   "provider": "github",
                   "login": "maeeeeee",
                   "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "mahfuz-rahman007",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "plumface-gcc",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "MakksSh",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "malformed-c",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Manoj7ar",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "EugeoSynthesisThirtyTwo",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "fishBone000",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "FallenWolfstar",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Feldherren",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "frankschubert",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Fensterbank",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "fyne4247",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Fyphen1223",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "GERNOMA",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "GentleBurr",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "GhostXia",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "GlacierCifer",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "GoldenglowMeow",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Goshe-nite",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Halsey1006",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "hcsum",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "henk717",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Hime-Hina",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "Huge",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "IMJoyJ",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
+                  "login": "dopp1e",
+                  "botOrAi": false
                 }
               ],
-              "humanContributorCount": 384,
+              "humanContributorCount": 383,
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-11-25T19:33:59.000Z",
-              "activeWeeks12": 5,
+              "latestSourceActivityAt": "2026-12-25T07:34:07.000Z",
+              "activeWeeks12": 7,
               "weeklyActivity": [
                 true,
-                true,
                 false,
                 true,
                 true,
@@ -167741,27 +167740,28 @@
                 false,
                 true,
                 false,
-                false,
-                false
+                true,
+                true,
+                true
               ],
-              "evidenceStatus": "complete",
+              "evidenceStatus": "provisional",
               "dormant": false
             },
-            "latestReleaseAt": "2026-11-25T21:26:39.000Z",
+            "latestReleaseAt": "2026-12-25T14:24:34.000Z",
             "community": {
-              "stars": 164,
-              "forks": 25,
-              "watchers": 5,
-              "aggregate": 194
+              "stars": 171,
+              "forks": 27,
+              "watchers": 6,
+              "aggregate": 204
             },
-            "repositorySizeKb": 484854,
+            "repositorySizeKb": 562317,
             "license": {
               "status": "osi-approved",
               "label": "AGPL-3.0",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-29T00:02:25.100Z",
+            "refreshedAt": "2026-12-27T11:30:55.674Z",
             "staleSince": null,
             "install": null,
             "fork": null,
@@ -167815,16 +167815,17 @@
               "maintainers": [
                 "SillyBunnyTeam",
                 "Cohee1207",
+                "Geechan",
+                "TheLonelyDevil9",
                 "Wolfsblvt",
                 "web-flow",
                 "platberlitz",
-                "TheLonelyDevil9",
                 "github-actions[bot]",
                 "RossAscends",
-                "Geechan",
                 "valadaptive",
                 "Tony-sama",
                 "WolframRavenwolf",
+                "voldomero",
                 "cunnymessiah",
                 "kingbri1",
                 "city-unit",
@@ -167833,15 +167834,15 @@
                 "RealBeepMcJeep",
                 "bmen25124",
                 "BPplays",
-                "Technologicat",
                 "cloak1505",
+                "Technologicat",
                 "Dakraid",
                 "steve02081504",
                 "DonMoralez",
                 "artisticMink",
                 "Bronya-Rand",
-                "Succubyss",
                 "qvink",
+                "Succubyss",
                 "deffcolony",
                 "Yokayo",
                 "DeclineThyself",
@@ -167851,20 +167852,22 @@
                 "PasserDreamer",
                 "Tosd0",
                 "Copilot",
-                "HiroseKoichi",
                 "M0ch0",
-                "AAbushady",
+                "HiroseKoichi",
                 "Erquint",
                 "kalomaze",
+                "AAbushady",
                 "mweldon",
-                "AlpinDale",
                 "Vibecoder9000",
-                "aisu-wata0",
+                "AlpinDale",
+                "dependabot[bot]",
                 "AotianNeo",
+                "aisu-wata0",
                 "equal-l2",
+                "leandrojofre",
+                "claude",
                 "d-ber",
                 "splitclover",
-                "leandrojofre",
                 "Risenafis",
                 "DreamGenX",
                 "majick",
@@ -167872,117 +167875,127 @@
                 "QuantumEntangledAndy",
                 "NiklasWilson",
                 "DarokCx",
-                "ThisIsPIRI",
-                "tgies",
+                "cspiritsong",
                 "berbant",
+                "tandede",
+                "tgies",
+                "ThisIsPIRI",
+                "AhmerJamilKhan",
                 "erew123",
                 "Eradev",
+                "Christoph-D",
                 "awaae001",
                 "InspectorCaracal",
                 "v3ucn",
                 "pyrater",
-                "Spappz",
-                "Reithan",
-                "deciare",
-                "underscorex86",
-                "sasha0552",
-                "kwaroran",
-                "dependabot[bot]",
-                "StageDog",
-                "Samueras",
-                "timerender",
                 "DeathStalker471",
+                "deciare",
+                "Spappz",
+                "Samueras",
+                "Reithan",
                 "DAurielS",
+                "timerender",
+                "StageDog",
+                "kwaroran",
+                "sasha0552",
+                "underscorex86",
                 "daswer123",
-                "edk208",
-                "IceFog72",
-                "cspiritsong",
-                "pcpthm",
-                "Christoph-D",
-                "Zhen-Bo",
                 "nyxkrage",
-                "vitorfdl",
-                "XXpE3",
-                "Beinsezii",
-                "imesha10",
-                "Jasonnor",
+                "Zhen-Bo",
+                "pcpthm",
+                "qwe795138426",
+                "IceFog72",
+                "m98bw",
+                "edk208",
                 "Touch-Night",
+                "Jasonnor",
+                "imesha10",
+                "Beinsezii",
+                "XXpE3",
+                "vitorfdl",
                 "DocShotgun",
                 "xz-dev",
-                "invisietch",
                 "ayancey",
                 "AlexVeeBee",
-                "valden80",
                 "zgce",
+                "CasualAutopsy",
+                "invisietch",
+                "valden80",
+                "octo-patch",
                 "Xrystallized",
-                "h-a-s-k",
                 "IkariDevGIT",
                 "khanonnie",
                 "LumiWasTaken",
+                "h-a-s-k",
                 "Memerlin",
                 "subzero5544",
-                "Esalarc",
-                "Ph0rk0z",
-                "isaac-mcfadyen",
-                "m-petra-fn",
-                "snowby666",
-                "sakhavhyand",
-                "SolidSnacke",
-                "CasualAutopsy",
-                "johnbenac",
-                "lucyknada",
-                "ptm0000",
-                "smirgol",
                 "tincansimagine",
-                "zerofata",
-                "wrvsrx",
-                "fizzAI",
+                "smirgol",
+                "ptm0000",
+                "lucyknada",
+                "johnbenac",
+                "SolidSnacke",
+                "sakhavhyand",
+                "snowby666",
+                "m-petra-fn",
+                "isaac-mcfadyen",
+                "Ph0rk0z",
+                "Esalarc",
+                "reisen-bot[bot]",
                 "mightytribble",
                 "docfail",
-                "blueswolf",
-                "YunZLu",
-                "eugencowie",
                 "Deathspike",
+                "wrvsrx",
+                "zerofata",
+                "fizzAI",
+                "MoonlightByte",
+                "SenatusSPQR1",
+                "Hydroerotic",
+                "eugencowie",
+                "GregW6",
                 "FriedCaper",
                 "Boof2015",
                 "SSJGabraham",
                 "BahamutRU",
-                "GregW6",
-                "yar3333",
-                "voldomero",
-                "Therosin",
-                "SpicyMarinara",
-                "octo-patch",
                 "LenAnderson",
-                "Hydroerotic",
-                "augusteo",
-                "X00LA",
-                "ZhenyaPav",
-                "anmelus",
-                "buzz",
-                "caesarw",
-                "cloudskytian",
-                "dllt98",
+                "Max-Gomez",
+                "SpicyMarinara",
+                "Therosin",
+                "yar3333",
+                "YunZLu",
+                "blueswolf",
+                "bal-spec",
+                "error-usernotavailable",
                 "drake1138",
+                "dllt98",
+                "cloudskytian",
+                "caesarw",
+                "buzz",
+                "anmelus",
+                "ZhenyaPav",
+                "X00LA",
+                "b84330808",
+                "augusteo",
                 "Vhallo",
                 "Trahloc",
-                "error-usernotavailable",
-                "iarna",
-                "bal-spec",
+                "KhreedAI",
                 "P3il4",
+                "KeFan-J",
                 "Kas1o",
                 "Ivruix",
-                "henk717",
                 "A1KESH1",
                 "junshanxu",
                 "wickedcode01",
                 "uberubert",
+                "sarankumar1325",
+                "realyxl",
                 "Pardeshx",
                 "powercaller",
                 "parsedone",
                 "ouoertheo",
                 "oobabooga",
                 "my-alt-acct",
+                "kings9527",
                 "gakada",
                 "gd1551",
                 "KTibow",
@@ -167990,101 +168003,91 @@
                 "eltociear",
                 "Finadil",
                 "Hakirus",
+                "Destroyer140",
                 "dvejmz",
                 "Cyberes",
                 "CoryG89",
                 "AliceRabbit",
                 "chungchandev",
                 "Brioch",
-                "andrempiva",
                 "BooleanWhale",
-                "bubfix",
                 "AyeeMinerva",
+                "andrempiva",
+                "bubfix",
                 "cxmplex",
-                "rsxdalv",
-                "PeterDaveHello",
-                "SammCheese",
                 "AzureKarasuba",
+                "SammCheese",
+                "rsxdalv",
+                "iarna",
+                "Teashrock",
+                "PeterDaveHello",
                 "Pavdig",
                 "paniphons",
                 "NijikaMyWaifu",
-                "KhreedAI",
-                "Kristyku",
-                "racinmat",
-                "toby3d",
-                "Meus-Artis",
-                "Miiiikachu",
                 "Ni-co-la-s",
-                "mooki000",
                 "NearEDGE",
-                "yarathenomad",
-                "CodeBoy2006",
-                "tandede",
-                "Zhongyi-Lu",
-                "aalizelau",
-                "adventchilde",
-                "aikitoria",
-                "axAilotl",
-                "allen9441",
-                "allo-",
-                "anachronous",
-                "ashishch432",
-                "bbastex",
-                "blackmesataiwan",
-                "bumprat",
-                "ceruleandeep",
-                "cierru",
-                "crsp6447",
-                "closuretxt",
-                "coffeegrind123",
-                "rdeforest",
-                "Rojikku",
-                "Roland4396",
+                "mooki000",
+                "Miiiikachu",
+                "Meus-Artis",
+                "toby3d",
+                "racinmat",
+                "Lockyer228",
+                "Kristyku",
                 "Sanitised",
-                "SenatusSPQR1",
+                "sdesalcala",
+                "Roland4396",
+                "Rojikku",
+                "rdeforest",
+                "rigbyb",
+                "rwflan",
+                "manthanawgan",
+                "saurabh2413001",
                 "annoawesome",
                 "Ristellise",
+                "SilenceLurker",
                 "chansey97",
                 "egirlmilkers",
+                "CodeBySonu95",
                 "UrBoiTom",
                 "Spacellary",
                 "SrJuggernaut",
                 "Stagnating",
                 "Reisenbug",
-                "stevelittlefish",
-                "TanJeeSchuan",
-                "Tantoofaaz777",
-                "Teashrock",
-                "tensornull",
-                "unnaturaldeveloper",
-                "Surye",
-                "wbruna",
-                "WanderingMouse",
-                "YKDZ",
-                "mekineer-com",
-                "mrguymiah",
-                "nfuller286",
-                "nonenothingnada",
-                "omahs",
-                "pandora-s-git",
-                "poipoi300",
-                "primorLee",
-                "realyxl",
-                "saitewasreset",
-                "san-tian",
-                "shanmaocc",
-                "shifusen329",
-                "sirius422",
-                "megagarf",
-                "test157t",
-                "thecaptain789",
-                "theo77186",
-                "theunstableman",
-                "toastli",
-                "voodoohop",
-                "tsukiyakami",
-                "zeroDtree",
-                "zhongerxll",
+                "mtibke",
+                "myagizmaktav",
+                "Mijyuoon",
+                "Moli13337",
+                "Archeb",
+                "NicodeSS",
+                "nbrown725",
+                "ransxd",
+                "NodudeWasTaken",
+                "oslatt",
+                "ofri-peretz",
+                "sakalond",
+                "LazyPeterGriffin",
+                "xavisavvy",
+                "QiuLsG",
+                "qychen2001",
+                "Quairon-Nailo",
+                "Radovenchyk",
+                "digiwombat",
+                "Rawi1005",
+                "allen9441",
+                "allo-",
+                "anachronous",
+                "arigoru",
+                "ashishch432",
+                "bbastex",
+                "blackmesataiwan",
+                "bluekeyboards",
+                "bumprat",
+                "Swingrotten",
+                "ceruleandeep",
+                "cierru",
+                "closuretxt",
+                "coffeegrind123",
+                "crsp6447",
                 "daiaji",
                 "duncannah",
                 "epyllia",
@@ -168092,26 +168095,36 @@
                 "ershang-fireworks",
                 "evpeople",
                 "fathom0324",
-                "f-eg",
-                "felger1115",
-                "guozi-lab",
-                "guoql666",
-                "gwentman",
-                "hexa4ce",
-                "huisman",
-                "issues-opener",
-                "kashmirmydon",
-                "kilonova1832",
-                "kings9527",
-                "kir-gadjello",
-                "kokansei",
-                "leopardracer",
-                "dylenyedc",
-                "mashwell",
-                "maxime-fleury",
+                "stevelittlefish",
+                "TanJeeSchuan",
+                "tanishqbaweja",
+                "Tantoofaaz777",
+                "tensornull",
+                "RealThanhNguyxn",
+                "tkabala",
+                "unnaturaldeveloper",
+                "Surye",
+                "wbruna",
+                "WanderingMouse",
+                "YKDZ",
+                "yarathenomad",
+                "CodeBoy2006",
+                "Yueliup",
+                "czainzaheer-png",
+                "rightgenius",
+                "Zhongyi-Lu",
+                "aalizelau",
+                "adventchilde",
+                "aikitoria",
+                "axAilotl",
                 "02loka",
+                "CaseyHaralson",
+                "hermanrous",
+                "chrisbennight",
+                "kaiser-chris",
                 "Crush0",
                 "DN2331",
+                "DaDarlian-Warna",
                 "Dalethium",
                 "witten",
                 "Dclef",
@@ -168120,19 +168133,11 @@
                 "D1m7asis",
                 "Doa86",
                 "DragonFSKY",
+                "TheLocalDrummer",
                 "EX3-0",
                 "Ecalose",
-                "m98bw",
-                "Enerccio",
-                "EugeoSynthesisThirtyTwo",
-                "fishBone000",
-                "Feldherren",
-                "frankschubert",
-                "Fensterbank",
-                "Fyphen1223",
-                "GERNOMA",
-                "GentleBurr",
-                "GhostXia",
+                "eduard93",
+                "Elowen42",
                 "0x4kgi",
                 "9nbf7c4q6b-lgtm",
                 "AeonBlack",
@@ -168146,46 +168151,15 @@
                 "AndSi-327",
                 "soyangel",
                 "pAnhTri",
+                "aniketkrs",
                 "AphidGit",
                 "Autumnlight02",
                 "blueberrys",
                 "BlueprintCoding",
                 "BrendanMcCauley",
+                "Bruce-Yii",
                 "CloudCompile",
-                "CaseyHaralson",
-                "chrisbennight",
-                "kaiser-chris",
-                "Claude",
-                "plumface-gcc",
-                "MakksSh",
-                "malformed-c",
-                "manthanawgan",
-                "mtibke",
-                "Max-Gomez",
-                "Mijyuoon",
-                "Moli13337",
-                "NicodeSS",
-                "nbrown725",
-                "ransxd",
-                "NodudeWasTaken",
-                "sakalond",
-                "LazyPeterGriffin",
-                "xavisavvy",
-                "QiuLsG",
-                "qychen2001",
-                "Quairon-Nailo",
-                "Radovenchyk",
-                "digiwombat",
-                "Rawi1005",
-                "rwflan",
-                "rigbyb",
-                "GoldenglowMeow",
-                "Goshe-nite",
-                "Halsey1006",
-                "hcsum",
-                "Hime-Hina",
-                "Huge",
-                "dopp1e",
+                "Enerccio",
                 "Jay4242",
                 "paradox460",
                 "jenrzzz",
@@ -168197,11 +168171,37 @@
                 "KegaPlayer",
                 "Kexus",
                 "LammyShark",
+                "Llhhy1",
                 "pi6am",
-                "Lockyer228",
                 "lukasstraub2",
                 "madobeichika",
-                "maeeeeee"
+                "maeeeeee",
+                "mahfuz-rahman007",
+                "plumface-gcc",
+                "MakksSh",
+                "malformed-c",
+                "Manoj7ar",
+                "EugeoSynthesisThirtyTwo",
+                "fishBone000",
+                "FallenWolfstar",
+                "Feldherren",
+                "frankschubert",
+                "Fensterbank",
+                "fyne4247",
+                "Fyphen1223",
+                "GERNOMA",
+                "GentleBurr",
+                "GhostXia",
+                "GlacierCifer",
+                "GoldenglowMeow",
+                "Goshe-nite",
+                "Halsey1006",
+                "hcsum",
+                "henk717",
+                "Hime-Hina",
+                "Huge",
+                "IMJoyJ",
+                "dopp1e"
               ],
               "relationships": []
             }
@@ -194626,9 +194626,9 @@
             "latestReleaseAt": null,
             "community": {
               "stars": 19,
-              "forks": 1,
+              "forks": 0,
               "watchers": 0,
-              "aggregate": 20
+              "aggregate": 19
             },
             "repositorySizeKb": 362,
             "license": {
@@ -194637,7 +194637,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-29T00:49:13.527Z",
+            "refreshedAt": "2026-12-27T11:34:39.473Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -206060,9 +206060,9 @@
             "latestReleaseAt": null,
             "community": {
               "stars": 19,
-              "forks": 1,
+              "forks": 0,
               "watchers": 0,
-              "aggregate": 20
+              "aggregate": 19
             },
             "repositorySizeKb": 362,
             "license": {
@@ -206071,7 +206071,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-29T00:49:13.527Z",
+            "refreshedAt": "2026-12-27T11:34:39.473Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -219866,9 +219866,9 @@
             "latestReleaseAt": null,
             "community": {
               "stars": 19,
-              "forks": 1,
+              "forks": 0,
               "watchers": 0,
-              "aggregate": 20
+              "aggregate": 19
             },
             "repositorySizeKb": 362,
             "license": {
@@ -219877,7 +219877,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-29T00:49:13.527Z",
+            "refreshedAt": "2026-12-27T11:34:39.473Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -314683,9 +314683,9 @@
             "latestReleaseAt": null,
             "community": {
               "stars": 19,
-              "forks": 1,
+              "forks": 0,
               "watchers": 0,
-              "aggregate": 20
+              "aggregate": 19
             },
             "repositorySizeKb": 362,
             "license": {
@@ -314694,7 +314694,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-29T00:49:13.527Z",
+            "refreshedAt": "2026-12-27T11:34:39.473Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
