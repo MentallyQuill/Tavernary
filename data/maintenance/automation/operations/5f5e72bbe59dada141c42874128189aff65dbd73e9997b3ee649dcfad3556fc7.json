@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "5f5e72bbe59dada141c42874128189aff65dbd73e9997b3ee649dcfad3556fc7",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1292493965:extensionmuncher-thelibrarian",
+      "inputDigest": "1c126a469a673a38746c84f24ea0a048a46dcffa52d0d3714c7bc0439a3c1fcc",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-28T16:26:18.396Z",
+    "nextEligibleAt": null,
+    "expectedSha": "0ed238cc2e61bcbaced1166b6c6aef2ee6ebb55d",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-27T00:01:11.713Z",
+  "completedAt": null
+}
