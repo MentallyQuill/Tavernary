@@ -25935,7 +25935,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-29T16:29:58.415Z",
+      "refreshedAt": "2026-12-28T18:05:39.670Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -28812,10 +28812,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 73,
+        "stars": 76,
         "forks": 10,
-        "watchers": 1,
-        "aggregate": 84
+        "watchers": 0,
+        "aggregate": 86
       },
       "repositorySizeKb": 209,
       "license": {
@@ -28824,7 +28824,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-29T16:30:13.986Z",
+      "refreshedAt": "2026-12-28T18:05:32.005Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -60647,10 +60647,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 0,
+        "stars": 1,
         "forks": 0,
         "watchers": 0,
-        "aggregate": 0
+        "aggregate": 1
       },
       "repositorySizeKb": 5,
       "license": {
@@ -60659,7 +60659,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-29T16:30:19.586Z",
+      "refreshedAt": "2026-12-28T18:06:51.583Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -61759,6 +61759,125 @@
       }
     },
     {
+      "id": "kallamo-kallamo",
+      "name": "Kallamo",
+      "kind": "frontend",
+      "metadataStatus": "provisional",
+      "sourceStatus": "healthy",
+      "primaryFunction": "frontend",
+      "summary": "A local-first studio for roleplay and long-form writing: a roleplay chat with a living Narrative State, a Worldbuild that keeps your canon, and a Writing Desk for your chapters. Bring your own key or run local models.",
+      "canonicalUrl": "https://github.com/Kallamo/Kallamo",
+      "catalogedAt": "2026-12-28T22:39:02.687Z",
+      "catalogCohort": "standard",
+      "frontends": [
+        {
+          "id": "kallamo",
+          "label": "Kallamo",
+          "description": "Works with the Kallamo roleplay frontend."
+        }
+      ],
+      "tags": [],
+      "tavernKeeper": {
+        "state": "gray",
+        "riskLevel": null,
+        "freshness": "unassessed",
+        "currentSha": "5bf4f66fa11f0a80458a407d224604f9e70e4d8c",
+        "report": null,
+        "history": [],
+        "historyUrl": null
+      },
+      "attribution": {
+        "owner": {
+          "provider": "github",
+          "login": "Kallamo"
+        },
+        "contributors": [
+          {
+            "provider": "github",
+            "login": "Jonathanfcon",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
+            "login": "lotaris-xx",
+            "botOrAi": false
+          }
+        ],
+        "humanContributorCount": 2,
+        "status": "current"
+      },
+      "activity": {
+        "latestSourceActivityAt": "2026-12-23T03:54:53.000Z",
+        "activeWeeks12": 10,
+        "weeklyActivity": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidenceStatus": "complete",
+        "dormant": false
+      },
+      "latestReleaseAt": "2026-12-23T04:00:51.000Z",
+      "community": {
+        "stars": 62,
+        "forks": 6,
+        "watchers": 2,
+        "aggregate": 70
+      },
+      "repositorySizeKb": 21665,
+      "license": {
+        "status": "osi-approved",
+        "label": "AGPL-3.0",
+        "tooltip": "OSI-approved license detected in the repository root."
+      },
+      "preset": null,
+      "refreshedAt": "2026-12-28T22:39:02.687Z",
+      "staleSince": null,
+      "install": null,
+      "fork": null,
+      "search": {
+        "title": [
+          "Kallamo"
+        ],
+        "aliases": [],
+        "source": [
+          "kallamo-kallamo",
+          "github-1265441951",
+          "Kallamo/Kallamo",
+          "https://github.com/Kallamo/Kallamo"
+        ],
+        "summary": [
+          "A local-first studio for roleplay and long-form writing: a roleplay chat with a living Narrative State, a Worldbuild that keeps your canon, and a Writing Desk for your chapters. Bring your own key or run local models."
+        ],
+        "kind": [
+          "frontend"
+        ],
+        "primaryFunction": [
+          "Frontend"
+        ],
+        "tags": [],
+        "frontends": [
+          "Kallamo"
+        ],
+        "compatibility": [],
+        "maintainers": [
+          "Kallamo",
+          "Jonathanfcon",
+          "lotaris-xx"
+        ],
+        "relationships": []
+      }
+    },
+    {
       "id": "kangjoseph90-risu-antigravity",
       "name": "Risu-Antigravity",
       "kind": "extension",
@@ -62574,7 +62693,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-29T16:30:12.647Z",
+      "refreshedAt": "2026-12-28T18:05:14.376Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -116609,7 +116728,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-29T16:30:28.390Z",
+      "refreshedAt": "2026-12-28T18:05:09.107Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -274491,10 +274610,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 73,
+              "stars": 76,
               "forks": 10,
-              "watchers": 1,
-              "aggregate": 84
+              "watchers": 0,
+              "aggregate": 86
             },
             "repositorySizeKb": 209,
             "license": {
@@ -274503,7 +274622,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-29T16:30:13.986Z",
+            "refreshedAt": "2026-12-28T18:05:32.005Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -296220,10 +296339,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 73,
+              "stars": 76,
               "forks": 10,
-              "watchers": 1,
-              "aggregate": 84
+              "watchers": 0,
+              "aggregate": 86
             },
             "repositorySizeKb": 209,
             "license": {
@@ -296232,7 +296351,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-29T16:30:13.986Z",
+            "refreshedAt": "2026-12-28T18:05:32.005Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -305659,7 +305778,7 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-29T16:30:28.390Z",
+            "refreshedAt": "2026-12-28T18:05:09.107Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",

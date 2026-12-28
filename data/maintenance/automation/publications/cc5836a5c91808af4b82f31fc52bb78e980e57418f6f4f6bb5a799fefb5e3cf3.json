@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "cc5836a5c91808af4b82f31fc52bb78e980e57418f6f4f6bb5a799fefb5e3cf3",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1188318311:closuretxt-recast-post-processing",
+      "inputDigest": "e42d4860c77a18eea5050d2f1dfdf3ed891534cf544ae2c89a47d4a640f7f0b3",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T16:30:13.986Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1188318311",
+    "identity": "github:1188318311"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 52323859318,
+    "sourceSha": "8833ee019afd937422f956d9fad72e71a285b397"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/closuretxt-recast-post-processing.json",
+      "sha256": "507207b8621aebad55f06bf12db854d35539b258007382e1ff79bf3cb4ab5514",
+      "gitBlobSha": "79db9a9aaa136207539b3921391b7356de865270"
+    }
+  ]
+}

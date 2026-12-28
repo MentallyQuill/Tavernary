@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f6f21c6886db773a410d920c798515780a99db929f552f81dcda37e5fcd46996",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1319768827:johnvegetable-sillytavern-replaceall",
+      "inputDigest": "89e2c0e78efa15430b1edee673a22f833e3080d057aada162ac79ca0ea3154c2",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T16:30:19.586Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1319768827",
+    "identity": "github:1319768827"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 52325699943,
+    "sourceSha": "f2569ebe7bbaf6ef8d7a49ec4eaac4639d1bc58b"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/johnvegetable-sillytavern-replaceall.json",
+      "sha256": "c95a668e9ae826e9c5f705b751a6c62b451b15ade031fa6f01ee4142dd969d4a",
+      "gitBlobSha": "858ddaf339fced20f5d74fb2cf0cdd238a1f13ea"
+    }
+  ]
+}

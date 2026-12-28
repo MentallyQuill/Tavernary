@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "6b0f5597ce1d8af523b8848a4c259d4b1b8c7be1985ee4cc99ec5f6812a08283",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1310166835:sigmareaver-rooms",
+      "inputDigest": "3c58b2661632c3fb6d9d4dafce5070be74a99e3ea3cf46318d03f8f078712042",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T16:30:28.390Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1310166835",
+    "identity": "github:1310166835"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 52327426384,
+    "sourceSha": "3c88163e446b8e1465b6e090a614ff0aa59dc993"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/sigmareaver-rooms.json",
+      "sha256": "acfb61ed615dbb9cb882d5972cab0fe1b0d47cf3e84c5861f28605f412b30dd2",
+      "gitBlobSha": "d9995f85d915ab5b10a66a1f49858fe6973289dc"
+    }
+  ]
+}
