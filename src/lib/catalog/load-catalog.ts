@@ -4,7 +4,11 @@ import catalogData from "../../../public/catalog/tavernary-catalog-v8.json";
 import type { Catalog } from "@/features/catalog/catalog-types";
 
 export function loadCatalog(): Catalog {
-  const catalog = catalogData as Catalog;
+  return catalogData as Catalog;
+}
+
+export function loadBrowseCatalog(): Catalog {
+  const catalog = loadCatalog();
   const entries = Object.values(manifest.star_history ?? {});
   const now = Math.max(
     Date.parse(manifest.completed_at),
