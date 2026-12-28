@@ -9,18 +9,43 @@
     "url": "https://github.com/jschm42/taleweaver",
     "description": "A next-generation AI-powered text adventure engine featuring dynamic storytelling, procedural world-building, and immersive visual/auditory generation.",
     "default_branch": "main",
-    "head_sha": "86f41b9df4a4b6e8345160f8797c862c226b7008",
-    "head_committed_at": "2026-11-27T14:43:00.000Z",
+    "head_sha": "28f89d46f1b596d23bb5fe006bc803fb86a70d4a",
+    "head_committed_at": "2026-12-28T16:14:19.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-04-12T10:29:44.000Z",
-    "size_kb": 328112
+    "size_kb": 385783
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-26T13:22:37.000Z",
+    "latest_source_activity_at": "2026-12-28T13:39:47.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-28",
+        "latest_at": "2026-12-28T13:39:47.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-21",
+        "latest_at": "2026-12-27T22:29:46.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-20T19:29:55.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-11T13:50:19.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-30",
+        "latest_at": "2026-12-03T10:01:27.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-23",
         "latest_at": "2026-11-26T13:22:37.000Z",
@@ -55,42 +80,27 @@
         "week_start": "2026-10-12",
         "latest_at": "2026-10-18T18:20:16.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-10-05",
-        "latest_at": "2026-10-10T16:38:47.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-28",
-        "latest_at": "2026-10-04T13:40:00.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-21",
-        "latest_at": "2026-09-24T08:21:11.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-11-20T14:54:28.000Z",
+    "latest_release_at": "2026-12-22T19:06:33.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-30T03:56:58.160Z",
+    "baseline_completed_at": "2026-12-28T18:03:01.649Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "86f41b9df4a4b6e8345160f8797c862c226b7008"
+    "evidence_head_sha": "28f89d46f1b596d23bb5fe006bc803fb86a70d4a"
   },
   "community": {
-    "stars_count": 29,
-    "forks_count": 6,
+    "stars_count": 31,
+    "forks_count": 7,
     "watchers_count": 4,
-    "aggregate": 39
+    "aggregate": 42
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-30T03:59:09.619Z",
+  "refreshed_at": "2026-12-28T18:05:20.209Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -99,12 +109,14 @@
       { "login": "dependabot[bot]", "type": "Bot", "provider": "github" },
       { "login": "Copilot", "type": "Bot", "provider": "github" },
       { "login": "Gam1409", "type": "User", "provider": "github" },
-      { "login": "VictoryCATiii3", "type": "User", "provider": "github" }
+      { "login": "celebratedfox9185", "type": "User", "provider": "github" },
+      { "login": "VictoryCATiii3", "type": "User", "provider": "github" },
+      { "login": "dtrail", "type": "User", "provider": "github" }
     ],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-30T03:56:58.160Z",
+    "refreshed_at": "2026-12-28T18:03:01.649Z",
     "stale_since": null
   }
 }

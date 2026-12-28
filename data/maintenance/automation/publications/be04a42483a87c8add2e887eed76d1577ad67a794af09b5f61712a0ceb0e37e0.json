@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "be04a42483a87c8add2e887eed76d1577ad67a794af09b5f61712a0ceb0e37e0",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1384472391:i5031337-st-castward",
+      "inputDigest": "c1a9ef271f1641dc1d4cc6214003d1ad3a7add8b6a7c9ea753a6ce6d7394df24",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T16:30:32.854Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1384472391",
+    "identity": "github:1384472391"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 52329507939,
+    "sourceSha": "efa84ebc2f05b9a77b311056ce1c30e65a171191"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/i5031337-st-castward.json",
+      "sha256": "9d02d818ba645053553fc2d82624abdfbc96a0c0e9f4e5b4ab075ebef8635d58",
+      "gitBlobSha": "06a5b4da8e9108c683f5d17981d384b0442b7d0a"
+    }
+  ]
+}
