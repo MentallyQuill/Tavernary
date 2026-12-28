@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f6f21c6886db773a410d920c798515780a99db929f552f81dcda37e5fcd46996",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1319768827:johnvegetable-sillytavern-replaceall",
+      "inputDigest": "89e2c0e78efa15430b1edee673a22f833e3080d057aada162ac79ca0ea3154c2",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-11-29T16:30:19.586Z",
+    "nextEligibleAt": null,
+    "expectedSha": "1a336270664d910cddc3b3451ea2331f0ef90d7f",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-28T23:08:32.342Z",
+  "completedAt": null
+}
