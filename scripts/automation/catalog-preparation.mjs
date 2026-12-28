@@ -1,3 +1,5 @@
+import { observeRepositories } from "../catalog/github-observer.mjs";
+import { updateHistory } from "../../src/lib/catalog/rising.ts";
 import { readCanonicalFiles } from "./canonical-files.mjs";
 import { format } from "prettier";
 import { assertTrustedPreparedProducer } from "./prepared-result.mjs";
@@ -63,6 +65,7 @@ export async function acquireRefreshData({
   operation,
   mode = "project",
   refresh = runRepositoryRefresh,
+  observeStars = observeRepositories,
   fetchPage = async ({ kit, page, perPage }) => {
     if (page > 10)
       throw new Error("Kit reaction inventory exceeds its page bound.");
@@ -86,14 +89,42 @@ export async function acquireRefreshData({
   if (operation.identity.subject === `source:${REFRESH_COMPANION_SOURCE_ID}`) {
     const companions = selectRefreshCompanionData(state.local);
     const now = new Date(state.nowMs).toISOString();
-    // This observation advances the display clock without claiming any repository fetch.
+    const sources = state.local.sources.filter(
+      (source) =>
+        source.type === "github" &&
+        source.status === "active" &&
+        source.refresh_policy === "automatic",
+    );
+    // A failed star poll must not block the catalog clock or Kit reactions.
+    let poll;
+    if (sources.length) {
+      try {
+        poll = await observeStars(sources, {
+          token: process.env.GITHUB_TOKEN || process.env.GH_TOKEN,
+        });
+      } catch {
+        console.warn("GitHub star poll failed. Keeping previous observations.");
+      }
+    }
+    const observations = poll?.observations ?? [];
     const manifest = buildRefreshManifest({
       mode: "incremental",
       startedAt: now,
       completedAt: now,
       outcomes: [],
       snapshots: state.local.snapshots,
+      usage: {
+        graphqlRequests: poll?.usage?.requestCount,
+        graphqlPoints: poll?.usage?.pointCost,
+        graphqlRemaining: poll?.usage?.remainingPoints,
+      },
     });
+    const history = updateHistory(
+      state.local.refreshManifest?.star_history ?? {},
+      observations,
+      state.nowMs,
+    );
+    if (Object.keys(history).length) manifest.star_history = history;
     const outputs = {
       "data/snapshots/github-refresh.json": await format(
         JSON.stringify(manifest),

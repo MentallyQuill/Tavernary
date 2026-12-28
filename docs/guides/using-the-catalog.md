@@ -25,6 +25,11 @@ correction, it will not change your search until you choose the suggestion.
 
 ## Sort and filter
 
+**Rising** is the default project sort. It gives recent GitHub star gains more
+weight on smaller projects. Each gain counts half as much after a week and
+drops out after six weeks. Ties use recent activity, then project name.
+Choose **Recent Activity** to browse by source changes and releases alone.
+
 When you search, **Relevance** puts the closest matches first. You can choose a
 different sort while you look around. Clearing the search returns to the browse
 sort you were using.

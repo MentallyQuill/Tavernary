@@ -22,6 +22,7 @@ export function acquireRefreshData(input: {
     changedInstallEvidence: unknown[];
     manifest: GitHubRefreshManifest;
   }>;
+  observeStars?: typeof import("../catalog/github-observer.mjs").observeRepositories;
   fetchPage?: Parameters<typeof refreshKitReactions>[0]["fetchPage"];
 }): Promise<Record<string, string>>;
 export function acquireCatalogData(input: {

@@ -14,8 +14,9 @@ describe("catalog query history", () => {
   test.each([
     ["/?q=preset+freaky", "relevance"],
     ["/?q=preset+freaky&sort=popularity", "popularity"],
-    ["/?sort=relevance", "recent"],
-    ["/?q=---", "recent"],
+    ["/?sort=recent", "recent"],
+    ["/?sort=relevance", "rising"],
+    ["/?q=---", "rising"],
   ] as const)("derives the effective sort from %s", (url, sort) => {
     window.history.replaceState(null, "", url);
 

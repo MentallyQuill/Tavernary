@@ -22,6 +22,7 @@ export interface SourceRefreshOutcome {
 }
 
 export interface GitHubRefreshManifest {
+  star_history?: import("../../src/lib/catalog/rising").StarHistory;
   schema_version: 3;
   mode: RefreshMode;
   started_at: string;

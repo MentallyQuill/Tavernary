@@ -458,6 +458,8 @@ export async function runRepositoryRefresh(options = {}) {
     providers: providerUsage,
     deploymentRequested: options.deploymentRequested,
   });
+  if (inputs.previousManifest?.star_history)
+    manifest.star_history = inputs.previousManifest.star_history;
   const previousById = new Map(
     inputs.snapshots.map((snapshot) => [snapshot.source_id, snapshot]),
   );

@@ -807,6 +807,8 @@ export async function runRefresh(options = {}) {
     },
     deploymentRequested: options.deploymentRequested,
   });
+  if (previousManifest?.star_history)
+    manifest.star_history = previousManifest.star_history;
   const previousById = new Map(
     snapshots.map((snapshot) => [snapshot.source_id, snapshot]),
   );
