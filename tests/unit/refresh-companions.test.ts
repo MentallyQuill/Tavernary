@@ -86,6 +86,15 @@ async function fixture() {
     support,
     manifest,
     refresh,
+    observeStars: vi
+      .fn<
+        typeof import("../../scripts/catalog/github-observer.mjs").observeRepositories
+      >()
+      .mockResolvedValue({
+        observations: [],
+        failures: [],
+        usage: { requestCount: 0, pointCost: 0, remainingPoints: null },
+      }),
     fetchPage,
   };
 }
@@ -94,7 +103,7 @@ test("daily companion refresh preserves the manifest and Kit support without dir
   const input = await fixture();
   const outputs = await acquireRefreshData(input);
   expect(JSON.parse(outputs["data/snapshots/github-refresh.json"])).toEqual(
-    input.manifest,
+    expect.objectContaining(input.manifest),
   );
   const support = JSON.parse(
     outputs[`data/snapshots/github/kits/${input.kit.id}.json`],
@@ -151,9 +160,22 @@ test("other sources cannot claim the shared manifest or Kit paths", async () => 
 
 test("daily Kit support and catalog clock progress do not depend on source-provider availability", async () => {
   const input = await fixture();
+  Object.assign(input.state.local.refreshManifest as object, {
+    star_history: {
+      "github-42": {
+        repository: "Owner/Repo",
+        samples: [[input.state.nowMs - 86400000, 10]],
+      },
+    },
+  });
+  input.observeStars.mockRejectedValue(new Error("star poll unavailable"));
   input.refresh.mockRejectedValue(new Error("source provider unavailable"));
   const outputs = await acquireRefreshData(input);
-  expect(outputs["data/snapshots/github-refresh.json"]).toBeDefined();
+  expect(input.observeStars).toHaveBeenCalledOnce();
+  const manifest = JSON.parse(outputs["data/snapshots/github-refresh.json"]);
+  expect(manifest.star_history["github-42"].samples).toEqual([
+    [input.state.nowMs - 86400000, 10],
+  ]);
   expect(
     outputs[`data/snapshots/github/kits/${input.kit.id}.json`],
   ).toBeDefined();

@@ -97,6 +97,12 @@ export function CatalogToolbar({
                 {searchActive ? (
                   <option value="relevance">Relevance</option>
                 ) : null}
+                <option
+                  value="rising"
+                  title="Recent GitHub star gains, weighted toward smaller projects"
+                >
+                  Rising
+                </option>
                 <option value="recent">Recent Activity</option>
                 <option value="date-added">Date Added</option>
                 <option value="sustained">Sustained Activity</option>

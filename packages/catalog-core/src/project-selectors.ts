@@ -132,9 +132,12 @@ function sortProjects(
     searchResults?.matches.map(({ id, score }) => [id, score]) ?? [],
   );
   return projects.sort((left, right) => {
-    if (sort === "relevance") {
+    if (sort === "rising" || sort === "relevance") {
       const scoreOrder =
-        (scores.get(right.id) ?? 0) - (scores.get(left.id) ?? 0);
+        sort === "rising"
+          ? (right.community?.risingScore ?? 0) -
+            (left.community?.risingScore ?? 0)
+          : (scores.get(right.id) ?? 0) - (scores.get(left.id) ?? 0);
       if (scoreOrder !== 0) return scoreOrder;
       const leftRecency = activityRecency(left);
       const rightRecency = activityRecency(right);

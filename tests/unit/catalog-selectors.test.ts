@@ -759,8 +759,8 @@ describe("catalog query URLs", () => {
     expect(parseCatalogQuery("?q=preset+freaky&sort=popularity").sort).toBe(
       "popularity",
     );
-    expect(parseCatalogQuery("?sort=relevance").sort).toBe("recent");
-    expect(parseCatalogQuery("?q=---").sort).toBe("recent");
+    expect(parseCatalogQuery("?sort=relevance").sort).toBe("rising");
+    expect(parseCatalogQuery("?q=---").sort).toBe("rising");
   });
 
   test("omits implicit Relevance but serializes an explicit browse override", () => {
@@ -933,4 +933,16 @@ describe("catalog query URLs", () => {
       licenses: ["pending"],
     });
   });
+});
+
+test("Rising is the default and Recent Activity remains shareable", () => {
+  const older = project("older");
+  older.community!.risingScore = 0.5;
+  const newer = project("newer");
+  newer.activity.latestSourceActivityAt = context.now;
+  const rows = [newer, older];
+  expect(selectProjects(rows, DEFAULT_QUERY, context)[0].id).toBe("older");
+  const recent = parseCatalogQuery("?sort=recent");
+  expect(selectProjects(rows, recent, context)[0].id).toBe("newer");
+  expect(serializeCatalogQuery(recent)).toContain("sort=recent");
 });

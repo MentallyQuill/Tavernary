@@ -1049,7 +1049,15 @@ test("supports every sort and restores query state after reload", async ({
 }) => {
   const sort = page.getByRole("combobox", { name: "Sort projects" });
   await expect(sort.getByRole("option", { name: "Relevance" })).toHaveCount(0);
-  for (const value of ["recent", "sustained", "popularity", "alphabetical"]) {
+  await expect(sort).toHaveValue("rising");
+  for (const value of [
+    "recent",
+    "rising",
+    "date-added",
+    "sustained",
+    "popularity",
+    "alphabetical",
+  ]) {
     await sort.selectOption(value);
     await expect(sort).toHaveValue(value);
   }

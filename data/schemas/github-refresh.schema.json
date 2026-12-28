@@ -19,6 +19,32 @@
   ],
   "properties": {
     "schema_version": { "const": 3 },
+    "star_history": {
+      "type": "object",
+      "propertyNames": { "pattern": "^github-[0-9]+$" },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["repository", "samples"],
+        "properties": {
+          "repository": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+$"
+          },
+          "samples": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 65,
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    },
     "mode": {
       "enum": ["incremental", "baseline", "project", "forensic"]
     },

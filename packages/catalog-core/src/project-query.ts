@@ -10,7 +10,12 @@ import type { PublicTagDefinition } from "./tag-vocabulary";
 
 export type CatalogView = "all" | "active" | "new" | "released";
 export type CatalogBrowseSort =
-  "recent" | "date-added" | "sustained" | "popularity" | "alphabetical";
+  | "rising"
+  | "recent"
+  | "date-added"
+  | "sustained"
+  | "popularity"
+  | "alphabetical";
 export type CatalogSort = CatalogBrowseSort | "relevance";
 export type CatalogDensity = "standard" | "compact";
 export type CatalogKind = "frontend" | "extension" | "preset";
@@ -18,8 +23,9 @@ export type DevelopmentFilter = "active-month" | "new-release" | "dormant";
 export type LicenseFilter =
   "open-source" | "proprietary" | "missing" | "pending";
 
-export const DEFAULT_CATALOG_BROWSE_SORT: CatalogBrowseSort = "recent";
+export const DEFAULT_CATALOG_BROWSE_SORT: CatalogBrowseSort = "rising";
 export const CATALOG_BROWSE_SORTS = new Set<CatalogBrowseSort>([
+  "rising",
   "recent",
   "date-added",
   "sustained",

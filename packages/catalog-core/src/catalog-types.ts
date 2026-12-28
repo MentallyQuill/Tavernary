@@ -95,6 +95,7 @@ export interface CatalogProject {
   };
   latestReleaseAt: string | null;
   community: {
+    risingScore?: number;
     stars: number;
     forks: number;
     watchers: number;

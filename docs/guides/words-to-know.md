@@ -13,6 +13,7 @@ Here are the words you will see most often in Tavernary.
 | **Repository** | A project folder managed by a code-hosting service such as GitHub or Codeberg. |
 | **Kit** | An ordered collection of 3–50 catalog projects. |
 | **Popularity** | A combined GitHub stars, forks, and watchers signal. It is not a quality score. |
+| **Rising** | The default project sort, based on recent GitHub star gains adjusted for project size. |
 | **Recent Activity** | The latest qualifying source change or release. |
 | **Sustained Activity** | The number of active weeks in the latest 12-week window, shown as `N/12`. |
 | **TavernKeeper** | Tavernary's advisory scan system, which combines deterministic security tools with contextual review. |
