@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "0df001b94924437803065906a351658785ebb9bf9b3fb4d9c41e4c2b7a303255",
+    "identity": {
+      "kind": "refresh",
+      "subject": "source:github-1047697678",
+      "inputDigest": "8edc75de0e87180d69cffe57156e9eae59682d793eae85cf7b86f685a01b72a0",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T11:55:53.478Z",
+    "nextEligibleAt": "2026-12-28T01:40:48.104Z",
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-28T01:25:48.104Z",
+  "completedAt": null
+}
