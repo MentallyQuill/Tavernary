@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b2bd6609d5840a24f8f5923605b4bb7db92162f83c182271fdb7dd7bbddb09ec",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1195030528:zapoverde-sillytavern-vistalyze",
+      "inputDigest": "42f9579ce1b9b8fc57852a0afcad8a84943848d9cfa0c237a79a277df3af4e37",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-11-29T16:29:55.278Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "superseded",
+        "reasonCode": "input-superseded"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-28T17:25:21.807Z",
+  "completedAt": null
+}
