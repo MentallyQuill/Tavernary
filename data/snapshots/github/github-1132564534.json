@@ -9,13 +9,13 @@
     "url": "https://github.com/platberlitz/sillytavern-image-gen",
     "description": "SillyTavern extension for AI image generation with multiple backend support",
     "default_branch": "main",
-    "head_sha": "7c594505a1573c1e294b3037ef91ec39d382f1f6",
-    "head_committed_at": "2026-11-10T05:47:22.000Z",
-    "archived": false,
+    "head_sha": "a99516e6fd538c1c4dd6944a6c105b72dcf43cac",
+    "head_committed_at": "2026-12-01T09:58:08.000Z",
+    "archived": true,
     "fork": false,
     "parent": null,
     "created_at": "2026-01-12T06:21:59.000Z",
-    "size_kb": 1308
+    "size_kb": 1603
   },
   "source_health": "healthy",
   "activity": {
@@ -35,22 +35,22 @@
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-30T11:17:43.276Z",
+    "baseline_completed_at": "2026-12-28T18:03:39.355Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "7c594505a1573c1e294b3037ef91ec39d382f1f6"
+    "evidence_head_sha": "a99516e6fd538c1c4dd6944a6c105b72dcf43cac"
   },
   "community": {
     "stars_count": 41,
-    "forks_count": 9,
+    "forks_count": 10,
     "watchers_count": 1,
-    "aggregate": 51
+    "aggregate": 52
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-11-30T11:20:01.850Z",
+  "refreshed_at": "2026-12-28T18:06:09.163Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -65,7 +65,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-30T11:17:43.276Z",
+    "refreshed_at": "2026-12-28T18:03:39.355Z",
     "stale_since": null
   }
 }
