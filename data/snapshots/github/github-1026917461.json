@@ -9,18 +9,23 @@
     "url": "https://github.com/luisbrandao/SillyTavern-Tracker",
     "description": null,
     "default_branch": "main",
-    "head_sha": "6a6347eb928f421627d7299765e35b3105dbda22",
-    "head_committed_at": "2026-11-23T13:36:40.000Z",
+    "head_sha": "841b6ce9b30409fd9d7e2fb9177f7ae8513a5323",
+    "head_committed_at": "2026-12-11T14:19:22.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2025-07-26T22:38:43.000Z",
-    "size_kb": 5802
+    "size_kb": 5827
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-23T13:36:40.000Z",
+    "latest_source_activity_at": "2026-12-11T14:19:22.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-11T14:19:22.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-23",
         "latest_at": "2026-11-23T13:36:40.000Z",
@@ -30,33 +35,23 @@
         "week_start": "2026-11-09",
         "latest_at": "2026-11-12T13:45:43.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-28",
-        "latest_at": "2026-10-02T22:48:55.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-21",
-        "latest_at": "2026-09-23T19:01:36.000Z",
-        "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-11-30T12:04:33.658Z",
+    "baseline_completed_at": "2026-12-28T18:03:39.752Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "6a6347eb928f421627d7299765e35b3105dbda22"
+    "evidence_head_sha": "841b6ce9b30409fd9d7e2fb9177f7ae8513a5323"
   },
   "community": {
-    "stars_count": 9,
+    "stars_count": 10,
     "forks_count": 0,
     "watchers_count": 0,
-    "aggregate": 9
+    "aggregate": 10
   },
   "license": { "status": "missing", "spdx_id": null, "source_path": null },
-  "refreshed_at": "2026-11-30T12:06:42.380Z",
+  "refreshed_at": "2026-12-28T18:06:31.824Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -68,7 +63,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-11-30T12:04:33.658Z",
+    "refreshed_at": "2026-12-28T18:03:39.752Z",
     "stale_since": null
   }
 }
