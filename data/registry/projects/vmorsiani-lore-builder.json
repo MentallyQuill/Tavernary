@@ -1,0 +1,28 @@
+{
+  "schema_version": 6,
+  "id": "vmorsiani-lore-builder",
+  "name": "lore-builder",
+  "kind": "extension",
+  "summary": "Write lorebooks for SillyTavern and JanitorAI card by card, in a tree, on your own computer. A simulator shows which cards a message triggers, and why. Bots export as PNG cards with their lorebook inside.",
+  "metadata_status": "curated",
+  "source_id": "github-1509882896",
+  "frontends": ["sillytavern"],
+  "primary_function": "character-worldbuilding",
+  "tags": [
+    "build-worlds-and-lore",
+    "local-first",
+    "manage-lorebooks",
+    "move-and-back-up-data"
+  ],
+  "cataloged_at": "2026-12-29T07:29:16.149Z",
+  "catalog_cohort": "standard",
+  "listing_status": "active",
+  "listing_status_reason": null,
+  "metadata_policy": {
+    "summary": {
+      "mode": "manual",
+      "note": "Verified repository owner selection."
+    },
+    "tags": { "mode": "manual", "note": "Verified repository owner selection." }
+  }
+}
