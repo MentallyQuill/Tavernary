@@ -23390,7 +23390,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-30T20:29:35.670Z",
+      "refreshedAt": "2026-12-29T16:00:43.462Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -86493,7 +86493,7 @@
         "state": "gray",
         "riskLevel": null,
         "freshness": "unassessed",
-        "currentSha": "58d23d3d6f4aff18dd4754120d13a506337d22ac",
+        "currentSha": "b55372beb8ed3ff7e46ffd934fd433a4a256fc96",
         "report": null,
         "history": [],
         "historyUrl": null
@@ -86511,13 +86511,13 @@
           }
         ],
         "humanContributorCount": 1,
-        "status": "current"
+        "status": "stale"
       },
       "activity": {
         "latestSourceActivityAt": "2026-11-29T21:35:26.000Z",
-        "activeWeeks12": 10,
+        "activeWeeks12": 7,
         "weeklyActivity": [
-          true,
+          false,
           false,
           true,
           true,
@@ -86526,28 +86526,28 @@
           true,
           true,
           true,
-          true,
-          true,
+          false,
+          false,
           false
         ],
-        "evidenceStatus": "provisional",
+        "evidenceStatus": "complete",
         "dormant": false
       },
-      "latestReleaseAt": "2026-11-29T18:20:17.000Z",
+      "latestReleaseAt": "2026-12-28T23:57:07.000Z",
       "community": {
-        "stars": 48,
-        "forks": 3,
-        "watchers": 1,
-        "aggregate": 52
+        "stars": 62,
+        "forks": 4,
+        "watchers": 2,
+        "aggregate": 68
       },
-      "repositorySizeKb": 46096,
+      "repositorySizeKb": 48890,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-30T20:30:16.303Z",
+      "refreshedAt": "2026-12-29T16:00:54.276Z",
       "staleSince": null,
       "install": null,
       "fork": {
@@ -98947,8 +98947,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "78b03c48fa7d638b49693260f49a2be2ab4fc6cf",
+        "freshness": "stale",
+        "currentSha": "aab02d7a1f8fa87c83af822b203e1a5830ee800a",
         "report": {
           "reportId": "cc15d8e1a52d059383d8cdd82b7b189003eb29fbd0cc606fe2bd816fc038c80c",
           "riskLevel": "low",
@@ -99350,10 +99350,10 @@
       },
       "activity": {
         "latestSourceActivityAt": "2026-10-07T02:53:44.000Z",
-        "activeWeeks12": 1,
+        "activeWeeks12": 0,
         "weeklyActivity": [
           false,
-          true,
+          false,
           false,
           false,
           false,
@@ -99370,10 +99370,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 23,
-        "forks": 2,
+        "stars": 24,
+        "forks": 4,
         "watchers": 1,
-        "aggregate": 26
+        "aggregate": 29
       },
       "repositorySizeKb": 1423,
       "license": {
@@ -99382,15 +99382,9 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-30T20:29:50.303Z",
+      "refreshedAt": "2026-12-29T16:00:46.979Z",
       "staleSince": null,
-      "install": {
-        "kind": "sillytavern-extension-git",
-        "repositoryUrl": "https://github.com/platberlitz/sillytavern-character-colors.git",
-        "branch": null,
-        "manifestPath": "manifest.json",
-        "folderName": "sillytavern-character-colors"
-      },
+      "install": null,
       "fork": null,
       "search": {
         "title": [
@@ -107426,7 +107420,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-11-30T20:29:36.007Z",
+      "refreshedAt": "2026-12-29T16:01:20.424Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -186859,8 +186853,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "78b03c48fa7d638b49693260f49a2be2ab4fc6cf",
+              "freshness": "stale",
+              "currentSha": "aab02d7a1f8fa87c83af822b203e1a5830ee800a",
               "report": {
                 "reportId": "cc15d8e1a52d059383d8cdd82b7b189003eb29fbd0cc606fe2bd816fc038c80c",
                 "riskLevel": "low",
@@ -187262,10 +187256,10 @@
             },
             "activity": {
               "latestSourceActivityAt": "2026-10-07T02:53:44.000Z",
-              "activeWeeks12": 1,
+              "activeWeeks12": 0,
               "weeklyActivity": [
                 false,
-                true,
+                false,
                 false,
                 false,
                 false,
@@ -187282,10 +187276,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 23,
-              "forks": 2,
+              "stars": 24,
+              "forks": 4,
               "watchers": 1,
-              "aggregate": 26
+              "aggregate": 29
             },
             "repositorySizeKb": 1423,
             "license": {
@@ -187294,15 +187288,9 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-30T20:29:50.303Z",
+            "refreshedAt": "2026-12-29T16:00:46.979Z",
             "staleSince": null,
-            "install": {
-              "kind": "sillytavern-extension-git",
-              "repositoryUrl": "https://github.com/platberlitz/sillytavern-character-colors.git",
-              "branch": null,
-              "manifestPath": "manifest.json",
-              "folderName": "sillytavern-character-colors"
-            },
+            "install": null,
             "fork": null,
             "search": {
               "title": [
@@ -260135,8 +260123,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "78b03c48fa7d638b49693260f49a2be2ab4fc6cf",
+              "freshness": "stale",
+              "currentSha": "aab02d7a1f8fa87c83af822b203e1a5830ee800a",
               "report": {
                 "reportId": "cc15d8e1a52d059383d8cdd82b7b189003eb29fbd0cc606fe2bd816fc038c80c",
                 "riskLevel": "low",
@@ -260538,10 +260526,10 @@
             },
             "activity": {
               "latestSourceActivityAt": "2026-10-07T02:53:44.000Z",
-              "activeWeeks12": 1,
+              "activeWeeks12": 0,
               "weeklyActivity": [
                 false,
-                true,
+                false,
                 false,
                 false,
                 false,
@@ -260558,10 +260546,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 23,
-              "forks": 2,
+              "stars": 24,
+              "forks": 4,
               "watchers": 1,
-              "aggregate": 26
+              "aggregate": 29
             },
             "repositorySizeKb": 1423,
             "license": {
@@ -260570,15 +260558,9 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-30T20:29:50.303Z",
+            "refreshedAt": "2026-12-29T16:00:46.979Z",
             "staleSince": null,
-            "install": {
-              "kind": "sillytavern-extension-git",
-              "repositoryUrl": "https://github.com/platberlitz/sillytavern-character-colors.git",
-              "branch": null,
-              "manifestPath": "manifest.json",
-              "folderName": "sillytavern-character-colors"
-            },
+            "install": null,
             "fork": null,
             "search": {
               "title": [
@@ -302872,8 +302854,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "78b03c48fa7d638b49693260f49a2be2ab4fc6cf",
+              "freshness": "stale",
+              "currentSha": "aab02d7a1f8fa87c83af822b203e1a5830ee800a",
               "report": {
                 "reportId": "cc15d8e1a52d059383d8cdd82b7b189003eb29fbd0cc606fe2bd816fc038c80c",
                 "riskLevel": "low",
@@ -303275,10 +303257,10 @@
             },
             "activity": {
               "latestSourceActivityAt": "2026-10-07T02:53:44.000Z",
-              "activeWeeks12": 1,
+              "activeWeeks12": 0,
               "weeklyActivity": [
                 false,
-                true,
+                false,
                 false,
                 false,
                 false,
@@ -303295,10 +303277,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 23,
-              "forks": 2,
+              "stars": 24,
+              "forks": 4,
               "watchers": 1,
-              "aggregate": 26
+              "aggregate": 29
             },
             "repositorySizeKb": 1423,
             "license": {
@@ -303307,15 +303289,9 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-30T20:29:50.303Z",
+            "refreshedAt": "2026-12-29T16:00:46.979Z",
             "staleSince": null,
-            "install": {
-              "kind": "sillytavern-extension-git",
-              "repositoryUrl": "https://github.com/platberlitz/sillytavern-character-colors.git",
-              "branch": null,
-              "manifestPath": "manifest.json",
-              "folderName": "sillytavern-character-colors"
-            },
+            "install": null,
             "fork": null,
             "search": {
               "title": [
@@ -314222,8 +314198,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "78b03c48fa7d638b49693260f49a2be2ab4fc6cf",
+              "freshness": "stale",
+              "currentSha": "aab02d7a1f8fa87c83af822b203e1a5830ee800a",
               "report": {
                 "reportId": "cc15d8e1a52d059383d8cdd82b7b189003eb29fbd0cc606fe2bd816fc038c80c",
                 "riskLevel": "low",
@@ -314625,10 +314601,10 @@
             },
             "activity": {
               "latestSourceActivityAt": "2026-10-07T02:53:44.000Z",
-              "activeWeeks12": 1,
+              "activeWeeks12": 0,
               "weeklyActivity": [
                 false,
-                true,
+                false,
                 false,
                 false,
                 false,
@@ -314645,10 +314621,10 @@
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 23,
-              "forks": 2,
+              "stars": 24,
+              "forks": 4,
               "watchers": 1,
-              "aggregate": 26
+              "aggregate": 29
             },
             "repositorySizeKb": 1423,
             "license": {
@@ -314657,15 +314633,9 @@
               "tooltip": "No license file was found in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-11-30T20:29:50.303Z",
+            "refreshedAt": "2026-12-29T16:00:46.979Z",
             "staleSince": null,
-            "install": {
-              "kind": "sillytavern-extension-git",
-              "repositoryUrl": "https://github.com/platberlitz/sillytavern-character-colors.git",
-              "branch": null,
-              "manifestPath": "manifest.json",
-              "folderName": "sillytavern-character-colors"
-            },
+            "install": null,
             "fork": null,
             "search": {
               "title": [
