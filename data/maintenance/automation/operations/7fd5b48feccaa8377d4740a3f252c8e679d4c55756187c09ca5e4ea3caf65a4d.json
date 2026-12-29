@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "7fd5b48feccaa8377d4740a3f252c8e679d4c55756187c09ca5e4ea3caf65a4d",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1500536386:illililillliii-copilot-usage",
+      "inputDigest": "90c9aa690642366c456efedd7837707c260628f33e59f6812866d3259b0f6c06",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-23T01:26:34.699Z",
+    "nextEligibleAt": "2026-12-30T14:17:30.848Z",
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "configuration",
+        "reasonCode": "budget-exhausted"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-29T14:17:30.848Z",
+  "completedAt": null
+}
