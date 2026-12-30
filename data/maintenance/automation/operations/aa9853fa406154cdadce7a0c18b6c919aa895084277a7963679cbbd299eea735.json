@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "aa9853fa406154cdadce7a0c18b6c919aa895084277a7963679cbbd299eea735",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-949189091:forgottenglory-st-superobjective",
+      "inputDigest": "f8a3f2849ceb79d7b075caac4dfe2133fd512c34a182336b4df9f1d54bc95492",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-23T15:07:47.479Z",
+    "nextEligibleAt": null,
+    "expectedSha": "3197af176d136729dba0e05c13c8ec0d3ccef3f9",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-30T08:28:01.565Z",
+  "completedAt": null
+}
