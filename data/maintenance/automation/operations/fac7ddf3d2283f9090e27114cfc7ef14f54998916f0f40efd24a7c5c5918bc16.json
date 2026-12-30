@@ -9,8 +9,8 @@
       "policyVersion": "2026-07-29"
     },
     "stage": "admitted",
-    "createdAt": "2026-11-27T00:45:07.209Z",
-    "nextEligibleAt": "2026-12-24T13:13:55.152Z",
+    "createdAt": "2026-12-23T15:07:24.978Z",
+    "nextEligibleAt": "2026-12-31T07:56:34.604Z",
     "expectedSha": null,
     "workerRunId": null,
     "retry": {
@@ -18,10 +18,10 @@
         "kind": "configuration",
         "reasonCode": "budget-exhausted"
       },
-      "transientAttempts": 0,
+      "transientAttempts": 1,
       "immediateAttempts": 0
     }
   },
-  "updatedAt": "2026-12-23T13:13:55.152Z",
+  "updatedAt": "2026-12-30T07:56:34.604Z",
   "completedAt": null
 }
