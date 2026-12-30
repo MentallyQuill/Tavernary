@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "aa9853fa406154cdadce7a0c18b6c919aa895084277a7963679cbbd299eea735",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-949189091:forgottenglory-st-superobjective",
+      "inputDigest": "f8a3f2849ceb79d7b075caac4dfe2133fd512c34a182336b4df9f1d54bc95492",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-23T15:07:47.479Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-949189091",
+    "identity": "github:949189091"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51342969581,
+    "sourceSha": "1a66fc0cf5668441625797bb61a78d14e1263f68"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/forgottenglory-st-superobjective.json",
+      "sha256": "acb99f2ada782d0e3ce0d9abee7cdf5cd3a7f7ea89544218c6dccfd6defaba57",
+      "gitBlobSha": "5bdcc8a20cce180d8a4e663f4cb28ff8547a2de3"
+    }
+  ]
+}

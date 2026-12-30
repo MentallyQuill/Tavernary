@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "d28a48931e078fedfc16be4b9c4ea481e5a794f24609970e40c2e956a81f1575",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-980324649:nemovonnirgend-sillytavern-moodmusic-extension",
+      "inputDigest": "dec2eac109a70510c2b146d5dc868791a539305f36973fa01fa2c78304a99393",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-23T15:07:48.733Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-980324649",
+    "identity": "github:980324649"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51338873321,
+    "sourceSha": "e5813784ffac90f119bcca990a191128f17cdec0"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/nemovonnirgend-sillytavern-moodmusic-extension.json",
+      "sha256": "7c3782400a4b86e44318cc1f2b92f89d1a8efa04faffe411af7a63503396a23b",
+      "gitBlobSha": "014eca1cb469147ec95c9781e455b0489c6aedf5"
+    }
+  ]
+}
