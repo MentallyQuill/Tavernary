@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "5e3a3028d0f6595b4fa1fdf020deb95c8a4f5a06474ac2c7b25844b633629b70",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1069373058:qvink-sillytavern-rightclickmessagemenu",
+      "inputDigest": "5c004b1e9bb24543246997fa3f95774ec854d58b7b0cf073c164ecce6a4c3b26",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-01T00:50:59.373Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1069373058",
+    "identity": "github:1069373058"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 52560269978,
+    "sourceSha": "227f4a91f2a54b5281addb182acf71451e9fea0c"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/qvink-sillytavern-rightclickmessagemenu.json",
+      "sha256": "203f04be3e9d0823c7baaaf530bbe2fec06e7825928cc036f9c400e85fb42903",
+      "gitBlobSha": "33883aa423e4d319671746cbb8f5546e39c2ce50"
+    }
+  ]
+}

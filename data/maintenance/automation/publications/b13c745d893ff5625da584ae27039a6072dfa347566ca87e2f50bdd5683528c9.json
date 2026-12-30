@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b13c745d893ff5625da584ae27039a6072dfa347566ca87e2f50bdd5683528c9",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1180386216:giglio256-sillytavern-gigliomachine",
+      "inputDigest": "eb40a695f9623c94a5be27cbda65a8b62111671a32e12e2bfb0c3dfb2e082c6d",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-01T00:49:45.226Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1180386216",
+    "identity": "github:1180386216"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 52558179193,
+    "sourceSha": "c129877444114ea6c0bbe2b90edb26585f595564"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/giglio256-sillytavern-gigliomachine.json",
+      "sha256": "b0e6b9889d1f0de065b4f9812bc44fcf52b1cf9e08bd1572fa9a09211689ebeb",
+      "gitBlobSha": "510b0a4b472ea6db38274fd220600105e6d96767"
+    }
+  ]
+}

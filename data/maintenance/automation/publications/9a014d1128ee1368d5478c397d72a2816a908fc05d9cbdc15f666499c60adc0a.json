@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "9a014d1128ee1368d5478c397d72a2816a908fc05d9cbdc15f666499c60adc0a",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1356384047:icefog72-sillytavern-codexpet",
+      "inputDigest": "216afc35692f56fb304e94439d8111993a1f9041260608471961a2a1169611f4",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-01T00:50:46.222Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1356384047",
+    "identity": "github:1356384047"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 52556051401,
+    "sourceSha": "eaf214d855b2908fa53628124a7b0ee46e911d39"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/icefog72-sillytavern-codexpet.json",
+      "sha256": "da363709c2e276c9c557aaadad8a410b03e6d9945b4f095d084fcdedbc1ecd5f",
+      "gitBlobSha": "525423569f2b58ad6a121404f94f224b6579acf8"
+    }
+  ]
+}
