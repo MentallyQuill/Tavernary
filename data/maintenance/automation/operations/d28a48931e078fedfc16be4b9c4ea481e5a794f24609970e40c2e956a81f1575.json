@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "d28a48931e078fedfc16be4b9c4ea481e5a794f24609970e40c2e956a81f1575",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-980324649:nemovonnirgend-sillytavern-moodmusic-extension",
+      "inputDigest": "dec2eac109a70510c2b146d5dc868791a539305f36973fa01fa2c78304a99393",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-23T15:07:48.733Z",
+    "nextEligibleAt": null,
+    "expectedSha": "3197af176d136729dba0e05c13c8ec0d3ccef3f9",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-30T08:28:01.565Z",
+  "completedAt": null
+}
