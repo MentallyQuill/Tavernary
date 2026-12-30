@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "56478f2fd48b019bf4941d3f10ec0136a2d643e206aebbc0713acc37c02eeaff",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1293595361:sulphuratum-marinara-neural-memory",
+      "inputDigest": "3415ecef81cf568b400eebd49ce1647c9189cd572d55a1ab09d2c8106fb16d1f",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-23T15:08:09.852Z",
+    "nextEligibleAt": null,
+    "expectedSha": "3197af176d136729dba0e05c13c8ec0d3ccef3f9",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-30T08:28:01.565Z",
+  "completedAt": null
+}
