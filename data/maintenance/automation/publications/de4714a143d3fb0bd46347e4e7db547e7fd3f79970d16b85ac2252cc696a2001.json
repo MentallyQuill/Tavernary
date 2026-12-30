@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "de4714a143d3fb0bd46347e4e7db547e7fd3f79970d16b85ac2252cc696a2001",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1506856228:ambasas2-sloth-worldinfo-info",
+      "inputDigest": "e530812f76bda9e84ced6dfc9f859e687d1dd609d409793604bd905d28b63198",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-24T01:28:16.101Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1506856228",
+    "identity": "github:1506856228"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51494064979,
+    "sourceSha": "e60c5a4253ccc3953165187aec79c8ee6e975a12"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/ambasas2-sloth-worldinfo-info.json",
+      "sha256": "462c8f0606e5d156b61cdf85abd3b7772fccbab76b18b63c7ed7277685d5411b",
+      "gitBlobSha": "8425a98ee64a3a5c4973ce95925d6b84bbe4b309"
+    }
+  ]
+}
