@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b13c745d893ff5625da584ae27039a6072dfa347566ca87e2f50bdd5683528c9",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1180386216:giglio256-sillytavern-gigliomachine",
+      "inputDigest": "eb40a695f9623c94a5be27cbda65a8b62111671a32e12e2bfb0c3dfb2e082c6d",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-01T00:49:45.226Z",
+    "nextEligibleAt": null,
+    "expectedSha": "680f965b3c0fc2cbea6f9d14e07462abbb15257b",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-30T02:09:30.117Z",
+  "completedAt": null
+}
