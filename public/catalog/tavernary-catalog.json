@@ -8306,19 +8306,19 @@
       },
       "latestReleaseAt": "2026-10-13T06:21:01.000Z",
       "community": {
-        "stars": 14,
-        "forks": 4,
+        "stars": 15,
+        "forks": 6,
         "watchers": 0,
-        "aggregate": 18
+        "aggregate": 21
       },
-      "repositorySizeKb": 20153,
+      "repositorySizeKb": 20152,
       "license": {
         "status": "osi-approved",
         "label": "GPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-03T09:18:25.374Z",
+      "refreshedAt": "2026-12-31T09:29:24.040Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -10071,7 +10071,7 @@
         "state": "teal",
         "riskLevel": "low",
         "freshness": "stale",
-        "currentSha": "f11e67ffeead537056fb81376148a207aad7762c",
+        "currentSha": "b223de4eddd021c74b718aa16ce44a28cc2151d8",
         "report": {
           "reportId": "2e0e3c1ef66a892f416ad0ac9799f3693383f922ac58f88b80998b5cd373d46f",
           "riskLevel": "low",
@@ -10244,21 +10244,21 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-30T00:53:12.000Z",
+        "latestSourceActivityAt": "2026-12-25T18:26:58.000Z",
         "activeWeeks12": 5,
         "weeklyActivity": [
           false,
-          true,
           false,
           false,
           false,
           false,
+          false,
           true,
           true,
           true,
           true,
           false,
-          false
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
@@ -10266,18 +10266,18 @@
       "latestReleaseAt": "2026-11-29T23:59:34.000Z",
       "community": {
         "stars": 4,
-        "forks": 1,
+        "forks": 2,
         "watchers": 0,
-        "aggregate": 5
+        "aggregate": 6
       },
-      "repositorySizeKb": 8727,
+      "repositorySizeKb": 9571,
       "license": {
         "status": "proprietary",
         "label": "Proprietary",
         "tooltip": "The published root license is not OSI-approved."
       },
       "preset": null,
-      "refreshedAt": "2026-12-02T04:48:52.478Z",
+      "refreshedAt": "2026-12-31T09:13:51.322Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -13214,7 +13214,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-03T09:18:28.199Z",
+      "refreshedAt": "2026-12-31T09:30:33.707Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -33875,8 +33875,8 @@
       "tavernKeeper": {
         "state": "teal",
         "riskLevel": "low",
-        "freshness": "current",
-        "currentSha": "5ac2eb901d9bf5b7bd13c913b668841ef58a4f50",
+        "freshness": "stale",
+        "currentSha": "59712a9cd69d7493813a6673f29bb13f49fc650a",
         "report": {
           "reportId": "5a170c471994d63110ee1a536da01a25f184ab8e98efc9b64f8d3e21b282892f",
           "riskLevel": "low",
@@ -34069,11 +34069,11 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-10-07T06:10:50.000Z",
-        "activeWeeks12": 2,
+        "latestSourceActivityAt": "2026-12-26T19:25:00.000Z",
+        "activeWeeks12": 0,
         "weeklyActivity": [
-          true,
-          true,
+          false,
+          false,
           false,
           false,
           false,
@@ -34095,14 +34095,14 @@
         "watchers": 2,
         "aggregate": 64
       },
-      "repositorySizeKb": 1126,
+      "repositorySizeKb": 1583,
       "license": {
         "status": "osi-approved",
         "label": "MIT",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-03T09:18:05.041Z",
+      "refreshedAt": "2026-12-31T09:28:29.219Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -38087,7 +38087,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-02T04:49:03.094Z",
+      "refreshedAt": "2026-12-31T09:17:43.649Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -72028,7 +72028,7 @@
         "state": "teal",
         "riskLevel": "low",
         "freshness": "stale",
-        "currentSha": "8b9d2e6c9c9be897687fc73632574a428cb7f998",
+        "currentSha": "79eadac0b51d07df7fe42ec1190dcd5461b172aa",
         "report": {
           "reportId": "b62bd91de1de61ed6d80f1a865334ebb0b9d864e33f7239826f5472dc679d001",
           "riskLevel": "low",
@@ -72189,6 +72189,11 @@
         "contributors": [
           {
             "provider": "github",
+            "login": "claude",
+            "botOrAi": true
+          },
+          {
+            "provider": "github",
             "login": "Copilot",
             "botOrAi": true
           },
@@ -72199,20 +72204,25 @@
           },
           {
             "provider": "github",
+            "login": "Andreas440",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "rohal12",
             "botOrAi": false
           }
         ],
-        "humanContributorCount": 2,
+        "humanContributorCount": 3,
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-11-23T00:01:03.000Z",
-        "activeWeeks12": 1,
+        "latestSourceActivityAt": "2026-12-31T09:09:13.000Z",
+        "activeWeeks12": 4,
         "weeklyActivity": [
           false,
           false,
-          false,
+          true,
           false,
           false,
           false,
@@ -72220,27 +72230,27 @@
           false,
           true,
           false,
-          false,
-          false
+          true,
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 193,
-        "forks": 38,
+        "stars": 207,
+        "forks": 40,
         "watchers": 2,
-        "aggregate": 233
+        "aggregate": 249
       },
-      "repositorySizeKb": 122,
+      "repositorySizeKb": 218,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-03T09:18:09.777Z",
+      "refreshedAt": "2026-12-31T09:29:13.659Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -72282,8 +72292,10 @@
         "compatibility": [],
         "maintainers": [
           "Lodactio",
+          "claude",
           "Copilot",
           "Ryah",
+          "Andreas440",
           "rohal12"
         ],
         "relationships": []
@@ -77419,10 +77431,10 @@
       },
       "latestReleaseAt": null,
       "community": {
-        "stars": 49,
-        "forks": 10,
-        "watchers": 7,
-        "aggregate": 66
+        "stars": 53,
+        "forks": 12,
+        "watchers": 6,
+        "aggregate": 71
       },
       "repositorySizeKb": 1916,
       "license": {
@@ -77431,7 +77443,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-02T04:48:52.811Z",
+      "refreshedAt": "2026-12-31T09:18:03.522Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -106985,7 +106997,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-02T04:48:53.447Z",
+      "refreshedAt": "2026-12-31T09:17:43.490Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -173853,7 +173865,7 @@
               "state": "teal",
               "riskLevel": "low",
               "freshness": "stale",
-              "currentSha": "8b9d2e6c9c9be897687fc73632574a428cb7f998",
+              "currentSha": "79eadac0b51d07df7fe42ec1190dcd5461b172aa",
               "report": {
                 "reportId": "b62bd91de1de61ed6d80f1a865334ebb0b9d864e33f7239826f5472dc679d001",
                 "riskLevel": "low",
@@ -174014,6 +174026,11 @@
               "contributors": [
                 {
                   "provider": "github",
+                  "login": "claude",
+                  "botOrAi": true
+                },
+                {
+                  "provider": "github",
                   "login": "Copilot",
                   "botOrAi": true
                 },
@@ -174024,20 +174041,25 @@
                 },
                 {
                   "provider": "github",
+                  "login": "Andreas440",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "rohal12",
                   "botOrAi": false
                 }
               ],
-              "humanContributorCount": 2,
+              "humanContributorCount": 3,
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-11-23T00:01:03.000Z",
-              "activeWeeks12": 1,
+              "latestSourceActivityAt": "2026-12-31T09:09:13.000Z",
+              "activeWeeks12": 4,
               "weeklyActivity": [
                 false,
                 false,
-                false,
+                true,
                 false,
                 false,
                 false,
@@ -174045,27 +174067,27 @@
                 false,
                 true,
                 false,
-                false,
-                false
+                true,
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 193,
-              "forks": 38,
+              "stars": 207,
+              "forks": 40,
               "watchers": 2,
-              "aggregate": 233
+              "aggregate": 249
             },
-            "repositorySizeKb": 122,
+            "repositorySizeKb": 218,
             "license": {
               "status": "osi-approved",
               "label": "AGPL-3.0",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-12-03T09:18:09.777Z",
+            "refreshedAt": "2026-12-31T09:29:13.659Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -174107,8 +174129,10 @@
               "compatibility": [],
               "maintainers": [
                 "Lodactio",
+                "claude",
                 "Copilot",
                 "Ryah",
+                "Andreas440",
                 "rohal12"
               ],
               "relationships": []
@@ -211979,7 +212003,7 @@
               "state": "teal",
               "riskLevel": "low",
               "freshness": "stale",
-              "currentSha": "8b9d2e6c9c9be897687fc73632574a428cb7f998",
+              "currentSha": "79eadac0b51d07df7fe42ec1190dcd5461b172aa",
               "report": {
                 "reportId": "b62bd91de1de61ed6d80f1a865334ebb0b9d864e33f7239826f5472dc679d001",
                 "riskLevel": "low",
@@ -212140,6 +212164,11 @@
               "contributors": [
                 {
                   "provider": "github",
+                  "login": "claude",
+                  "botOrAi": true
+                },
+                {
+                  "provider": "github",
                   "login": "Copilot",
                   "botOrAi": true
                 },
@@ -212150,20 +212179,25 @@
                 },
                 {
                   "provider": "github",
+                  "login": "Andreas440",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "rohal12",
                   "botOrAi": false
                 }
               ],
-              "humanContributorCount": 2,
+              "humanContributorCount": 3,
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-11-23T00:01:03.000Z",
-              "activeWeeks12": 1,
+              "latestSourceActivityAt": "2026-12-31T09:09:13.000Z",
+              "activeWeeks12": 4,
               "weeklyActivity": [
                 false,
                 false,
-                false,
+                true,
                 false,
                 false,
                 false,
@@ -212171,27 +212205,27 @@
                 false,
                 true,
                 false,
-                false,
-                false
+                true,
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 193,
-              "forks": 38,
+              "stars": 207,
+              "forks": 40,
               "watchers": 2,
-              "aggregate": 233
+              "aggregate": 249
             },
-            "repositorySizeKb": 122,
+            "repositorySizeKb": 218,
             "license": {
               "status": "osi-approved",
               "label": "AGPL-3.0",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-12-03T09:18:09.777Z",
+            "refreshedAt": "2026-12-31T09:29:13.659Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -212233,8 +212267,10 @@
               "compatibility": [],
               "maintainers": [
                 "Lodactio",
+                "claude",
                 "Copilot",
                 "Ryah",
+                "Andreas440",
                 "rohal12"
               ],
               "relationships": []
@@ -269030,7 +269066,7 @@
               "state": "teal",
               "riskLevel": "low",
               "freshness": "stale",
-              "currentSha": "8b9d2e6c9c9be897687fc73632574a428cb7f998",
+              "currentSha": "79eadac0b51d07df7fe42ec1190dcd5461b172aa",
               "report": {
                 "reportId": "b62bd91de1de61ed6d80f1a865334ebb0b9d864e33f7239826f5472dc679d001",
                 "riskLevel": "low",
@@ -269191,6 +269227,11 @@
               "contributors": [
                 {
                   "provider": "github",
+                  "login": "claude",
+                  "botOrAi": true
+                },
+                {
+                  "provider": "github",
                   "login": "Copilot",
                   "botOrAi": true
                 },
@@ -269201,20 +269242,25 @@
                 },
                 {
                   "provider": "github",
+                  "login": "Andreas440",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "rohal12",
                   "botOrAi": false
                 }
               ],
-              "humanContributorCount": 2,
+              "humanContributorCount": 3,
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-11-23T00:01:03.000Z",
-              "activeWeeks12": 1,
+              "latestSourceActivityAt": "2026-12-31T09:09:13.000Z",
+              "activeWeeks12": 4,
               "weeklyActivity": [
                 false,
                 false,
-                false,
+                true,
                 false,
                 false,
                 false,
@@ -269222,27 +269268,27 @@
                 false,
                 true,
                 false,
-                false,
-                false
+                true,
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 193,
-              "forks": 38,
+              "stars": 207,
+              "forks": 40,
               "watchers": 2,
-              "aggregate": 233
+              "aggregate": 249
             },
-            "repositorySizeKb": 122,
+            "repositorySizeKb": 218,
             "license": {
               "status": "osi-approved",
               "label": "AGPL-3.0",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-12-03T09:18:09.777Z",
+            "refreshedAt": "2026-12-31T09:29:13.659Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -269284,8 +269330,10 @@
               "compatibility": [],
               "maintainers": [
                 "Lodactio",
+                "claude",
                 "Copilot",
                 "Ryah",
+                "Andreas440",
                 "rohal12"
               ],
               "relationships": []
@@ -272663,8 +272711,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "5ac2eb901d9bf5b7bd13c913b668841ef58a4f50",
+              "freshness": "stale",
+              "currentSha": "59712a9cd69d7493813a6673f29bb13f49fc650a",
               "report": {
                 "reportId": "5a170c471994d63110ee1a536da01a25f184ab8e98efc9b64f8d3e21b282892f",
                 "riskLevel": "low",
@@ -272857,11 +272905,11 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-07T06:10:50.000Z",
-              "activeWeeks12": 2,
+              "latestSourceActivityAt": "2026-12-26T19:25:00.000Z",
+              "activeWeeks12": 0,
               "weeklyActivity": [
-                true,
-                true,
+                false,
+                false,
                 false,
                 false,
                 false,
@@ -272883,14 +272931,14 @@
               "watchers": 2,
               "aggregate": 64
             },
-            "repositorySizeKb": 1126,
+            "repositorySizeKb": 1583,
             "license": {
               "status": "osi-approved",
               "label": "MIT",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-12-03T09:18:05.041Z",
+            "refreshedAt": "2026-12-31T09:28:29.219Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -280457,8 +280505,8 @@
             "tavernKeeper": {
               "state": "teal",
               "riskLevel": "low",
-              "freshness": "current",
-              "currentSha": "5ac2eb901d9bf5b7bd13c913b668841ef58a4f50",
+              "freshness": "stale",
+              "currentSha": "59712a9cd69d7493813a6673f29bb13f49fc650a",
               "report": {
                 "reportId": "5a170c471994d63110ee1a536da01a25f184ab8e98efc9b64f8d3e21b282892f",
                 "riskLevel": "low",
@@ -280651,11 +280699,11 @@
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-10-07T06:10:50.000Z",
-              "activeWeeks12": 2,
+              "latestSourceActivityAt": "2026-12-26T19:25:00.000Z",
+              "activeWeeks12": 0,
               "weeklyActivity": [
-                true,
-                true,
+                false,
+                false,
                 false,
                 false,
                 false,
@@ -280677,14 +280725,14 @@
               "watchers": 2,
               "aggregate": 64
             },
-            "repositorySizeKb": 1126,
+            "repositorySizeKb": 1583,
             "license": {
               "status": "osi-approved",
               "label": "MIT",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-12-03T09:18:05.041Z",
+            "refreshedAt": "2026-12-31T09:28:29.219Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -321745,7 +321793,7 @@
               "state": "teal",
               "riskLevel": "low",
               "freshness": "stale",
-              "currentSha": "8b9d2e6c9c9be897687fc73632574a428cb7f998",
+              "currentSha": "79eadac0b51d07df7fe42ec1190dcd5461b172aa",
               "report": {
                 "reportId": "b62bd91de1de61ed6d80f1a865334ebb0b9d864e33f7239826f5472dc679d001",
                 "riskLevel": "low",
@@ -321906,6 +321954,11 @@
               "contributors": [
                 {
                   "provider": "github",
+                  "login": "claude",
+                  "botOrAi": true
+                },
+                {
+                  "provider": "github",
                   "login": "Copilot",
                   "botOrAi": true
                 },
@@ -321916,20 +321969,25 @@
                 },
                 {
                   "provider": "github",
+                  "login": "Andreas440",
+                  "botOrAi": false
+                },
+                {
+                  "provider": "github",
                   "login": "rohal12",
                   "botOrAi": false
                 }
               ],
-              "humanContributorCount": 2,
+              "humanContributorCount": 3,
               "status": "current"
             },
             "activity": {
-              "latestSourceActivityAt": "2026-11-23T00:01:03.000Z",
-              "activeWeeks12": 1,
+              "latestSourceActivityAt": "2026-12-31T09:09:13.000Z",
+              "activeWeeks12": 4,
               "weeklyActivity": [
                 false,
                 false,
-                false,
+                true,
                 false,
                 false,
                 false,
@@ -321937,27 +321995,27 @@
                 false,
                 true,
                 false,
-                false,
-                false
+                true,
+                true
               ],
               "evidenceStatus": "complete",
               "dormant": false
             },
             "latestReleaseAt": null,
             "community": {
-              "stars": 193,
-              "forks": 38,
+              "stars": 207,
+              "forks": 40,
               "watchers": 2,
-              "aggregate": 233
+              "aggregate": 249
             },
-            "repositorySizeKb": 122,
+            "repositorySizeKb": 218,
             "license": {
               "status": "osi-approved",
               "label": "AGPL-3.0",
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-12-03T09:18:09.777Z",
+            "refreshedAt": "2026-12-31T09:29:13.659Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",
@@ -321999,8 +322057,10 @@
               "compatibility": [],
               "maintainers": [
                 "Lodactio",
+                "claude",
                 "Copilot",
                 "Ryah",
+                "Andreas440",
                 "rohal12"
               ],
               "relationships": []
@@ -349115,7 +349175,7 @@
               "tooltip": "OSI-approved license detected in the repository root."
             },
             "preset": null,
-            "refreshedAt": "2026-12-03T09:18:28.199Z",
+            "refreshedAt": "2026-12-31T09:30:33.707Z",
             "staleSince": null,
             "install": {
               "kind": "sillytavern-extension-git",

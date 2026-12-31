@@ -9,56 +9,78 @@
     "url": "https://github.com/Lodactio/Extension-Summaryception",
     "description": "Sillytavern memory plug-in",
     "default_branch": "main",
-    "head_sha": "8b9d2e6c9c9be897687fc73632574a428cb7f998",
-    "head_committed_at": "2026-11-23T00:04:17.000Z",
+    "head_sha": "79eadac0b51d07df7fe42ec1190dcd5461b172aa",
+    "head_committed_at": "2026-12-31T09:09:13.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-04-08T08:14:54.000Z",
-    "size_kb": 122
+    "size_kb": 218
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-23T00:01:03.000Z",
+    "latest_source_activity_at": "2026-12-31T09:09:13.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-28",
+        "latest_at": "2026-12-31T09:09:13.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-15T19:41:35.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-10T08:48:28.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-23",
         "latest_at": "2026-11-23T00:01:03.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-10-12",
+        "latest_at": "2026-10-16T14:31:27.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-12-03T09:16:13.520Z",
+    "baseline_completed_at": "2026-12-31T09:26:34.173Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "8b9d2e6c9c9be897687fc73632574a428cb7f998"
+    "evidence_head_sha": "79eadac0b51d07df7fe42ec1190dcd5461b172aa"
   },
   "community": {
-    "stars_count": 193,
-    "forks_count": 38,
+    "stars_count": 207,
+    "forks_count": 40,
     "watchers_count": 2,
-    "aggregate": 233
+    "aggregate": 249
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-12-03T09:18:09.777Z",
+  "refreshed_at": "2026-12-31T09:29:13.659Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "Lodactio", "type": "User", "provider": "github" },
+      { "login": "claude", "type": "User", "provider": "github" },
       { "login": "Copilot", "type": "Bot", "provider": "github" },
       { "login": "Ryah", "type": "User", "provider": "github" },
+      { "login": "Andreas440", "type": "User", "provider": "github" },
       { "login": "rohal12", "type": "User", "provider": "github" }
     ],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-12-03T09:16:13.520Z",
+    "refreshed_at": "2026-12-31T09:26:34.173Z",
     "stale_since": null
   }
 }

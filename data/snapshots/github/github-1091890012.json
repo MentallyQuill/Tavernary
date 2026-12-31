@@ -15,7 +15,7 @@
     "fork": false,
     "parent": null,
     "created_at": "2025-11-07T17:10:43.000Z",
-    "size_kb": 20153
+    "size_kb": 20152
   },
   "source_health": "healthy",
   "activity": {
@@ -65,17 +65,17 @@
     "evidence_head_sha": "56468d07df1b97e7cc8fd78aa6085ad4d0e0dbe2"
   },
   "community": {
-    "stars_count": 14,
-    "forks_count": 4,
+    "stars_count": 15,
+    "forks_count": 6,
     "watchers_count": 0,
-    "aggregate": 18
+    "aggregate": 21
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "GPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-12-03T09:18:25.374Z",
+  "refreshed_at": "2026-12-31T09:29:24.040Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -89,7 +89,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-12-03T09:16:23.563Z",
+    "refreshed_at": "2026-12-31T09:26:16.173Z",
     "stale_since": null
   }
 }

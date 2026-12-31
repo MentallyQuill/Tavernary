@@ -9,45 +9,30 @@
     "url": "https://github.com/deiomo/Writers-Workbench",
     "description": "A simple and easy character card builder for SillyTavern and other AI roleplay platforms.",
     "default_branch": "main",
-    "head_sha": "5ac2eb901d9bf5b7bd13c913b668841ef58a4f50",
-    "head_committed_at": "2026-10-07T06:10:50.000Z",
+    "head_sha": "59712a9cd69d7493813a6673f29bb13f49fc650a",
+    "head_committed_at": "2026-12-26T19:26:57.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-09-03T19:34:35.000Z",
-    "size_kb": 1126
+    "size_kb": 1583
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-10-07T06:10:50.000Z",
+    "latest_source_activity_at": "2026-12-26T19:25:00.000Z",
     "source_weeks": [
       {
-        "week_start": "2026-10-05",
-        "latest_at": "2026-10-07T06:10:50.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-28",
-        "latest_at": "2026-10-02T21:31:26.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-18T15:06:14.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-08-31",
-        "latest_at": "2026-09-06T23:09:57.000Z",
+        "week_start": "2026-12-21",
+        "latest_at": "2026-12-26T19:25:00.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-10-06T14:16:03.206Z",
+    "baseline_completed_at": "2026-12-31T09:25:23.586Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "5ac2eb901d9bf5b7bd13c913b668841ef58a4f50"
+    "evidence_head_sha": "59712a9cd69d7493813a6673f29bb13f49fc650a"
   },
   "community": {
     "stars_count": 60,
@@ -60,7 +45,7 @@
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-12-03T09:18:05.041Z",
+  "refreshed_at": "2026-12-31T09:28:29.219Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -72,7 +57,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-12-03T09:16:02.493Z",
+    "refreshed_at": "2026-12-31T09:25:23.586Z",
     "stale_since": null
   }
 }
