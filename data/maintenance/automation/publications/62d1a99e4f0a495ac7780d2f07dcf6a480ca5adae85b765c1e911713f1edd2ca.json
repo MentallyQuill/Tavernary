@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "62d1a99e4f0a495ac7780d2f07dcf6a480ca5adae85b765c1e911713f1edd2ca",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1305919833:n0819-sonder-engine",
+      "inputDigest": "584c86da0e3d84bb124b9840bc14c1c25f8e9ada7d8a88c95fb37c664238df16",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-24T15:04:30.292Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1305919833",
+    "identity": "github:1305919833"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51601379039,
+    "sourceSha": "a0fdc1c9023ca83436013145333b06ffc3b32b94"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/n0819-sonder-engine.json",
+      "sha256": "31a0dc2bd4bef6c7e7fbd3e6c62084a491e667cd6fdf407e56a75c6972be396c",
+      "gitBlobSha": "bb5d7528cf6f8fc4fba550b662610bea4a7ae711"
+    }
+  ]
+}
