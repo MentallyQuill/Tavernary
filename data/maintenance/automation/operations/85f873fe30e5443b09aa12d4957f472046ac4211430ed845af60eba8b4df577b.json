@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "85f873fe30e5443b09aa12d4957f472046ac4211430ed845af60eba8b4df577b",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1507978763:ambasas2-chat-kit",
+      "inputDigest": "4449b1e876a4415f5d09a4bb1a7e5bfaf2180f4d186250ee936b60954987da30",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-25T06:24:53.620Z",
+    "nextEligibleAt": null,
+    "expectedSha": "a37a59b37a5ed5c90e4ca0d38d3d6a2a332db818",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-31T23:23:55.326Z",
+  "completedAt": null
+}
