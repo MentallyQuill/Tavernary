@@ -9,53 +9,48 @@
     "url": "https://github.com/leandrojofre/SillyTavern-QOL",
     "description": "A SillyTavern estension that adds small QOL features.",
     "default_branch": "release",
-    "head_sha": "5f458dd33b3460acb7e310ca022831dd6bb41352",
-    "head_committed_at": "2026-08-18T18:33:09.000Z",
+    "head_sha": "172699de48df6475a73a0e42bc9dd5dc01fe6523",
+    "head_committed_at": "2026-12-28T22:23:11.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2024-11-18T22:24:34.000Z",
-    "size_kb": 971
+    "size_kb": 998
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-08-18T17:17:36.000Z",
+    "latest_source_activity_at": "2026-12-28T22:15:48.000Z",
     "source_weeks": [
       {
-        "week_start": "2026-08-17",
-        "latest_at": "2026-08-18T17:17:36.000Z",
+        "week_start": "2026-12-28",
+        "latest_at": "2026-12-28T22:15:48.000Z",
         "precision": "exact"
       },
       {
-        "week_start": "2026-08-03",
-        "latest_at": "2026-08-07T03:02:32.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-07-27",
-        "latest_at": "2026-08-01T01:01:51.000Z",
+        "week_start": "2026-12-21",
+        "latest_at": "2026-12-26T07:21:12.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-08-18T18:33:20.000Z",
+    "latest_release_at": "2026-12-28T22:23:27.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-08-19T07:56:49.599Z",
+    "baseline_completed_at": "2026-12-31T15:34:10.593Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "5f458dd33b3460acb7e310ca022831dd6bb41352"
+    "evidence_head_sha": "172699de48df6475a73a0e42bc9dd5dc01fe6523"
   },
   "community": {
-    "stars_count": 10,
+    "stars_count": 11,
     "forks_count": 0,
     "watchers_count": 0,
-    "aggregate": 10
+    "aggregate": 11
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-12-04T16:10:26.501Z",
+  "refreshed_at": "2026-12-31T15:36:45.031Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -66,7 +61,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-12-04T16:08:21.406Z",
+    "refreshed_at": "2026-12-31T15:34:10.593Z",
     "stale_since": null
   }
 }
