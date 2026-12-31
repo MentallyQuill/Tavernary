@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "facec16c408d396ed5bc4a8cd9666b6625690b9280f5ed470ae3676ebc35f377",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1509491068:foreverharibo-boop-theme-manager",
+      "inputDigest": "daef90420e8de89234649ffbcc162fa386039392c0f0a749f5768805503010ba",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-25T06:25:17.769Z",
+    "nextEligibleAt": null,
+    "expectedSha": "a37a59b37a5ed5c90e4ca0d38d3d6a2a332db818",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-31T23:23:55.326Z",
+  "completedAt": null
+}
