@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "6b802df9aff60cc31d0c90e2c2c673112a942e62471cc182880196e02eecdf07",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1506856225:ambasas2-sloth-lorebook-ordering",
+      "inputDigest": "e4d155cc44494857e1733602a72775426e461549921e464f66493f7a4a3c1d71",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-24T01:29:04.940Z",
+    "nextEligibleAt": "2027-01-01T01:34:32.694Z",
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": {
+      "failure": {
+        "kind": "configuration",
+        "reasonCode": "budget-exhausted"
+      },
+      "transientAttempts": 0,
+      "immediateAttempts": 0
+    }
+  },
+  "updatedAt": "2026-12-31T01:34:32.694Z",
+  "completedAt": null
+}
