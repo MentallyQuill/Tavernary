@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "73ca3c59dbc4d7363c3c8d6367041435477de4ac230ae46288aecee148c7ee0a",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1190858079:archkr-lumiverse-lumiweather",
+      "inputDigest": "714d5438b5ae1755e912a661f36d66a1919ec4cbda79c7320c9b86debe1137e7",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-02T04:48:52.478Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1190858079",
+    "identity": "github:1190858079"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 52778469001,
+    "sourceSha": "e5aee0087e90772647e32e763498d510a34becc2"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/archkr-lumiverse-lumiweather.json",
+      "sha256": "065be5c8bf897c0d80d2f9bf7117666da1bb3140343152696d26e1844ebfb5c4",
+      "gitBlobSha": "fd78a012eb7050c116e325386d1166de480142b8"
+    }
+  ]
+}

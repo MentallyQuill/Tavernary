@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "7aeed6e2e0bd0de5a9cdba21bd08a6fb1754076e03f5c87f59bddd8036f3da60",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1081942864:b4bysw0rld-sillytavern-smart-dialogue-colorizer",
+      "inputDigest": "92ee9d2be1ad341c9c04c9164f04f3dbe6daf3e5031d3f4460774a4e3453ed56",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-24T15:04:10.182Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1081942864",
+    "identity": "github:1081942864"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51602938001,
+    "sourceSha": "dfba99bf61e9a7f3c8923acb39e8abf61c5c7b41"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/b4bysw0rld-sillytavern-smart-dialogue-colorizer.json",
+      "sha256": "4428b2e18ac900f803b24464a2f030abf1673245a685a1a515504852fd3b048c",
+      "gitBlobSha": "7bb9593890234a558e6f325179928b6df7ddb029"
+    }
+  ]
+}
