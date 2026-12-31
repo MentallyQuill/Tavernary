@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "1246a6bcffdb57396ac37556aa29c04c8a9faa9dcdc20c8c7732917e26503ee2",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1035324934:hikarushmz-fetch-retry",
+      "inputDigest": "3c0f972fa521e7d2ef05200704467b9f6a124da7b60f88fc00105c5f8a613a6a",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-25T15:03:07.675Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1035324934",
+    "identity": "github:1035324934"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51798256677,
+    "sourceSha": "991659bcad443f5a90626d2ad8c225b0bf202a73"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/hikarushmz-fetch-retry.json",
+      "sha256": "bc82fb62df87547f6453444aac46c0ea3aae2282cb7ecc2915728f8655e9a8b4",
+      "gitBlobSha": "2faf9b806f1bca7161d1afaaa5d0a598bc6476af"
+    }
+  ]
+}

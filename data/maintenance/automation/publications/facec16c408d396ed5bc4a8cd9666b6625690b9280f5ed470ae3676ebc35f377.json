@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "facec16c408d396ed5bc4a8cd9666b6625690b9280f5ed470ae3676ebc35f377",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1509491068:foreverharibo-boop-theme-manager",
+      "inputDigest": "daef90420e8de89234649ffbcc162fa386039392c0f0a749f5768805503010ba",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-25T06:25:17.769Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1509491068",
+    "identity": "github:1509491068"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51760100191,
+    "sourceSha": "7757c40816cd2d42880e1407049b4f65531aed0b"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/foreverharibo-boop-theme-manager.json",
+      "sha256": "c080a61b8ee43c2b581c6eaa41dde6247dfe26888f7c9465d0b29d32d8f2ec91",
+      "gitBlobSha": "c5052fce0aecdfc5d692210fcbb73c79c89d5b8b"
+    }
+  ]
+}

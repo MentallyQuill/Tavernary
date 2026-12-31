@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "3e4619b8999d95df7bf884afac652defe617d2e3ce1e5d67601965603503589f",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1448311562:rebbirdtd-sillytavern-redbird-tools",
+      "inputDigest": "8e7b25e0b832ab6ddb3d656c48137f6ecf309d2627481de87b6e44d387e91e22",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-25T06:28:04.277Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1448311562",
+    "identity": "github:1448311562"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51754423773,
+    "sourceSha": "226c72f118b7dbb200fc598f6383dc16555946cd"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/rebbirdtd-sillytavern-redbird-tools.json",
+      "sha256": "a1ec0539743222975074a6aa80a440d13596d015d9c908b5d7124dc9a5365921",
+      "gitBlobSha": "121b74e7051c4aba68d867c4b232e1d409bb0168"
+    }
+  ]
+}

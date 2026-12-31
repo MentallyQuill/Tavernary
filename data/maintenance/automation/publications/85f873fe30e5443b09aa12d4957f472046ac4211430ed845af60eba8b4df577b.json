@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "85f873fe30e5443b09aa12d4957f472046ac4211430ed845af60eba8b4df577b",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1507978763:ambasas2-chat-kit",
+      "inputDigest": "4449b1e876a4415f5d09a4bb1a7e5bfaf2180f4d186250ee936b60954987da30",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-25T06:24:53.620Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1507978763",
+    "identity": "github:1507978763"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51762136948,
+    "sourceSha": "d4904d8e8f8df668b4f066371ef949d1141c0b03"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/ambasas2-chat-kit.json",
+      "sha256": "bcb4ec9183e04313963296c9e3626bb7e9db6335ac5d345603fbe4fc16e264c9",
+      "gitBlobSha": "1535b8e9c215827790dcfa6be2d468731485a691"
+    }
+  ]
+}
