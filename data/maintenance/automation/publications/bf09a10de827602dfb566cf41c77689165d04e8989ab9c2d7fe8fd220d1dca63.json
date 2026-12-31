@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "bf09a10de827602dfb566cf41c77689165d04e8989ab9c2d7fe8fd220d1dca63",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1389930261:matdredalia-extension-sets",
+      "inputDigest": "41770e61bd568fc3d52f04bbcf70d07a4bec4a806f94a1be7a71f5e20d97be07",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-24T15:04:42.015Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1389930261",
+    "identity": "github:1389930261"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51607577454,
+    "sourceSha": "057a8268604927350e3b6fc9fe74fa3b827d2b50"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/matdredalia-extension-sets.json",
+      "sha256": "e625779d3db114006cfabf44cc6d14bbcf69c5a9d3377e5cf6d8817a37af20b5",
+      "gitBlobSha": "7addeb958b8e8952b9ce10c620880437c51e4d2b"
+    }
+  ]
+}
