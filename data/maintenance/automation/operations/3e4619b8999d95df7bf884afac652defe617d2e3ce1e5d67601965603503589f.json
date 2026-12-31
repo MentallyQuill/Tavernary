@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "3e4619b8999d95df7bf884afac652defe617d2e3ce1e5d67601965603503589f",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1448311562:rebbirdtd-sillytavern-redbird-tools",
+      "inputDigest": "8e7b25e0b832ab6ddb3d656c48137f6ecf309d2627481de87b6e44d387e91e22",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-25T06:28:04.277Z",
+    "nextEligibleAt": null,
+    "expectedSha": "a37a59b37a5ed5c90e4ca0d38d3d6a2a332db818",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-31T23:23:55.326Z",
+  "completedAt": null
+}
