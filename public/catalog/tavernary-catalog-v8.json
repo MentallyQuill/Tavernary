@@ -54046,7 +54046,7 @@
         "state": "gray",
         "riskLevel": null,
         "freshness": "unassessed",
-        "currentSha": "ce03f2d4b00f78eb1d0635736efa6ca49ee9b110",
+        "currentSha": "2a48296e49072b4c7b8df0fc0ae90ff7b0521436",
         "report": null,
         "history": [],
         "historyUrl": null
@@ -54069,6 +54069,11 @@
           },
           {
             "provider": "github",
+            "login": "pusyagirrrl",
+            "botOrAi": false
+          },
+          {
+            "provider": "github",
             "login": "Selitra413",
             "botOrAi": false
           },
@@ -54076,6 +54081,11 @@
             "provider": "github",
             "login": "github-actions[bot]",
             "botOrAi": true
+          },
+          {
+            "provider": "github",
+            "login": "RafiHDW",
+            "botOrAi": false
           },
           {
             "provider": "github",
@@ -54093,44 +54103,44 @@
             "botOrAi": false
           }
         ],
-        "humanContributorCount": 5,
+        "humanContributorCount": 7,
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-12-02T23:15:25.000Z",
+        "latestSourceActivityAt": "2026-12-29T10:54:16.000Z",
         "activeWeeks12": 10,
         "weeklyActivity": [
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
           false,
-          false
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
-      "latestReleaseAt": "2026-12-02T23:10:58.000Z",
+      "latestReleaseAt": "2026-12-29T10:47:54.000Z",
       "community": {
-        "stars": 48,
-        "forks": 9,
-        "watchers": 1,
-        "aggregate": 58
+        "stars": 60,
+        "forks": 16,
+        "watchers": 2,
+        "aggregate": 78
       },
-      "repositorySizeKb": 156293,
+      "repositorySizeKb": 162282,
       "license": {
         "status": "osi-approved",
         "label": "AGPL-3.0",
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-03T09:19:41.031Z",
+      "refreshedAt": "2026-12-31T15:37:36.870Z",
       "staleSince": null,
       "install": null,
       "fork": null,
@@ -54189,8 +54199,10 @@
           "hydall",
           "danvitv",
           "claude",
+          "pusyagirrrl",
           "Selitra413",
           "github-actions[bot]",
+          "RafiHDW",
           "MiNtorikaSoul",
           "siilky",
           "s1mplym4tt"
@@ -63912,7 +63924,7 @@
         "tooltip": "OSI-approved license detected in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-03T09:19:37.454Z",
+      "refreshedAt": "2026-12-31T15:36:33.623Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
@@ -149755,7 +149767,7 @@
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-04T16:10:19.592Z",
+      "refreshedAt": "2026-12-31T15:37:24.579Z",
       "staleSince": null,
       "install": {
         "kind": "sillytavern-extension-git",
