@@ -33293,7 +33293,7 @@
         "state": "teal",
         "riskLevel": "low",
         "freshness": "stale",
-        "currentSha": "653329e22f315ec87d928204f8155d4548d0d6c1",
+        "currentSha": "ab58fd73cdc38bf39a3ac55a3f9c96606d3e0645",
         "report": {
           "reportId": "a46c0c679cdac662521004675f84015655a5f6c26dc8368b66b65f884da5fbea",
           "riskLevel": "low",
@@ -33494,40 +33494,40 @@
         "status": "current"
       },
       "activity": {
-        "latestSourceActivityAt": "2026-10-27T19:37:44.000Z",
-        "activeWeeks12": 4,
+        "latestSourceActivityAt": "2026-12-26T00:05:08.000Z",
+        "activeWeeks12": 3,
         "weeklyActivity": [
+          false,
+          false,
+          false,
           true,
           true,
           false,
+          false,
+          false,
+          false,
+          false,
           true,
-          true,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
           false
         ],
         "evidenceStatus": "complete",
         "dormant": false
       },
-      "latestReleaseAt": "2026-10-23T22:18:07.000Z",
+      "latestReleaseAt": "2026-12-09T14:15:55.000Z",
       "community": {
-        "stars": 66,
-        "forks": 9,
+        "stars": 70,
+        "forks": 10,
         "watchers": 4,
-        "aggregate": 79
+        "aggregate": 84
       },
-      "repositorySizeKb": 339473,
+      "repositorySizeKb": 352880,
       "license": {
         "status": "missing",
         "label": "Missing",
         "tooltip": "No license file was found in the repository root."
       },
       "preset": null,
-      "refreshedAt": "2026-12-04T16:10:21.613Z",
+      "refreshedAt": "2026-12-31T15:37:49.841Z",
       "staleSince": null,
       "install": null,
       "fork": null,
