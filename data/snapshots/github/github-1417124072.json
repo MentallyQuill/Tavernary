@@ -9,18 +9,23 @@
     "url": "https://github.com/st1ksi/Extension-Blackboard",
     "description": "Prepare objective roleplay worlds before interaction in SillyTavern: fixed facts, independent timelines, game profiles and optional private checks to reduce quantum-ogre retcons and sycophancy.",
     "default_branch": "main",
-    "head_sha": "62483d7bf62ed181ec4c12a96cad67a13b038b35",
-    "head_committed_at": "2026-11-16T09:10:23.000Z",
+    "head_sha": "690550224045f299f6ac6cd730525e066ad9876a",
+    "head_committed_at": "2026-12-22T11:43:24.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-10-13T13:31:26.000Z",
-    "size_kb": 1815
+    "size_kb": 2082
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-16T09:10:23.000Z",
+    "latest_source_activity_at": "2026-12-22T11:43:24.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-21",
+        "latest_at": "2026-12-22T11:43:24.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-16",
         "latest_at": "2026-11-16T09:10:23.000Z",
@@ -43,24 +48,24 @@
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-11-16T09:10:32.000Z",
+    "latest_release_at": "2026-12-22T11:50:03.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-12-03T09:16:30.490Z",
+    "baseline_completed_at": "2026-12-31T09:30:07.068Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "62483d7bf62ed181ec4c12a96cad67a13b038b35"
+    "evidence_head_sha": "690550224045f299f6ac6cd730525e066ad9876a"
   },
   "community": {
-    "stars_count": 7,
+    "stars_count": 9,
     "forks_count": 0,
     "watchers_count": 1,
-    "aggregate": 8
+    "aggregate": 10
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-12-03T09:18:48.695Z",
+  "refreshed_at": "2026-12-31T09:32:57.257Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -68,7 +73,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-12-03T09:16:30.490Z",
+    "refreshed_at": "2026-12-31T09:30:07.068Z",
     "stale_since": null
   }
 }
