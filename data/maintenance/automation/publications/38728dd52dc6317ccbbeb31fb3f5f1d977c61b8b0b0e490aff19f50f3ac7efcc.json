@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "38728dd52dc6317ccbbeb31fb3f5f1d977c61b8b0b0e490aff19f50f3ac7efcc",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1125714946:revivalist-dev-guidedgenerations-extension",
+      "inputDigest": "619bb17ddb4b8f2dcbcdbb399ade2c01dc414e6bdd6f359b8bb7029bfc6d9c23",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-24T15:04:34.941Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1125714946",
+    "identity": "github:1125714946"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51594830194,
+    "sourceSha": "0006378af2e7d4589db509198fb6cd3ae25ed36b"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/revivalist-dev-guidedgenerations-extension.json",
+      "sha256": "7cf697690f1d35ee766d5646aefa2a2aca1c6f77eecbf31191d6a1c3e35b59b3",
+      "gitBlobSha": "3acecf85802effffdff5b903c2a64ad670148e77"
+    }
+  ]
+}
