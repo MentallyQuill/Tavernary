@@ -9,18 +9,28 @@
     "url": "https://github.com/tavern-rpg-suite/Tavern-Doors",
     "description": "Old scenes, seen from further away.",
     "default_branch": "main",
-    "head_sha": "d26633887ad2a446d22e16c130d79a73e1537428",
-    "head_committed_at": "2026-11-29T08:11:25.000Z",
+    "head_sha": "c4cd8264d8d9d34a767f01587d8fba23c5360c9f",
+    "head_committed_at": "2026-12-17T17:25:12.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-08-08T09:00:05.000Z",
-    "size_kb": 382
+    "size_kb": 440
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-11-29T08:11:25.000Z",
+    "latest_source_activity_at": "2026-12-17T17:25:12.000Z",
     "source_weeks": [
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-17T17:25:12.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-11T11:34:03.000Z",
+        "precision": "exact"
+      },
       {
         "week_start": "2026-11-23",
         "latest_at": "2026-11-29T08:11:25.000Z",
@@ -45,9 +55,9 @@
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-12-02T04:46:04.113Z",
+    "baseline_completed_at": "2026-12-30T15:30:40.970Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "d26633887ad2a446d22e16c130d79a73e1537428"
+    "evidence_head_sha": "c4cd8264d8d9d34a767f01587d8fba23c5360c9f"
   },
   "community": {
     "stars_count": 6,
@@ -60,7 +70,7 @@
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-12-02T04:48:41.090Z",
+  "refreshed_at": "2026-12-30T15:34:11.343Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
@@ -68,7 +78,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-12-02T04:46:04.113Z",
+    "refreshed_at": "2026-12-30T15:30:40.970Z",
     "stale_since": null
   }
 }
