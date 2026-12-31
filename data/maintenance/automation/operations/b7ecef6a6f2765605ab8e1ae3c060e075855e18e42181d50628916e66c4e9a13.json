@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b7ecef6a6f2765605ab8e1ae3c060e075855e18e42181d50628916e66c4e9a13",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1276977142:jeremyoha450-sillytavern-character-continuity-manager",
+      "inputDigest": "cf0b422c83c801ae5ec9fd3839d554cb66d7be71594c5815ccb2dad2ffb90309",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-04T16:11:01.612Z",
+    "nextEligibleAt": null,
+    "expectedSha": "a37a59b37a5ed5c90e4ca0d38d3d6a2a332db818",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2026-12-31T23:23:55.326Z",
+  "completedAt": null
+}
