@@ -15,7 +15,7 @@
     "fork": false,
     "parent": null,
     "created_at": "2026-09-26T04:40:44.000Z",
-    "size_kb": 466996
+    "size_kb": 951292
   },
   "source_health": "healthy",
   "activity": {
@@ -60,75 +60,29 @@
         "week_start": "2026-10-12",
         "latest_at": "2026-10-18T15:28:08.000Z",
         "precision": "exact"
-      },
-      {
-        "week_start": "2026-10-05",
-        "latest_at": "2026-10-11T12:34:18.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-28",
-        "latest_at": "2026-10-04T08:36:43.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-21",
-        "latest_at": "2026-09-27T23:16:42.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-09-14",
-        "latest_at": "2026-09-20T14:08:38.000Z",
-        "precision": "exact"
       }
     ],
-    "provisional_weeks": [
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true
-    ],
+    "provisional_weeks": null,
     "latest_release_at": "2026-12-04T10:01:50.000Z",
-    "evidence_status": "provisional",
-    "baseline_completed_at": null,
+    "evidence_status": "complete",
+    "baseline_completed_at": "2027-01-01T16:02:49.986Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "469f0b758d13eedfb3c5ecf8ef8d58aa0b228e95"
+    "evidence_head_sha": "83e3c71a41d2a08be81ffbcbec5ec14ce72cdb69"
   },
   "community": {
-    "stars_count": 31,
+    "stars_count": 42,
     "forks_count": 2,
     "watchers_count": 2,
-    "aggregate": 35
+    "aggregate": 46
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-12-05T10:47:00.210Z",
+  "refreshed_at": "2027-01-01T16:06:14.369Z",
   "stale_since": null,
-  "activity_scan": {
-    "head_sha": "83e3c71a41d2a08be81ffbcbec5ec14ce72cdb69",
-    "cutoff_at": "2026-08-27T10:44:54.785Z",
-    "next_page": 26,
-    "next_index": 0,
-    "resolved_weeks": [
-      "2026-11-02",
-      "2026-11-09",
-      "2026-11-16",
-      "2026-11-23",
-      "2026-11-30"
-    ],
-    "pending_commit": null
-  },
+  "activity_scan": null,
   "contributors": {
     "accounts": [
       { "login": "platberlitz", "type": "User", "provider": "github" },
@@ -139,7 +93,7 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-12-05T10:44:54.785Z",
+    "refreshed_at": "2027-01-01T16:02:49.986Z",
     "stale_since": null
   }
 }
