@@ -9,67 +9,43 @@
     "url": "https://github.com/TCLowe1982/Marinara-Extender",
     "description": "Persistent scoped memory for Marinara Engine characters",
     "default_branch": "master",
-    "head_sha": "e2ac6706289728b1834f38b9c75471f06e902bc3",
-    "head_committed_at": "2026-06-21T19:47:40.000Z",
+    "head_sha": "c144970d91ab6436c6a9cf55e88eab34c5117b1b",
+    "head_committed_at": "2026-12-20T00:30:09.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-05-14T19:24:52.000Z",
-    "size_kb": 10355
+    "size_kb": 4902
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": "2026-06-21T19:47:40.000Z",
+    "latest_source_activity_at": "2026-12-20T00:30:09.000Z",
     "source_weeks": [
       {
-        "week_start": "2026-06-15",
-        "latest_at": "2026-06-21T19:47:40.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-06-08",
-        "latest_at": "2026-06-14T01:37:09.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-06-01",
-        "latest_at": "2026-06-06T03:37:04.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-05-25",
-        "latest_at": "2026-05-31T23:47:42.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-05-18",
-        "latest_at": "2026-05-23T20:32:14.000Z",
-        "precision": "exact"
-      },
-      {
-        "week_start": "2026-05-11",
-        "latest_at": "2026-05-17T19:18:52.000Z",
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-20T00:30:09.000Z",
         "precision": "exact"
       }
     ],
     "provisional_weeks": null,
-    "latest_release_at": "2026-06-21T02:47:54.000Z",
+    "latest_release_at": "2026-12-19T23:55:48.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-07-25T06:05:19.795Z",
-    "baseline_attempts": 0
+    "baseline_completed_at": "2027-01-01T16:02:58.070Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "c144970d91ab6436c6a9cf55e88eab34c5117b1b"
   },
   "community": {
     "stars_count": 5,
-    "forks_count": 0,
+    "forks_count": 2,
     "watchers_count": 0,
-    "aggregate": 5
+    "aggregate": 7
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-12-05T16:33:35.497Z",
+  "refreshed_at": "2027-01-01T16:06:11.787Z",
   "stale_since": null,
   "contributors": {
     "accounts": [
@@ -78,7 +54,8 @@
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-12-05T16:31:49.128Z",
+    "refreshed_at": "2027-01-01T16:02:58.070Z",
     "stale_since": null
-  }
+  },
+  "activity_scan": null
 }
