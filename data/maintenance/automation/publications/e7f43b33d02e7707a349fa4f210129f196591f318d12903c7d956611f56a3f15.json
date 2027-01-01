@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "e7f43b33d02e7707a349fa4f210129f196591f318d12903c7d956611f56a3f15",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-692674090:vegu-ai-talemate",
+      "inputDigest": "dfccca7547d2585b43b5d7a511f68576765836e6d46bc24b254aaf3c437e6b9a",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-25T15:03:55.566Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-692674090",
+    "identity": "github:692674090"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51797032387,
+    "sourceSha": "45b4e3f1bfc12a0b4f7c3adbb14a3a0602f83f5c"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/vegu-ai-talemate.json",
+      "sha256": "9bcaeda4189eb51a8d12ebc684b9bd2db23a39dac17f199335e17f05cef7f0a2",
+      "gitBlobSha": "e48fa04690166f87debcad114183fdb1454b3db4"
+    }
+  ]
+}
