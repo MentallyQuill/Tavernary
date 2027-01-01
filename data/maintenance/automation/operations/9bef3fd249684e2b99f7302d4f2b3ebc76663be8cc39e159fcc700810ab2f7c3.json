@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "9bef3fd249684e2b99f7302d4f2b3ebc76663be8cc39e159fcc700810ab2f7c3",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1445925626:serioos-keyword-radar",
+      "inputDigest": "b82c6d891b7fc9eaa874638a6c295b94cedabd305716a557ab10bcf67d9cc163",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-25T15:03:35.971Z",
+    "nextEligibleAt": null,
+    "expectedSha": "68aa8aa2f498648330d8206fe5c74f35ef2234dc",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2027-01-01T09:13:38.369Z",
+  "completedAt": null
+}
