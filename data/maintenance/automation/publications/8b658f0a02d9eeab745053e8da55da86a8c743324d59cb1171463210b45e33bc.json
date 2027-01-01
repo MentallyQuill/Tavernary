@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "8b658f0a02d9eeab745053e8da55da86a8c743324d59cb1171463210b45e33bc",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1248549303:thejackals-sillytavern-mapregionslocator",
+      "inputDigest": "b460c62615418a1741151368317e39765630606dcbc0ff7ea565bf60dcb8a26f",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-25T15:04:55.164Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1248549303",
+    "identity": "github:1248549303"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51799419834,
+    "sourceSha": "0ced289f9dfcf5da0f431a96d66bdda109a08e31"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/thejackals-sillytavern-mapregionslocator.json",
+      "sha256": "cfad6892b58f4134229ec292fe92dbcf8735eeb88dab44fca6e65613ef3bc2c8",
+      "gitBlobSha": "4636bfbdd8cfbdf926536793ac7023a08a3e172b"
+    }
+  ]
+}

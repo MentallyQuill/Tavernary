@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "94dde1f50dcec90632f5e2c531c6267c6a71e2e5370f699f218d791a863c1a22",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1509577118:stloft-redbird-tools-ko",
+      "inputDigest": "4c48fd35586cac408dd140faaafb255c1508065ddb9e29e5344d59b67a22cade",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-26T06:56:44.260Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1509577118",
+    "identity": "github:1509577118"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51919273528,
+    "sourceSha": "0bb38c236d0bc82129e75ddccaace168ccdf87be"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/stloft-redbird-tools-ko.json",
+      "sha256": "72c0d141aed28c2d6379236e32ce9ce1992162847520740f27a8e32e5902adb3",
+      "gitBlobSha": "11be76c9d66168ca301a83939c0662f8fce56144"
+    }
+  ]
+}

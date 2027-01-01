@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "7ba2725dd51743fc3064985f0e4cc812032f6fead2cbe082bc7b0f55152c84fe",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1114224048:lazuli-s-sillytavern-worldinfodrawer",
+      "inputDigest": "3b6265a8fb5e69575ec0fcfeb49d3251f4188495b01f0684d9955d1db51b68c3",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-26T14:24:27.933Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1114224048",
+    "identity": "github:1114224048"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51952482449,
+    "sourceSha": "fc6906306c71a80188fdf2b4b40bfd7c328aeaef"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/lazuli-s-sillytavern-worldinfodrawer.json",
+      "sha256": "a57ca94ca91407fcb3cedc2ad65ced72be146cb8f1fa0633d70babbb6753f59a",
+      "gitBlobSha": "787951b68c86d4526d7d786fae008808bc254e52"
+    }
+  ]
+}
