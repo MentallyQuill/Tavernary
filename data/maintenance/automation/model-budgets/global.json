@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updatedAt": "2026-12-31T15:29:43.936Z",
+  "updatedAt": "2027-01-01T14:06:08.162Z",
   "days": [
     {
       "day": "2026-10-10",
@@ -406,6 +406,11 @@
       "day": "2026-12-31",
       "requests": 40,
       "tokens": 1950000
+    },
+    {
+      "day": "2027-01-01",
+      "requests": 4,
+      "tokens": 195000
     }
   ],
   "months": [
@@ -423,6 +428,11 @@
       "month": "2026-12",
       "reservedMicrousd": 0,
       "unpricedTokens": 64155000
+    },
+    {
+      "month": "2027-01",
+      "reservedMicrousd": 0,
+      "unpricedTokens": 195000
     }
   ],
   "tickets": [
@@ -48577,6 +48587,38 @@
         "requests": 0,
         "tokens": 0
       }
+    },
+    {
+      "id": "819bfd2804901ffa0969ae8c371ef609ae4cbf0731b00b982112dca76b1be295",
+      "operationKey": "b8441594a57b0241cdccfafbe34218fcaf5a81540c120c6a52e1e2692fbb268f",
+      "requestId": "writer-53149033742:0",
+      "day": "2027-01-01",
+      "model": "z-ai/glm-5.3",
+      "requestCount": 3,
+      "requestedTokens": 180000,
+      "price": null,
+      "reservedMicrousd": 0,
+      "createdAt": "2027-01-01T14:06:08.162Z",
+      "expiresAt": "2027-01-01T14:51:08.162Z",
+      "producer": null,
+      "settled": false,
+      "usage": null
+    },
+    {
+      "id": "3ee7eebc6edd902de96933f32114ae842474061ed555c7414978a7a722bdb151",
+      "operationKey": "b8441594a57b0241cdccfafbe34218fcaf5a81540c120c6a52e1e2692fbb268f",
+      "requestId": "writer-53149033742:1",
+      "day": "2027-01-01",
+      "model": "z-ai/glm-5.3",
+      "requestCount": 1,
+      "requestedTokens": 15000,
+      "price": null,
+      "reservedMicrousd": 0,
+      "createdAt": "2027-01-01T14:06:08.162Z",
+      "expiresAt": "2027-01-01T14:51:08.162Z",
+      "producer": null,
+      "settled": false,
+      "usage": null
     }
   ]
 }
