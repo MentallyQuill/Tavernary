@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "84f2e454e4053618b0bd4da27017705ae4c954fc15a04d1e92b21f0a266e1e7d",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1006298514:bronya-rand-garden-of-recollection",
+      "inputDigest": "2ae91cf50cd0e75a75d0f9e8d49ce7259f312ab89aaab56c3344029324324d6f",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-25T15:04:26.157Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1006298514",
+    "identity": "github:1006298514"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 51794265462,
+    "sourceSha": "f944054513b814c6e5d9992f4c54a5558f19db52"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/bronya-rand-garden-of-recollection.json",
+      "sha256": "b95bff85db07803893c366c4c3488791d23000a35bd092ddcb1336064a283e5e",
+      "gitBlobSha": "bef91fc31a5fd4f8e86ae69932e2fdb3516d863e"
+    }
+  ]
+}
