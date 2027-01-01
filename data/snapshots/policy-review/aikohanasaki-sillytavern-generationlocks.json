@@ -5,12 +5,9 @@
   "source_identity": "github:aikohanasaki/sillytavern-generationlocks",
   "evidence_fingerprint": "88d491f3ec83bdd9a96212834291d97cd110c10bccdbbdea2ce6288f2f5f3315",
   "policy_version": "2026-07-29",
-  "status": "review-unavailable",
+  "status": "clear",
   "category": null,
-  "reviewed_at": "2026-10-02T14:04:47.340Z",
-  "retry": {
-    "attempts": 3,
-    "last_failure_at": "2026-10-02T14:04:47.340Z"
-  },
+  "reviewed_at": "2027-01-01T14:27:30.521Z",
+  "retry": { "attempts": 0, "last_failure_at": null },
   "maintenance_issue_number": null
 }

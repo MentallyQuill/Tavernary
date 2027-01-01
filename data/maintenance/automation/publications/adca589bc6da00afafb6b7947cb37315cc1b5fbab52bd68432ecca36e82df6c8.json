@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "adca589bc6da00afafb6b7947cb37315cc1b5fbab52bd68432ecca36e82df6c8",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1388520986:platberlitz-neconyan",
+      "inputDigest": "36673431366634301f18a3b788e6e7c21da9990e805ba19522c8f6e125076735",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-05T10:47:00.210Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1388520986",
+    "identity": "github:1388520986"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 53152802670,
+    "sourceSha": "8d95d5466d4af42bd13f50a1e0502a538df60af0"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/platberlitz-neconyan.json",
+      "sha256": "5121b72a332ee28d10561a2bf01bcb463cf112737d5dc5d2fb7ec4023a88bf6f",
+      "gitBlobSha": "8a0f1dbe3f984ace31b2ca9cca5a0387b1b4cb12"
+    }
+  ]
+}

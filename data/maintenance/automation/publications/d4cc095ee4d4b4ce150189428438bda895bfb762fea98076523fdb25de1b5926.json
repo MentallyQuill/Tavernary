@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "d4cc095ee4d4b4ce150189428438bda895bfb762fea98076523fdb25de1b5926",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1372058245:pyrxpia-sola-hub",
+      "inputDigest": "e847038ab6dedec211ef579afc9add71ae29bcdb8915e3dbb6ec1e8f065f145b",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-06T04:50:41.504Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1372058245",
+    "identity": "github:1372058245"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 53155059967,
+    "sourceSha": "4bb6cac169d15a28ac0845ad177fbed028f79836"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/pyrxpia-sola-hub.json",
+      "sha256": "d8a9f485ad98c2343eb3a2f4097360022d27c8fcfbed9a76a3671c763507cdfd",
+      "gitBlobSha": "2bc4282db19e7b3c7d46170ad93c13bffcecf95b"
+    }
+  ]
+}

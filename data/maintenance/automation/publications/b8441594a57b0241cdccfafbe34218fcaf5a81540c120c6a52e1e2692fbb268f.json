@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "b8441594a57b0241cdccfafbe34218fcaf5a81540c120c6a52e1e2692fbb268f",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1203878678:rustyorb-sillytavern-qrbuilder",
+      "inputDigest": "711abb04527ddd3441c3beec6f6082f23cfa0401143c55a8b0338739aa6a7cf3",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-05T10:36:11.329Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1203878678",
+    "identity": "github:1203878678"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 53150040122,
+    "sourceSha": "a20abe3ffbd2f4b8e0fb53a7d520d018f6595506"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/rustyorb-sillytavern-qrbuilder.json",
+      "sha256": "9a36d3f675295f84cd90daa193953ef5eda40bc2020907420466347168682be2",
+      "gitBlobSha": "d99535f0bd113c0422d1657ce8428eb33e9f7f16"
+    }
+  ]
+}

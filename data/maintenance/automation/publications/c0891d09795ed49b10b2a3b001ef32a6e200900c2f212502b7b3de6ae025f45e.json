@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "c0891d09795ed49b10b2a3b001ef32a6e200900c2f212502b7b3de6ae025f45e",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1158150500:tealios-errata",
+      "inputDigest": "6339276a0b9918c9fb4660943bb01df441745b08d80722eabe495a96e72581d4",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-05T16:34:00.901Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1158150500",
+    "identity": "github:1158150500"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 53154028010,
+    "sourceSha": "97397da409add2c353d65f3235a650b563bd8530"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/tealios-errata.json",
+      "sha256": "2958442c4e1d94f4205632f335ceab1c17ac7acd2f64e380f471d4fdb909577e",
+      "gitBlobSha": "7c9f23310afe3f8a719aff6d611f46836620cd3f"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "f01540d2dc2d65788cefa14ebff0da2f50ba1706e2b669ec827620cfba0aa32d",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-1068235084:aikohanasaki-sillytavern-generationlocks",
+      "inputDigest": "95d71d7a6fe0c7350d13a97e8f9d98e72757df20d82a90be6635c49a2455b6b3",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "admitted",
+    "createdAt": "2026-12-05T10:45:10.015Z",
+    "nextEligibleAt": null,
+    "expectedSha": null,
+    "workerRunId": null,
+    "retry": null
+  },
+  "source": {
+    "id": "github-1068235084",
+    "identity": "github:1068235084"
+  },
+  "authorId": 317929880,
+  "producer": {
+    "workflow": ".github/workflows/review-catalog-policy.yml",
+    "runId": 53151513388,
+    "sourceSha": "2546c9e0fbf2ddcda4c50e4fe745f822531c600b"
+  },
+  "files": [
+    {
+      "path": "data/snapshots/policy-review/aikohanasaki-sillytavern-generationlocks.json",
+      "sha256": "0edbada68b2c2c13c0214c40fa047f0d1abe89fe1aa6dd5559b23ddbd60938ac",
+      "gitBlobSha": "9474d4e807d38ceae3c113a228491e18abdc71fb"
+    }
+  ]
+}
