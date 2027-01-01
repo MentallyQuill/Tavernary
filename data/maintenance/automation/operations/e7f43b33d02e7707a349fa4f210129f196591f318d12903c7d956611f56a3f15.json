@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": {
+    "key": "e7f43b33d02e7707a349fa4f210129f196591f318d12903c7d956611f56a3f15",
+    "identity": {
+      "kind": "advisory",
+      "subject": "source:github-692674090:vegu-ai-talemate",
+      "inputDigest": "dfccca7547d2585b43b5d7a511f68576765836e6d46bc24b254aaf3c437e6b9a",
+      "policyVersion": "2026-07-29"
+    },
+    "stage": "published",
+    "createdAt": "2026-12-25T15:03:55.566Z",
+    "nextEligibleAt": null,
+    "expectedSha": "68aa8aa2f498648330d8206fe5c74f35ef2234dc",
+    "workerRunId": null,
+    "retry": null
+  },
+  "updatedAt": "2027-01-01T09:13:38.369Z",
+  "completedAt": null
+}
