@@ -9,45 +9,54 @@
     "url": "https://github.com/SillyTavern/SillyTavern-GreetingTools",
     "description": "A complete overhaul of greeting management in SillyTavern. Organize your character greetings with titles, descriptions, and AI-powered generation via redesigned popup and an inline chat selector.",
     "default_branch": "main",
-    "head_sha": "30dbe54e9f9e4e7da8539c6b3178ac8a5118bc18",
-    "head_committed_at": "2026-03-26T21:47:38.000Z",
+    "head_sha": "541e219a1a67d172ea9bc8c463c819acae84a7a9",
+    "head_committed_at": "2026-12-20T19:39:45.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-02-15T04:07:14.000Z",
-    "size_kb": 158
+    "size_kb": 186
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": null,
-    "source_weeks": [],
+    "latest_source_activity_at": "2026-12-20T19:39:45.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-20T19:39:45.000Z",
+        "precision": "exact"
+      }
+    ],
     "provisional_weeks": null,
     "latest_release_at": "2026-03-26T21:50:28.000Z",
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-07-25T05:16:15.267Z",
-    "baseline_attempts": 0
+    "baseline_completed_at": "2027-01-02T06:02:23.091Z",
+    "baseline_attempts": 0,
+    "evidence_head_sha": "541e219a1a67d172ea9bc8c463c819acae84a7a9"
   },
   "community": {
-    "stars_count": 11,
-    "forks_count": 3,
+    "stars_count": 13,
+    "forks_count": 4,
     "watchers_count": 0,
-    "aggregate": 14
+    "aggregate": 17
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "AGPL-3.0",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-12-05T16:36:12.232Z",
+  "refreshed_at": "2027-01-02T06:05:41.317Z",
   "stale_since": null,
   "contributors": {
     "accounts": [
-      { "login": "Wolfsblvt", "type": "User", "provider": "github" }
+      { "login": "Wolfsblvt", "type": "User", "provider": "github" },
+      { "login": "Vagrancy5109", "type": "User", "provider": "github" }
     ],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-12-05T16:34:15.090Z",
+    "refreshed_at": "2027-01-02T06:02:23.091Z",
     "stale_since": null
-  }
+  },
+  "activity_scan": null
 }

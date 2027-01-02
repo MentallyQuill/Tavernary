@@ -9,47 +9,76 @@
     "url": "https://github.com/mattjaybe/SillyTavern-Pathweaver",
     "description": "A SillyTavern extension that turn your story and roleplay into an adventure with intelligent story suggestions powered by AI.",
     "default_branch": "main",
-    "head_sha": "f8eadedb124d41a54d84a40d1f84d1332ec4d2f0",
-    "head_committed_at": "2026-03-06T15:12:47.000Z",
+    "head_sha": "649ce460fbcf71dd30bfe94ed24aff8bd2ad5f86",
+    "head_committed_at": "2026-12-29T18:20:59.000Z",
     "archived": false,
     "fork": false,
     "parent": null,
     "created_at": "2026-01-13T20:10:35.000Z",
-    "size_kb": 491
+    "size_kb": 735
   },
   "source_health": "healthy",
   "activity": {
-    "latest_source_activity_at": null,
-    "source_weeks": [],
+    "latest_source_activity_at": "2026-12-29T18:20:59.000Z",
+    "source_weeks": [
+      {
+        "week_start": "2026-12-28",
+        "latest_at": "2026-12-29T18:20:59.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-14",
+        "latest_at": "2026-12-19T05:15:12.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-12-07",
+        "latest_at": "2026-12-10T20:04:35.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-23",
+        "latest_at": "2026-11-29T02:33:48.000Z",
+        "precision": "exact"
+      },
+      {
+        "week_start": "2026-11-09",
+        "latest_at": "2026-11-14T23:26:06.000Z",
+        "precision": "exact"
+      }
+    ],
     "provisional_weeks": null,
     "latest_release_at": null,
     "evidence_status": "complete",
-    "baseline_completed_at": "2026-07-27T20:36:12.198Z",
+    "baseline_completed_at": "2027-01-02T06:00:59.317Z",
     "baseline_attempts": 0,
-    "evidence_head_sha": "f8eadedb124d41a54d84a40d1f84d1332ec4d2f0"
+    "evidence_head_sha": "649ce460fbcf71dd30bfe94ed24aff8bd2ad5f86"
   },
   "community": {
-    "stars_count": 128,
-    "forks_count": 7,
+    "stars_count": 136,
+    "forks_count": 8,
     "watchers_count": 2,
-    "aggregate": 137
+    "aggregate": 146
   },
   "license": {
     "status": "osi-approved",
     "spdx_id": "MIT",
     "source_path": "LICENSE"
   },
-  "refreshed_at": "2026-12-05T16:35:21.233Z",
+  "refreshed_at": "2027-01-02T06:04:23.880Z",
   "stale_since": null,
   "activity_scan": null,
   "contributors": {
     "accounts": [
-      { "login": "mattjaybe", "type": "User", "provider": "github" }
+      { "login": "mattjaybe", "type": "User", "provider": "github" },
+      { "login": "claude", "type": "User", "provider": "github" },
+      { "login": "Cheesedozer", "type": "User", "provider": "github" },
+      { "login": "web-flow", "type": "User", "provider": "github" }
     ],
     "method": "repository-contributors",
     "baseline_completed_at": null,
     "scan": null,
-    "refreshed_at": "2026-12-05T16:33:07.414Z",
+    "refreshed_at": "2027-01-02T06:00:59.317Z",
     "stale_since": null
   }
 }
